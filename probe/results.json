@@ -1,0 +1,229 @@
+{
+ "oga_guess": {
+  "https://opengameart.org/sites/default/files/universal_animation_librarystandard.zip": {
+   "status": 200,
+   "final": "https://opengameart.org/sites/default/files/universal_animation_librarystandard.zip",
+   "bytes": "14541205",
+   "type": "application/zip"
+  },
+  "https://opengameart.org/sites/default/files/universal_animation_library_2standard.zip": {
+   "status": 200,
+   "final": "https://opengameart.org/sites/default/files/universal_animation_library_2standard.zip",
+   "bytes": "10257419",
+   "type": "application/zip"
+  }
+ },
+ "oga_ual1": {
+  "status": 200,
+  "links": [
+   "https://opengameart.org/sites/default/files/universal_animation_librarystandard.zip"
+  ]
+ },
+ "oga_ual2": {
+  "status": 200,
+  "links": [
+   "https://opengameart.org/sites/default/files/universal_animation_library_2standard.zip"
+  ]
+ },
+ "q_ual1": {
+  "status": 200,
+  "links": [
+   "https://quaternius.itch.io/universal-animation-library",
+   "https://static.itch.io/api.js",
+   "https://www.patreon.com/quaternius"
+  ]
+ },
+ "q_ual2": {
+  "status": 200,
+  "links": [
+   "https://quaternius.itch.io/universal-animation-library-2",
+   "https://static.itch.io/api.js",
+   "https://www.patreon.com/quaternius"
+  ]
+ },
+ "q_ubc": {
+  "status": 200,
+  "links": [
+   "https://quaternius.itch.io/universal-base-characters",
+   "https://static.itch.io/api.js",
+   "https://www.patreon.com/quaternius"
+  ]
+ },
+ "q_men": {
+  "status": 200,
+  "links": [
+   "https://drive.google.com/drive/folders/17LibivOaUidsQhSkcxP3YYvDr0n7wIwu?usp=sharing",
+   "https://static.itch.io/api.js",
+   "https://www.patreon.com/quaternius"
+  ]
+ },
+ "q_women": {
+  "status": 200,
+  "links": [
+   "https://drive.google.com/drive/folders/1c13R--fMqdR6r2MRlcKKsbPky0__T-yJ?usp=sharing",
+   "https://static.itch.io/api.js",
+   "https://www.patreon.com/quaternius"
+  ]
+ },
+ "github_search": {
+  "universal animation library quaternius glb": [
+   {
+    "repo": "NafisRayan/Animate-Rigged-Humanoid-No-Blender",
+    "stars": 0,
+    "size_kb": 118881,
+    "license": null,
+    "desc": "A complete, no-Blender pipeline for combining a rigged humanoid character with 80+ animations from t"
+   }
+  ],
+  "KayKit character animations": [
+   {
+    "repo": "GeorgeQLe/assets-kaykit-3d-characters",
+    "stars": 2,
+    "size_kb": 155320,
+    "license": null,
+    "desc": "KayKit 3D characters, rigs, animation sets, skeletons, and mystery monthly characters"
+   }
+  ],
+  "KayKit adventurers character pack": [
+   {
+    "repo": "KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+    "stars": 72,
+    "size_kb": 24168,
+    "license": "NOASSERTION",
+    "desc": "The Adventurers Character Pack is a bundle of characters assets that contain 4 stylised low-poly cha"
+   }
+  ],
+  "quaternius universal base characters": [],
+  "cmu mocap bvh": [
+   {
+    "repo": "una-dinosauria/cmu-mocap",
+    "stars": 206,
+    "size_kb": 1040254,
+    "license": null,
+    "desc": "The CMU mocap dataset in bvh format"
+   },
+   {
+    "repo": "zhaolongkzz/bvh2mimic",
+    "stars": 1,
+    "size_kb": 33,
+    "license": null,
+    "desc": "(Not yet) From the paper DeepMmic, transfers CMU mocaps to the format of mimicking~"
+   },
+   {
+    "repo": "wutayng/cmu-mocap-singleframe-bvh",
+    "stars": 0,
+    "size_kb": 4,
+    "license": null,
+    "desc": "Convert CMU Mocap Data To Single Frame .bvh Files (Blender Input Format)"
+   },
+   {
+    "repo": "VINCECRO/bvh-to-anny-pipeline",
+    "stars": 0,
+    "size_kb": 2744,
+    "license": null,
+    "desc": "GestureAI pose dataset pipeline \u2014 CMU Mocap BVH \u2192 Anny 3D mesh \u2192 Blender render"
+   }
+  ],
+  "cc0 sound effects wav collection": [],
+  "mixamo compatible cc0 humanoid animations glb": [],
+  "cc0 music cinematic ambient collection": []
+ },
+ "kaykit_org": "<HTTPError 403: 'rate limit exceeded'>",
+ "polyhaven_hdris": "JSONDecodeError('Unterminated string starting at: line 1 column 399919 (char 399918)')",
+ "polyhaven_models": "JSONDecodeError('Unterminated string starting at: line 1 column 399850 (char 399849)')",
+ "polyhaven_textures": "JSONDecodeError(\"Expecting ':' delimiter: line 1 column 399992 (char 399991)\")",
+ "sonniss": {
+  "status": 200,
+  "links": [
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%20-%20Game%20Audio%20Bundle%201of5.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%20-%20Game%20Audio%20Bundle%202of5.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%20-%20Game%20Audio%20Bundle%203of5.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%20-%20Game%20Audio%20Bundle%204of5.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%20-%20Game%20Audio%20Bundle%205of5.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202016-%20Game%20Audio%20Bundle%20Part%201of6.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202016-%20Game%20Audio%20Bundle%20Part%202of6.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202016-%20Game%20Audio%20Bundle%20Part%203of6.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202016-%20Game%20Audio%20Bundle%20Part%204of6.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202016-%20Game%20Audio%20Bundle%20Part%205of6.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202016-%20Game%20Audio%20Bundle%20Part%206of6.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202017%20-%20Game%20Audio%20Bundle%20Part%201of9.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202017%20-%20Game%20Audio%20Bundle%20Part%202of9.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202017%20-%20Game%20Audio%20Bundle%20Part%203of9.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202017%20-%20Game%20Audio%20Bundle%20Part%204of9.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202017%20-%20Game%20Audio%20Bundle%20Part%205of9.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202017%20-%20Game%20Audio%20Bundle%20Part%206of9.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202017%20-%20Game%20Audio%20Bundle%20Part%207of9.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202017%20-%20Game%20Audio%20Bundle%20Part%208of9.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202017%20-%20Game%20Audio%20Bundle%20Part%209of9.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202018%20-%20Game%20Audio%20Bundle%20Part%201of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202018%20-%20Game%20Audio%20Bundle%20Part%202of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202018%20-%20Game%20Audio%20Bundle%20Part%203of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202018%20-%20Game%20Audio%20Bundle%20Part%204of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202018%20-%20Game%20Audio%20Bundle%20Part%205of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202018%20-%20Game%20Audio%20Bundle%20Part%206of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202018%20-%20Game%20Audio%20Bundle%20Part%207of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202018%20-%20Game%20Audio%20Bundle%20Part%208of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202019%20-%20Game%20Audio%20Bundle%20Part%201of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202019%20-%20Game%20Audio%20Bundle%20Part%202of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202019%20-%20Game%20Audio%20Bundle%20Part%203of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202019%20-%20Game%20Audio%20Bundle%20Part%204of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202019%20-%20Game%20Audio%20Bundle%20Part%205of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202019%20-%20Game%20Audio%20Bundle%20Part%206of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202019%20-%20Game%20Audio%20Bundle%20Part%207of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202019%20-%20Game%20Audio%20Bundle%20Part%208of8.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202020%20-%20Game%20Audio%20Bundle%20Part10of14.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202020%20-%20Game%20Audio%20Bundle%20Part11of14.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202020%20-%20Game%20Audio%20Bundle%20Part12of14.zip",
+   "https://downloads.sonniss.com/Sonniss.com%20-%20GDC%202020%20-%20Game%20Audio%20Bundle%20Part13of14.zip"
+  ]
+ },
+ "oga_sfx_page": {
+  "status": 200,
+  "links": [
+   "/content/3-melee-sounds",
+   "/content/35-wooden-crackshitsdestructions",
+   "/content/37-hitspunches",
+   "/content/50-rpg-sound-effects",
+   "/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "/content/512-sound-effects-8-bit-style",
+   "/content/54-casino-sound-effects-cards-dice-chips",
+   "/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "/content/8-wet-squish-slurp-impacts",
+   "/content/80-cc0-rpg-sfx",
+   "/content/atmospheric-interaction-sound-pack",
+   "/content/battle-sound-effects",
+   "/content/completion-sound",
+   "/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+   "/content/dripping-water-loop",
+   "/content/faq",
+   "/content/gui-sound-effects",
+   "/content/irc-web-chat-rules",
+   "/content/level-up-power-up-coin-get-13-sounds",
+   "/content/loopable-dungeon-ambience",
+   "/content/rpg-sound-pack",
+   "/content/swish-bamboo-stick-weapon-swhoshes",
+   "/content/swishes-sound-pack",
+   "/content/voiceover-pack-40-lines",
+   "/content/wind1",
+   "/content/zombies-sound-pack"
+  ]
+ },
+ "hf_kokoro": {
+  "status": 200,
+  "final": "https://huggingface.co/api/resolve-cache/models/hexgrad/Kokoro-82M/f3ff3571791e39611d31c381e3a41a3af07b4987/config.json?%2Fhexgrad%2FKokoro-82M%2Fresolve%2Fmain%2Fconfig.json=&etag=%2214a726edd3718279eac426630879ff743955b16a%22",
+  "bytes": "2351",
+  "type": "text/plain; charset=utf-8"
+ },
+ "hf_qwen3tts06": {
+  "status": 200,
+  "final": "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/85e237c12c027371202489a0ec509ded67b5e4b5/config.json?%2FQwen%2FQwen3-TTS-12Hz-0.6B-CustomVoice%2Fresolve%2Fmain%2Fconfig.json=&etag=%225e8d5fc100536984e3a89bd87ef08e59e322b29b%22",
+  "bytes": "4908",
+  "type": "text/plain; charset=utf-8"
+ },
+ "hf_qwen3tts17vd": {
+  "status": 200,
+  "final": "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign/5ecdb67327fd37bb2e042aab12ff7391903235d3/config.json?%2FQwen%2FQwen3-TTS-12Hz-1.7B-VoiceDesign%2Fresolve%2Fmain%2Fconfig.json=&etag=%222c2c027c574a85c0d5a5d48e3cfed1a8a051ff9d%22",
+  "bytes": "4421",
+  "type": "text/plain; charset=utf-8"
+ }
+}
