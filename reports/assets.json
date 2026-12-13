@@ -1,0 +1,197 @@
+{
+ "ual1": {
+  "bytes": 14541205,
+  "files": 7,
+  "sample": [
+   "Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb (6514KB)",
+   "Animation Library[Standard]/License.txt (0KB)",
+   "Animation Library[Standard]/Preview.png (2367KB)",
+   "Animation Library[Standard]/Unity/AnimationLibrary_Unity_Standard.fbx (20140KB)",
+   "Animation Library[Standard]/Unity_Setup.png (232KB)",
+   "Animation Library[Standard]/Unreal Engine/AL_Standard.fbx (24273KB)",
+   "Animation Library[Standard]/UnrealEngine_Setup.png (339KB)"
+  ]
+ },
+ "ual2": {
+  "bytes": 10257419,
+  "files": 10,
+  "sample": [
+   "Universal Animation Library 2 [Standard]/Female Mannequin/Mannequin_F.blend (3918KB)",
+   "Universal Animation Library 2 [Standard]/Female Mannequin/README.txt (0KB)",
+   "Universal Animation Library 2 [Standard]/Female Mannequin/Unity/Mannequin_F.fbx (561KB)",
+   "Universal Animation Library 2 [Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb (1409KB)",
+   "Universal Animation Library 2 [Standard]/Godot_Setup.png (487KB)",
+   "Universal Animation Library 2 [Standard]/License.txt (0KB)",
+   "Universal Animation Library 2 [Standard]/Unity/UAL2_Standard.fbx (23800KB)",
+   "Universal Animation Library 2 [Standard]/Unity_Setup.png (232KB)",
+   "Universal Animation Library 2 [Standard]/Unreal-Godot/UAL2_Standard.glb (7872KB)",
+   "Universal Animation Library 2 [Standard]/Unreal_Setup.png (144KB)"
+  ]
+ },
+ "ubc_itch_dl": {
+  "run": {
+   "rc": 1,
+   "out": "",
+   "err": "You did not provide an API key which itch-dl requires.\nSee https://github.com/DragoonAethis/itch-dl/wiki/API-Keys for more info.\n"
+  },
+  "files": 0,
+  "sample": []
+ },
+ "gdrive_men": {
+  "run": {
+   "rc": 1,
+   "out": "Processing file 1IpNx3c5d8iDEnFPKAzCplCIc6bF_Leve Smooth_Male_Casual.obj\nProcessing file 1LyGMwY3PPH_FtL7LscODQhrQe3CBf8DJ Smooth_Male_LongSleeve.mtl\nProcessing file 1SgEbHmw9n9sVMKetvG5H6pM32Kl9dlAT Smooth_Male_LongSleeve.obj\nProcessing file 1ZyDWthSN9kDycNWuSUtauSksvmMeeCoW Smooth_Male_Shirt.mtl\nProcessing file 1nMImAHMRHl3XcMHQ26h2CIFPM40DHtJ9 Smooth_Male_Shirt.obj\nProcessing file 1vjnBnyX9p6VWo-MdXO6PCgLG2BLoKfNM Smooth_Male_Suit.mtl\nProcessing file 1jZ23RwCcOX_E6Pl6AdonfdyghD5bi3zC Smooth_Male_Suit.obj\nProcessing file 1xYqAAF2Mo_PvgJsHq-0To8AlZkiq_o7Y License.txt\nProcessing file 1ochqNbQ9uGbczEhTJmkReJa8mlSpZDwe Preview.jpg\nProcessing file 1rFmmJp49sS10dXl9ZdGrVBwVKRSRsV9m Preview2.gif\n",
+   "err": "th_Male_Suit.fbx\n- assets/qmen/OBJ/Male_Casual.mtl\n- assets/qmen/OBJ/Male_Casual.obj\n- assets/qmen/OBJ/Male_LongSleeve.mtl\n- assets/qmen/OBJ/Male_LongSleeve.obj\n- assets/qmen/OBJ/Male_Shirt.mtl\n- assets/qmen/OBJ/Male_Shirt.obj\n- assets/qmen/OBJ/Male_Suit.mtl\n- assets/qmen/OBJ/Male_Suit.obj\n- assets/qmen/OBJ/Smooth_Male_Casual.mtl\n- assets/qmen/OBJ/Smooth_Male_Casual.obj\n- assets/qmen/OBJ/Smooth_Male_LongSleeve.mtl\n- assets/qmen/OBJ/Smooth_Male_LongSleeve.obj\n- assets/qmen/OBJ/Smooth_Male_Shirt.mtl\n- assets/qmen/OBJ/Smooth_Male_Shirt.obj\n- assets/qmen/OBJ/Smooth_Male_Suit.mtl\n- assets/qmen/OBJ/Smooth_Male_Suit.obj\n- assets/qmen/License.txt\n- assets/qmen/Preview.jpg\n- assets/qmen/Preview2.gif\n"
+  },
+  "files": 0,
+  "sample": []
+ },
+ "gdrive_women": {
+  "run": {
+   "rc": 1,
+   "out": "KqlGcfnAFKSUbB9 Smooth_Female_Alternative.mtl\nProcessing file 1BHnKKg1z9dHuhpwkO75tFCwCv6Dxl4ek Smooth_Female_Alternative.obj\nProcessing file 12qkPKPld7vABpAm24smR9LFsm0t3YK6o Smooth_Female_Casual.mtl\nProcessing file 1ZfhS_dCfwrEiq7ORpiIoMxE3_7TLY3pL Smooth_Female_Casual.obj\nProcessing file 15dNmwv1XCwIomrSF4hNgX6N6RPv1Ly7o Smooth_Female_Dress.mtl\nProcessing file 14JkOEtYlRtzf8OqA6mtBFL2aOhrErWFs Smooth_Female_Dress.obj\nProcessing file 1vIwXn6Unz7sKzrJEJ8JG6OLgEu-pP00M Smooth_Female_TankTop.mtl\nProcessing file 1T-kR3NEbIo7LweVpr_Ac9ot6zPBJ2rjc Smooth_Female_TankTop.obj\nProcessing file 1sUdm3LyKF5KL6DtnOsK0q0A9KAfjVG_3 License.txt\nProcessing file 1MhbGBYah0Ax2UGwnQaRxo-j5o-Bo58MI Preview.png\n",
+   "err": "tl\n- assets/qwomen/OBJ/Female_Alternative.obj\n- assets/qwomen/OBJ/Female_Casual.mtl\n- assets/qwomen/OBJ/Female_Casual.obj\n- assets/qwomen/OBJ/Female_Dress.mtl\n- assets/qwomen/OBJ/Female_Dress.obj\n- assets/qwomen/OBJ/Female_TankTop.mtl\n- assets/qwomen/OBJ/Female_TankTop.obj\n- assets/qwomen/OBJ/Smooth_Female_Alternative.mtl\n- assets/qwomen/OBJ/Smooth_Female_Alternative.obj\n- assets/qwomen/OBJ/Smooth_Female_Casual.mtl\n- assets/qwomen/OBJ/Smooth_Female_Casual.obj\n- assets/qwomen/OBJ/Smooth_Female_Dress.mtl\n- assets/qwomen/OBJ/Smooth_Female_Dress.obj\n- assets/qwomen/OBJ/Smooth_Female_TankTop.mtl\n- assets/qwomen/OBJ/Smooth_Female_TankTop.obj\n- assets/qwomen/License.txt\n- assets/qwomen/Preview.png\n"
+  },
+  "files": 0,
+  "sample": []
+ },
+ "cmu_tree": {
+  "branch": "master",
+  "truncated": false,
+  "total_files": 2554,
+  "bvh_files": 2548,
+  "bvh_sample": [
+   "data/001/01_01.bvh",
+   "data/001/01_02.bvh",
+   "data/001/01_03.bvh",
+   "data/001/01_04.bvh",
+   "data/001/01_05.bvh",
+   "data/001/01_06.bvh",
+   "data/001/01_07.bvh",
+   "data/001/01_08.bvh"
+  ],
+  "other_files": [
+   "README.md",
+   "READMEFIRST.txt",
+   "cmu-mocap-index-spreadsheet.ods",
+   "cmu-mocap-index-spreadsheet.xls",
+   "cmu-mocap-index-text.rtf",
+   "cmu-mocap-index-text.txt"
+  ],
+  "samples": [
+   [
+    "data/001/01_01.bvh",
+    2073307
+   ],
+   [
+    "data/001/01_02.bvh",
+    3292154
+   ],
+   [
+    "data/001/01_03.bvh",
+    3420320
+   ],
+   [
+    "data/083/83_17.bvh",
+    401661
+   ],
+   [
+    "data/083/83_18.bvh",
+    357270
+   ]
+  ]
+ },
+ "cmu_descriptions": {
+  "html_bytes": 955392,
+  "rows": 2771,
+  "parsed": 0,
+  "sample": [],
+  "head": "<html>\n\n<head>\n\n<title>Carnegie Mellon University - CMU Graphics Lab - motion capture library</title>\n\n<!-- Last updated by Bonnie Jang - December 2002 -->\n\n<meta name=\"description\" content=\"Search through the CMU Graphics Lab online motion capture database to find free mocap data for your research "
+ },
+ "sonniss_index": {
+  "error": "RangeNotSupported(\"The server doesn't support range requests\")"
+ },
+ "polyhaven": {
+  "hdris": {
+   "count": 1003,
+   "sample": [
+    "aarfontein_dawn",
+    "aarfontein_dawn_2",
+    "aarfontein_dirt_road",
+    "aarfontein_dusk",
+    "aarfontein_pan",
+    "aarfontein_sunrise",
+    "abandoned_bakery",
+    "abandoned_church",
+    "abandoned_construction",
+    "abandoned_factory_canteen_01"
+   ]
+  },
+  "models": {
+   "count": 522,
+   "sample": [
+    "ArmChair_01",
+    "BarberShopChair_01",
+    "Barrel_01",
+    "Barrel_02",
+    "Camera_01",
+    "CashRegister_01",
+    "Chandelier_01",
+    "Chandelier_02",
+    "Chandelier_03",
+    "CheeseBox_01"
+   ]
+  }
+ },
+ "asset_tree": {
+  "glb": {
+   "count": 3,
+   "sample": [
+    "assets/ual2/Universal Animation Library 2 [Standard]/Unreal-Godot/UAL2_Standard.glb",
+    "assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb",
+    "assets/ual1/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb"
+   ]
+  },
+  "gltf": {
+   "count": 0,
+   "sample": []
+  },
+  "fbx": {
+   "count": 4,
+   "sample": [
+    "assets/ual2/Universal Animation Library 2 [Standard]/Unity/UAL2_Standard.fbx",
+    "assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Unity/Mannequin_F.fbx",
+    "assets/ual1/Animation Library[Standard]/Unreal Engine/AL_Standard.fbx",
+    "assets/ual1/Animation Library[Standard]/Unity/AnimationLibrary_Unity_Standard.fbx"
+   ]
+  },
+  "bvh": {
+   "count": 5,
+   "sample": [
+    "assets/cmu_samples/83_18.bvh",
+    "assets/cmu_samples/01_02.bvh",
+    "assets/cmu_samples/83_17.bvh",
+    "assets/cmu_samples/01_01.bvh",
+    "assets/cmu_samples/01_03.bvh"
+   ]
+  },
+  "blend": {
+   "count": 1,
+   "sample": [
+    "assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Mannequin_F.blend"
+   ]
+  },
+  "wav": {
+   "count": 0,
+   "sample": []
+  },
+  "ogg": {
+   "count": 0,
+   "sample": []
+  },
+  "mp3": {
+   "count": 0,
+   "sample": []
+  }
+ }
+}
