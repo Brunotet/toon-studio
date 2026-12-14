@@ -39,6 +39,7 @@ jobs:
           find assets -type f \( -name "*.glb" -o -name "*.gltf" -o -name "*.fbx" -o -name "*.bvh" -o -name "*.vrm" \) | head -80 > reports/files.txt
           blender -b --factory-startup --python studio/inspect_glb.py -- reports/inspect.json @reports/files.txt > reports/inspect.log 2>&1 || true
           tail -c 3000 reports/inspect.log > reports/inspect_tail.log; rm -f reports/inspect.log
+          du -sh assets/* 2>/dev/null | head -30 > reports/asset_sizes.txt || true
       - name: Commit reports
         if: always()
         run: |
@@ -47,8 +48,10 @@ jobs:
           git add -f reports
           if ! git diff --cached --quiet; then
             git commit -m "asset reports"
-            git pull --rebase -q || true
-            git push
+            for i in 1 2 3 4 5; do
+              git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main && break
+              echo "push retry $i"; sleep 6
+            done
           fi
 
   tts:
@@ -73,5 +76,8 @@ jobs:
           git add -f reports/tts
           if ! git diff --cached --quiet; then
             git commit -m "tts samples"
-            for i in 1 2 3; do git pull --rebase -q && git push && break || sleep 5; done
+            for i in 1 2 3 4 5; do
+              git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main && break
+              echo "push retry $i"; sleep 6
+            done
           fi
