@@ -1,0 +1,23 @@
+{
+ "kokoro_load_s": 4.1,
+ "kokoro_af_heart": {
+  "seconds_audio": 7.03,
+  "gen_s": 4.2,
+  "peak": 0.395
+ },
+ "kokoro_am_michael": {
+  "seconds_audio": 7.5,
+  "gen_s": 4.4,
+  "peak": 0.446
+ },
+ "kokoro_bm_george": {
+  "seconds_audio": 7.58,
+  "gen_s": 4.4,
+  "peak": 0.38
+ },
+ "kokoro_bf_emma": {
+  "seconds_audio": 6.83,
+  "gen_s": 3.7,
+  "peak": 0.39
+ }
+}
