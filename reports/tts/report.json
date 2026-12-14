@@ -1,23 +1,23 @@
 {
- "kokoro_load_s": 5.5,
+ "kokoro_load_s": 5.1,
  "kokoro_af_heart": {
   "seconds_audio": 7.03,
-  "gen_s": 2.6,
-  "peak": 0.381
+  "gen_s": 4.7,
+  "peak": 0.395
  },
  "kokoro_am_michael": {
   "seconds_audio": 7.5,
-  "gen_s": 2.7,
-  "peak": 0.466
+  "gen_s": 4.9,
+  "peak": 0.474
  },
  "kokoro_bm_george": {
   "seconds_audio": 7.58,
-  "gen_s": 2.7,
-  "peak": 0.355
+  "gen_s": 4.8,
+  "peak": 0.373
  },
  "kokoro_bf_emma": {
   "seconds_audio": 6.83,
-  "gen_s": 2.4,
-  "peak": 0.39
+  "gen_s": 4.2,
+  "peak": 0.387
  }
 }
