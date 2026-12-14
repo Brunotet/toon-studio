@@ -109,7 +109,20 @@
   "head": "<html>\n\n<head>\n\n<title>Carnegie Mellon University - CMU Graphics Lab - motion capture library</title>\n\n<!-- Last updated by Bonnie Jang - December 2002 -->\n\n<meta name=\"description\" content=\"Search through the CMU Graphics Lab online motion capture database to find free mocap data for your research "
  },
  "sonniss_index": {
-  "error": "RangeNotSupported(\"The server doesn't support range requests\")"
+  "entries": 276,
+  "audio": 230,
+  "sample_names": [
+   "Alexander Kopeikin - Moscow Ambience/ambience detail, renewal works in old tenant building, changing floor tiles, ORTF stereo.wav",
+   "__MACOSX/Alexander Kopeikin - Moscow Ambience/._ambience detail, renewal works in old tenant building, changing floor tiles, ORTF stereo.wav",
+   "Alexander Kopeikin - Moscow Ambience/crowd, concert hall lobby, stand-up party, people talking and toasting, XY stereo.wav",
+   "__MACOSX/Alexander Kopeikin - Moscow Ambience/._crowd, concert hall lobby, stand-up party, people talking and toasting, XY stereo.wav",
+   "Alexander Kopeikin - Moscow Ambience/Moscow metro, platform, trains arrive and depart, Rechnoi Vokzal station, ORTF stereo.wav",
+   "__MACOSX/Alexander Kopeikin - Moscow Ambience/._Moscow metro, platform, trains arrive and depart, Rechnoi Vokzal station, ORTF stereo.wav",
+   "Alexander Kopeikin - Moscow Ambience/room tone, large cafe in university, loud conversations, A-B stereo.wav",
+   "__MACOSX/Alexander Kopeikin - Moscow Ambience/._room tone, large cafe in university, loud conversations, A-B stereo.wav"
+  ],
+  "extracted": "Coll Anderson - Traditional Sirens/EFX INT Emergency Radio Broadcast 07.wav",
+  "extracted_kb": 12402
  },
  "polyhaven": {
   "hdris": {
@@ -182,8 +195,10 @@
    ]
   },
   "wav": {
-   "count": 0,
-   "sample": []
+   "count": 1,
+   "sample": [
+    "assets/sonniss_test/Coll Anderson - Traditional Sirens/EFX INT Emergency Radio Broadcast 07.wav"
+   ]
   },
   "ogg": {
    "count": 0,

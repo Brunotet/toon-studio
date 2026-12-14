@@ -1,6 +1,6 @@
 Blender 4.0.2
 Traceback (most recent call last):
-  File "/home/runner/work/toon-studio/toon-studio/studio/inspect_glb.py", line 23, in <module>
+  File "/home/runner/work/toon-studio/toon-studio/studio/inspect_glb.py", line 26, in <module>
     entry = {"size_kb": round(os.path.getsize(path) / 1024)}
                               ^^^^^^^^^^^^^^^^^^^^^
   File "<frozen genericpath>", line 62, in getsize
