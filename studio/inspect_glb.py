@@ -52,7 +52,7 @@ for path in files:
         entry["actions"] = {x.name: round((x.frame_range[1] - x.frame_range[0]) / fps, 2) for x in acts}
         entry["n_actions"] = len(acts)
     except Exception as e:  # noqa: BLE001
-        entry["error"] = repr(e)[:200]
+        entry["error"] = repr(e)[:900]
         entry["trace"] = traceback.format_exc()[-600:]
     report[path] = entry
 
