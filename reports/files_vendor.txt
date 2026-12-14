@@ -1,0 +1,3 @@
+vendor/animations/ual1/AnimationLibrary_Godot_Standard.glb
+vendor/animations/ual2/UAL2_Standard.glb
+vendor/animations/ual2/Mannequin_F.glb

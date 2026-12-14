@@ -1,0 +1,420 @@
+{
+ "ubc_itch": {
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ },
+ "oga_music_keywords": {
+  "queries": {
+   "orchestral": [
+    "free-music-pack",
+    "menu-music",
+    "boss-battle-music",
+    "vampires-piano"
+   ],
+   "cinematic": [
+    "battle-theme-a",
+    "the-field-of-dreams",
+    "battle-theme-b-for-rpg",
+    "hyper-ultra-racing"
+   ],
+   "fantasy": [
+    "battle-theme-a",
+    "town-theme-rpg",
+    "loading-screen-loop",
+    "the-field-of-dreams"
+   ],
+   "ambient": [
+    "crystal-cave-song18",
+    "battle-theme-a",
+    "town-theme-rpg",
+    "loading-screen-loop"
+   ],
+   "piano": [
+    "mysterious-ambience-song21",
+    "snowfall",
+    "vampires-piano",
+    "chill-lofi-inspired"
+   ],
+   "emotional": [
+    "next-to-you",
+    "emotional-piano-loop",
+    "jrpg2-piano",
+    "emotional-deluge"
+   ],
+   "epic": [
+    "5-chiptunes-action",
+    "battle-theme-a",
+    "free-music-pack",
+    "nes-shooter-music-5-tracks-3-jingles"
+   ],
+   "pastoral": [
+    "springs-pastorales",
+    "northumberland"
+   ],
+   "medieval": [
+    "medieval-the-old-tower-inn",
+    "medieval-the-bards-tale",
+    "medieval-minstrel-dance",
+    "fantasy-lament-for-a-warriors-soul"
+   ],
+   "mystery": [
+    "mysterious-ambience-song21",
+    "background-space-track",
+    "i-swear-i-saw-it-background-track",
+    "shrine"
+   ]
+  },
+  "downloaded": {
+   "free-music-pack": [
+    [
+     "orchestral",
+     "Warped.mp3",
+     4460
+    ],
+    [
+     "orchestral",
+     "montage-music-20130526@200928.ogg",
+     910
+    ]
+   ],
+   "menu-music": [
+    [
+     "orchestral",
+     "awesomeness.wav",
+     8220
+    ]
+   ],
+   "boss-battle-music": [
+    [
+     "orchestral",
+     "Juhani Junkala - Epic Boss Battle [Seamlessly Looping].wav",
+     21262
+    ]
+   ],
+   "vampires-piano": [
+    [
+     "orchestral",
+     "vampires_piano_1.wav",
+     15427
+    ],
+    [
+     "orchestral",
+     "vampires_piano_6.mp3",
+     2799
+    ],
+    [
+     "orchestral",
+     "vampires_piano_8.mp3",
+     2799
+    ]
+   ],
+   "battle-theme-a": [
+    [
+     "cinematic",
+     "battleThemeA.mp3",
+     3212
+    ],
+    [
+     "cinematic",
+     "battleThemeA_0.mp3",
+     3212
+    ]
+   ],
+   "the-field-of-dreams": [
+    [
+     "cinematic",
+     "the_field_of_dreams.mp3",
+     3306
+    ]
+   ],
+   "battle-theme-b-for-rpg": [
+    [
+     "cinematic",
+     "battleThemeB.mp3",
+     1547
+    ]
+   ],
+   "hyper-ultra-racing": [
+    [
+     "cinematic",
+     "AugustUltraAmbience.mp3",
+     1246
+    ],
+    [
+     "cinematic",
+     "AugustUltraAmbience.wav",
+     13733
+    ]
+   ],
+   "town-theme-rpg": [
+    [
+     "fantasy",
+     "TownTheme.mp3",
+     1285
+    ],
+    [
+     "fantasy",
+     "TownTheme_0.mp3",
+     1285
+    ]
+   ],
+   "loading-screen-loop": [
+    [
+     "fantasy",
+     "TremLoadingloopl.wav",
+     3556
+    ],
+    [
+     "fantasy",
+     "b423b42.wav",
+     3871
+    ]
+   ],
+   "crystal-cave-song18": [
+    [
+     "ambient",
+     "song18.mp3",
+     522
+    ],
+    [
+     "ambient",
+     "song18_0.mp3",
+     522
+    ]
+   ],
+   "mysterious-ambience-song21": [
+    [
+     "piano",
+     "song21.mp3",
+     455
+    ],
+    [
+     "piano",
+     "song21_0.mp3",
+     455
+    ]
+   ],
+   "snowfall": [
+    [
+     "piano",
+     "07 Snowfall_1.ogg",
+     1044
+    ],
+    [
+     "piano",
+     "Snowfall (Looped ver.)_0.ogg",
+     856
+    ],
+    [
+     "piano",
+     "Snowfall_0.ogg",
+     1044
+    ]
+   ],
+   "chill-lofi-inspired": [
+    [
+     "piano",
+     "ChillLofi.ogg",
+     6334
+    ],
+    [
+     "piano",
+     "ChillLofiR.mp3",
+     2653
+    ],
+    [
+     "piano",
+     "ChillLofiR_0.mp3",
+     2653
+    ]
+   ],
+   "next-to-you": [
+    [
+     "emotional",
+     "Next to You.mp3",
+     1635
+    ]
+   ],
+   "emotional-piano-loop": [
+    [
+     "emotional",
+     "Piano Loop.wav",
+     4795
+    ],
+    [
+     "emotional",
+     "untitled.mp3",
+     544
+    ]
+   ],
+   "jrpg2-piano": [
+    [
+     "emotional",
+     "JRPG2 Piano.mp3",
+     630
+    ]
+   ],
+   "emotional-deluge": [
+    [
+     "emotional",
+     "This is Life.mp3",
+     794
+    ]
+   ],
+   "5-chiptunes-action": [
+    [
+     "epic",
+     "ending.mp3",
+     1078
+    ],
+    [
+     "epic",
+     "level1.mp3",
+     1570
+    ],
+    [
+     "epic",
+     "level2.mp3",
+     1571
+    ]
+   ],
+   "nes-shooter-music-5-tracks-3-jingles": [
+    [
+     "epic",
+     "Boss.ogg",
+     704
+    ],
+    [
+     "epic",
+     "Map.ogg",
+     401
+    ],
+    [
+     "epic",
+     "Mars.ogg",
+     505
+    ]
+   ],
+   "springs-pastorales": [
+    [
+     "pastoral",
+     "spring_-_pastorale_i.ogg",
+     5243
+    ],
+    [
+     "pastoral",
+     "spring_-_pastorale_i_0.ogg",
+     5243
+    ],
+    [
+     "pastoral",
+     "spring_-_pastorale_ii.ogg",
+     2387
+    ]
+   ],
+   "northumberland": "RuntimeError('too big')",
+   "medieval-the-old-tower-inn": [
+    [
+     "medieval",
+     "Loop_The_Old_Tower_Inn.wav",
+     8605
+    ],
+    [
+     "medieval",
+     "The_Old_Tower_Inn.mp3",
+     2476
+    ],
+    [
+     "medieval",
+     "The_Old_Tower_Inn_1.mp3",
+     2476
+    ]
+   ],
+   "medieval-the-bards-tale": [
+    [
+     "medieval",
+     "Loop_The_Bards_Tale.wav",
+     9945
+    ],
+    [
+     "medieval",
+     "The_Bards_Tale.mp3",
+     3721
+    ],
+    [
+     "medieval",
+     "The_Bards_Tale_1.mp3",
+     3721
+    ]
+   ],
+   "medieval-minstrel-dance": [
+    [
+     "medieval",
+     "Loop_Minstrel_Dance_0.wav",
+     19399
+    ],
+    [
+     "medieval",
+     "Minstrel_Dance.mp3",
+     5418
+    ],
+    [
+     "medieval",
+     "Minstrel_Dance_0.mp3",
+     5418
+    ]
+   ],
+   "fantasy-lament-for-a-warriors-soul": [
+    [
+     "medieval",
+     "Lament_for_a_Warriors_Soul.mp3",
+     3771
+    ],
+    [
+     "medieval",
+     "Lament_for_a_Warriors_Soul_0.mp3",
+     3771
+    ],
+    [
+     "medieval",
+     "Lament_for_a_Warriors_Soul_REUPLOAD.mp3",
+     6387
+    ]
+   ],
+   "background-space-track": [
+    [
+     "mystery",
+     "MyVeryOwnDeadShip.ogg",
+     4464
+    ]
+   ],
+   "i-swear-i-saw-it-background-track": [
+    [
+     "mystery",
+     "IswearIsawit.ogg",
+     4092
+    ],
+    [
+     "mystery",
+     "IswearIsawit_0.ogg",
+     4092
+    ]
+   ],
+   "shrine": [
+    [
+     "mystery",
+     "shrine_0.ogg",
+     755
+    ],
+    [
+     "mystery",
+     "shrine_1.ogg",
+     755
+    ]
+   ]
+  }
+ },
+ "vendor": {
+  "files": 51,
+  "total_mb": 135
+ }
+}
