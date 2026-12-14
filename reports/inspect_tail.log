@@ -1,9 +1,47 @@
-Blender 4.0.2
-Traceback (most recent call last):
-  File "/home/runner/work/toon-studio/toon-studio/studio/inspect_glb.py", line 26, in <module>
-    entry = {"size_kb": round(os.path.getsize(path) / 1024)}
-                              ^^^^^^^^^^^^^^^^^^^^^
-  File "<frozen genericpath>", line 62, in getsize
-FileNotFoundError: [Errno 2] No such file or directory: 'assets/ual2/Universal'
+port_fbx.py", line 22, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+Location: /usr/share/blender/scripts/modules/bpy/ops.py:109
+Error: Python: Traceback (most recent call last):
+  File "/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py", line 201, in execute
+    from . import import_fbx
+  File "/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py", line 22, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+Location: /usr/share/blender/scripts/modules/bpy/ops.py:109
+Error: Python: Traceback (most recent call last):
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/__init__.py", line 1709, in execute
+    return self.import_gltf2(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/__init__.py", line 1742, in import_gltf2
+    return self.unit_import(self.filepath, import_settings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/__init__.py", line 1747, in unit_import
+    from .blender.imp.gltf2_blender_gltf import BlenderGlTF
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_gltf.py", line 8, in <module>
+    from .gltf2_blender_scene import BlenderScene
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_scene.py", line 7, in <module>
+    from .gltf2_blender_node import BlenderNode
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blende... truncatedError: Python: Traceback (most recent call last):
+  File "/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py", line 201, in execute
+    from . import import_fbx
+  File "/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py", line 22, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+Location: /usr/share/blender/scripts/modules/bpy/ops.py:109
+Error: Python: Traceback (most recent call last):
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/__init__.py", line 1709, in execute
+    return self.import_gltf2(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/__init__.py", line 1742, in import_gltf2
+    return self.unit_import(self.filepath, import_settings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/__init__.py", line 1747, in unit_import
+    from .blender.imp.gltf2_blender_gltf import BlenderGlTF
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_gltf.py", line 8, in <module>
+    from .gltf2_blender_scene import BlenderScene
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_scene.py", line 7, in <module>
+    from .gltf2_blender_node import BlenderNode
+  File "/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blende... truncatedinspected 28 files
 
 Blender quit

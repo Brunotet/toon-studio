@@ -1,0 +1,28 @@
+assets/ual1/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb
+assets/ual1/Animation Library[Standard]/Unreal Engine/AL_Standard.fbx
+assets/ual1/Animation Library[Standard]/Unity/AnimationLibrary_Unity_Standard.fbx
+assets/qmen/FBX/Smooth_Male_Suit.fbx
+assets/qmen/FBX/Male_Casual.fbx
+assets/qmen/FBX/Smooth_Male_LongSleeve.fbx
+assets/qmen/FBX/Male_Suit.fbx
+assets/qmen/FBX/Smooth_Male_Shirt.fbx
+assets/qmen/FBX/Male_LongSleeve.fbx
+assets/qmen/FBX/Male_Shirt.fbx
+assets/qmen/FBX/Smooth_Male_Casual.fbx
+assets/cmu_samples/83_17.bvh
+assets/cmu_samples/01_03.bvh
+assets/cmu_samples/01_02.bvh
+assets/cmu_samples/01_01.bvh
+assets/cmu_samples/83_18.bvh
+assets/qwomen/FBX/Female_Dress.fbx
+assets/qwomen/FBX/Smooth_Female_Casual.fbx
+assets/qwomen/FBX/Smooth_Female_Alternative.fbx
+assets/qwomen/FBX/Smooth_Female_TankTop.fbx
+assets/qwomen/FBX/Smooth_Female_Dress.fbx
+assets/qwomen/FBX/Female_Alternative.fbx
+assets/qwomen/FBX/Female_TankTop.fbx
+assets/qwomen/FBX/Female_Casual.fbx
+assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Unity/Mannequin_F.fbx
+assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb
+assets/ual2/Universal Animation Library 2 [Standard]/Unity/UAL2_Standard.fbx
+assets/ual2/Universal Animation Library 2 [Standard]/Unreal-Godot/UAL2_Standard.glb

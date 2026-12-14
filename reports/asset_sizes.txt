@@ -1,0 +1,12 @@
+4.0K	assets/cmu_descriptions.json
+56K	assets/cmu_index.json
+68K	assets/cmu_index.txt
+9.2M	assets/cmu_samples
+212M	assets/music
+216K	assets/polyhaven_hdris.json
+112K	assets/polyhaven_models.json
+43M	assets/qmen
+33M	assets/qwomen
+67M	assets/sfx
+53M	assets/ual1
+38M	assets/ual2

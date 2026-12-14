@@ -1,0 +1,942 @@
+{
+ "ubc_itch_manual": {
+  "error": "AttributeError(\"'function' object has no attribute 'cookiejar'\")"
+ },
+ "heaven3d_tree": {
+  "branch": "main",
+  "license": "Apache-2.0",
+  "files": 1608,
+  "models": [
+   [
+    "packages/farscream/assets/models/Barrel_Explosive_Red.glb",
+    1481580
+   ],
+   [
+    "packages/farscream/assets/models/Barrel_Explosive_Red_LOD1.glb",
+    676208
+   ],
+   [
+    "packages/farscream/assets/models/Barrel_Explosive_Red_LOD3.glb",
+    537456
+   ],
+   [
+    "packages/farscream/assets/models/Barrel_Yellow_Damaged.glb",
+    1502956
+   ],
+   [
+    "packages/farscream/assets/models/Barrel_Yellow_Damaged_LOD1.glb",
+    537024
+   ],
+   [
+    "packages/farscream/assets/models/Barrel_Yellow_Damaged_LOD3.glb",
+    444288
+   ],
+   [
+    "packages/farscream/assets/models/Barrel_Yellow_Lid.glb",
+    961816
+   ],
+   [
+    "packages/farscream/assets/models/Barrier.glb",
+    732064
+   ],
+   [
+    "packages/farscream/assets/models/Barrier_LOD3.glb",
+    50108
+   ],
+   [
+    "packages/farscream/assets/models/Bunker_A.glb",
+    3554088
+   ],
+   [
+    "packages/farscream/assets/models/Bunker_B.glb",
+    3863488
+   ],
+   [
+    "packages/farscream/assets/models/Bunker_B_LOD3.glb",
+    443780
+   ],
+   [
+    "packages/farscream/assets/models/Bunker_C.glb",
+    2828176
+   ],
+   [
+    "packages/farscream/assets/models/Bunker_C_LOD3.glb",
+    204164
+   ],
+   [
+    "packages/farscream/assets/models/Campfire.glb",
+    1231264
+   ],
+   [
+    "packages/farscream/assets/models/Campfire_LOD2.glb",
+    223788
+   ],
+   [
+    "packages/farscream/assets/models/Campfire_LOD3.glb",
+    170272
+   ],
+   [
+    "packages/farscream/assets/models/CargoShip.glb",
+    8577232
+   ],
+   [
+    "packages/farscream/assets/models/CargoShip_LOD2.glb",
+    1003388
+   ],
+   [
+    "packages/farscream/assets/models/Chair.glb",
+    744580
+   ],
+   [
+    "packages/farscream/assets/models/Chair_LOD2.glb",
+    97268
+   ],
+   [
+    "packages/farscream/assets/models/Li2.glb",
+    11492048
+   ],
+   [
+    "packages/farscream/assets/models/Li2_LOD2.glb",
+    2475840
+   ],
+   [
+    "packages/farscream/assets/models/M3S.glb",
+    8256988
+   ],
+   [
+    "packages/farscream/assets/models/M3S_Wreck.glb",
+    8308364
+   ],
+   [
+    "packages/farscream/assets/models/SupplyCrate.glb",
+    1868640
+   ],
+   [
+    "packages/farscream/assets/models/Table.glb",
+    975008
+   ],
+   [
+    "packages/farscream/assets/models/Table_LOD2.glb",
+    155628
+   ],
+   [
+    "packages/farscream/assets/models/Tent.glb",
+    5594612
+   ],
+   [
+    "packages/farscream/assets/models/Tent_LOD2.glb",
+    495908
+   ],
+   [
+    "packages/farscream/assets/models/pickup_healthy.glb",
+    6044968
+   ],
+   [
+    "packages/farscream/assets/models/pickup_wreck.glb",
+    12111520
+   ],
+   [
+    "packages/farscream/assets/models/pickup_wreck_LOD3.glb",
+    5703372
+   ],
+   [
+    "packages/farscream/assets/models/soviet_radio_station.glb",
+    10003576
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/AKM.glb",
+    1116684
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/BaseballBat.glb",
+    938468
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/CombatKnife.glb",
+    845972
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/Compass.glb",
+    755120
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/Crossbow.glb",
+    1033016
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/DoubleBarrelShotgun.glb",
+    1071672
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/F1.glb",
+    1176300
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/FireAxe.glb",
+    906428
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/FlareGun.glb",
+    908588
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/Flashlight.glb",
+    882520
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/FragGrenade.glb",
+    873080
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/HuntingRifle.glb",
+    1304664
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/M1911.glb",
+    1086828
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/M1A.glb",
+    1134148
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/MP5.glb",
+    1137992
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/MolotovCocktail.glb",
+    958064
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/R870.glb",
+    1184012
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/Revolver.glb",
+    1046924
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/Syringe.glb",
+    688912
+   ],
+   [
+    "packages/hqfps_weapons/assets/models/Unarmed.glb",
+    2674108
+   ],
+   [
+    "packages/hqfps_weapons/assets/models_ammo/AmmoPack_.357M.glb",
+    31108
+   ],
+   [
+    "packages/hqfps_weapons/assets/models_ammo/AmmoPack_.45ACP.glb",
+    35080
+   ],
+   [
+    "packages/hqfps_weapons/assets/models_ammo/AmmoPack_5.56x45mm.glb",
+    20464
+   ],
+   [
+    "packages/hqfps_weapons/assets/models_ammo/AmmoPack_ShotgunShells.glb",
+    16432
+   ],
+   [
+    "packages/hqfps_weapons/assets/models_ammo/Crossbow_Arrow.glb",
+    9752
+   ],
+   [
+    "packages/hqfps_weapons/assets/models_ammo/FlareGun_Flare.glb",
+    11964
+   ]
+  ],
+  "n_models": 106,
+  "mh_paths": [
+   [
+    "docs/wiki/MakeHuman-Characters.md",
+    14338
+   ],
+   [
+    "packages/mh_characters/ASSETS_LICENSE.md",
+    3123
+   ],
+   [
+    "packages/mh_characters/assets/anims/library.npz",
+    2494152
+   ],
+   [
+    "packages/mh_characters/assets/catalog.json",
+    270524
+   ],
+   [
+    "packages/mh_characters/assets/core.npz",
+    481084
+   ],
+   [
+    "packages/mh_characters/assets/parts/aethelraed_flapper_dress.npz",
+    195344
+   ],
+   [
+    "packages/mh_characters/assets/parts/aethelraed_unraed_cloche_hat.npz",
+    14944
+   ],
+   [
+    "packages/mh_characters/assets/parts/afro01.npz",
+    45333
+   ],
+   [
+    "packages/mh_characters/assets/parts/bob01.npz",
+    132097
+   ],
+   [
+    "packages/mh_characters/assets/parts/bob02.npz",
+    43989
+   ],
+   [
+    "packages/mh_characters/assets/parts/braid01.npz",
+    105453
+   ],
+   [
+    "packages/mh_characters/assets/parts/cortu_cargo_pants.npz",
+    7350
+   ],
+   [
+    "packages/mh_characters/assets/parts/cortu_floppy_overknee_shoes.npz",
+    51481
+   ],
+   [
+    "packages/mh_characters/assets/parts/cortu_jeans_shorts.npz",
+    9742
+   ],
+   [
+    "packages/mh_characters/assets/parts/cortu_shaggy_green_hair.npz",
+    23964
+   ],
+   [
+    "packages/mh_characters/assets/parts/cortu_short_messy_hair.npz",
+    20302
+   ],
+   [
+    "packages/mh_characters/assets/parts/cortu_straight_bangs.npz",
+    21493
+   ],
+   [
+    "packages/mh_characters/assets/parts/cortu_strawberry_cloud_hair.npz",
+    13125
+   ],
+   [
+    "packages/mh_characters/assets/parts/cortu_t-bar.npz",
+    16871
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hair_01.npz",
+    79129
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hair_02.npz",
+    62292
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hair_05.npz",
+    77756
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hair_06.npz",
+    198813
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero-heroine_gloves_1.npz",
+    72413
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero-heroine_gloves_2.npz",
+    186428
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero-heroine_gloves_3.npz",
+    228289
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero-heroine_gloves_4.npz",
+    239802
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero-heroine_gloves_5.npz",
+    82381
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero-heroine_hood_1.npz",
+    45920
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero-heroine_hood_2.npz",
+    63852
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_boots_1.npz",
+    46047
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_boots_2.npz",
+    37793
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_boots_3.npz",
+    37880
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_boots_4.npz",
+    38062
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_boots_5.npz",
+    162409
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_gem.npz",
+    4163
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_mask_1.npz",
+    66159
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_mask_2.npz",
+    712038
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_mask_3.npz",
+    28773
+   ],
+   [
+    "packages/mh_characters/assets/parts/culturalibre_hero_mask_4.npz",
+    23384
+   ]
+  ],
+  "license_files": [
+   "LICENSE",
+   "README.md",
+   "README_PYPI.md",
+   "docs/wiki/README.md",
+   "packages/farscream/ASSETS_LICENSE.md",
+   "packages/farscream/README.md",
+   "packages/hqfps_weapons/ASSETS_LICENSE.md",
+   "packages/mh_characters/ASSETS_LICENSE.md",
+   "packages/tropical_islands/ASSETS_LICENSE.md",
+   "src/README.md",
+   "tests/importers/README.md",
+   "tests/importers/assets/licenses/AlphaBlendModeTest.md"
+  ]
+ },
+ "oga_sfx": {
+  "packs": {
+   "level-up-power-up-coin-get-13-sounds": [
+    [
+     "SoundPack01-Preview.mp3",
+     512879
+    ],
+    [
+     "SoundPack01.zip",
+     6780792
+    ],
+    [
+     "SoundPack01-Preview.mp3.ogg",
+     404600
+    ]
+   ],
+   "different-steps-on-wood-stone-leaves-gravel-and-mud": [
+    [
+     "[kdd]DifferentSteps_0.zip",
+     77711
+    ],
+    [
+     "steps_preview.mp3.ogg",
+     44068
+    ],
+    [
+     "steps_preview.mp3",
+     60445
+    ]
+   ],
+   "wind1": [
+    [
+     "wind1.wav.mp3",
+     480235
+    ],
+    [
+     "wind1.wav.ogg",
+     444767
+    ],
+    [
+     "wind1.wav",
+     5291948
+    ],
+    [
+     "wind2.wav",
+     5291948
+    ],
+    [
+     "wind3.wav",
+     5291948
+    ],
+    [
+     "wind4.wav",
+     5291948
+    ]
+   ],
+   "atmospheric-interaction-sound-pack": [
+    [
+     "montageAudio-20120619@031244.ogg.mp3",
+     1646295
+    ],
+    [
+     "montageAudio-20120619@031244.ogg",
+     1080237
+    ]
+   ],
+   "80-cc0-rpg-sfx": [
+    [
+     "80-CC0-RPG-SFX_0.zip",
+     1845114
+    ],
+    [
+     "rpg_sfx_prev_0.ogg.mp3",
+     779136
+    ],
+    [
+     "rpg_sfx_prev_0.ogg",
+     1809083
+    ]
+   ],
+   "rpg-sound-pack": [
+    [
+     "montageAudio-20120206@223055.mp3.ogg",
+     788297
+    ],
+    [
+     "montageAudio-20120206@223055.mp3",
+     1105084
+    ],
+    [
+     "rpg_sound_pack.zip",
+     12465564
+    ]
+   ],
+   "54-casino-sound-effects-cards-dice-chips": [
+    [
+     "casinoSoundsPreview.mp3.ogg",
+     352249
+    ],
+    [
+     "casinoSoundsPreview.mp3",
+     570734
+    ],
+    [
+     "kenney_casino-audio.zip",
+     876839
+    ]
+   ],
+   "swishes-sound-pack": [
+    [
+     "swishprev.mp3.ogg",
+     27156
+    ],
+    [
+     "swishes.zip",
+     385150
+    ],
+    [
+     "swishprev.mp3",
+     27585
+    ]
+   ],
+   "50-rpg-sound-effects": [
+    [
+     "RPGsounds_Kenney.zip",
+     690952
+    ],
+    [
+     "rpgPreview.ogg.mp3",
+     418560
+    ],
+    [
+     "rpgPreview.ogg",
+     505975
+    ]
+   ],
+   "battle-sound-effects": [
+    [
+     "montageAudio-20120408@143435.mp3.ogg",
+     27871
+    ],
+    [
+     "battle_sound_effects_0.zip",
+     220956
+    ],
+    [
+     "montageAudio-20120408@143435.mp3",
+     38452
+    ]
+   ],
+   "loopable-dungeon-ambience": [
+    [
+     "dungeon_ambient_1.ogg.mp3",
+     1509504
+    ],
+    [
+     "dungeon_ambient_1.ogg",
+     1626352
+    ],
+    [
+     "dungeon_ambient_1_0.ogg",
+     1626352
+    ]
+   ]
+  },
+  "files": 556,
+  "sample": [
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/beltHandle1.ogg (10KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/beltHandle1.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/beltHandle2.ogg (15KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/beltHandle2.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookClose.ogg (9KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookClose.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookFlip1.ogg (17KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookFlip1.ogg.sfk (1KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookFlip2.ogg (12KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookFlip2.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookFlip3.ogg (8KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookFlip3.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookOpen.ogg (8KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookOpen.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookPlace1.ogg (9KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookPlace1.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookPlace2.ogg (10KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookPlace2.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookPlace3.ogg (9KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/bookPlace3.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/chop.ogg (9KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/chop.ogg.sfk (0KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/cloth1.ogg (16KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/cloth1.ogg.sfk (1KB)",
+   "50-rpg-sound-effects/RPGsounds_Kenney/OGG/cloth2.ogg (11KB)"
+  ]
+ },
+ "oga_music": {
+  "slugs": [
+   "5-chiptunes-action",
+   "crystal-cave-song18",
+   "battle-theme-a",
+   "town-theme-rpg",
+   "free-music-pack",
+   "loading-screen-loop",
+   "the-field-of-dreams",
+   "nes-shooter-music-5-tracks-3-jingles",
+   "menu-music",
+   "cyberpunk-moonlight-sonata",
+   "another-space-background-track",
+   "creepy-forest-f",
+   "cave-theme",
+   "4-chiptunes-adventure"
+  ],
+  "packs": {
+   "5-chiptunes-action": [
+    [
+     "5 Action Chiptunes By Juhani Junkala.zip",
+     49639688
+    ],
+    [
+     "ending.mp3.ogg",
+     801530
+    ],
+    [
+     "level1.mp3.ogg",
+     1340209
+    ],
+    [
+     "level2.mp3.ogg",
+     1299159
+    ],
+    [
+     "level3.mp3.ogg",
+     1457051
+    ],
+    [
+     "title screen.mp3.ogg",
+     242371
+    ]
+   ],
+   "crystal-cave-song18": [
+    [
+     "song18.mp3.ogg",
+     547238
+    ],
+    [
+     "song18.mp3",
+     534852
+    ],
+    [
+     "song18_0.mp3",
+     534852
+    ]
+   ],
+   "battle-theme-a": [
+    [
+     "battleThemeA_0.mp3.ogg",
+     1360174
+    ],
+    [
+     "battleThemeA.mp3",
+     3289143
+    ],
+    [
+     "battleThemeA_0.mp3",
+     3289143
+    ]
+   ],
+   "town-theme-rpg": [
+    [
+     "TownTheme.mp3",
+     1316581
+    ],
+    [
+     "TownTheme_0.mp3",
+     1316581
+    ],
+    [
+     "TownTheme_0.mp3.ogg",
+     1296257
+    ]
+   ],
+   "free-music-pack": [
+    [
+     "Alexander Ehlers - Free Music Pack.zip",
+     31380370
+    ],
+    [
+     "Warped.mp3",
+     4567166
+    ],
+    [
+     "Warped.mp3.ogg",
+     1626876
+    ],
+    [
+     "montage-music-20130526@200928.ogg.mp3",
+     1178597
+    ],
+    [
+     "montage-music-20130526@200928.ogg",
+     932175
+    ]
+   ],
+   "loading-screen-loop": [
+    [
+     "TremLoadingloopl.wav",
+     3641852
+    ],
+    [
+     "b423b42.wav.mp3",
+     331008
+    ],
+    [
+     "b423b42.wav.ogg",
+     257844
+    ],
+    [
+     "b423b42.wav",
+     3963916
+    ]
+   ],
+   "the-field-of-dreams": [
+    [
+     "the_field_of_dreams.mp3.ogg",
+     1183996
+    ],
+    [
+     "the_field_of_dreams.mp3",
+     3385581
+    ]
+   ],
+   "nes-shooter-music-5-tracks-3-jingles": [
+    [
+     "Boss.ogg",
+     721349
+    ],
+    [
+     "FTM.zip",
+     49200
+    ],
+    [
+     "Map.ogg",
+     410694
+    ],
+    [
+     "Mars.ogg",
+     517802
+    ],
+    [
+     "Mercury.ogg",
+     456779
+    ],
+    [
+     "Venus.ogg",
+     294155
+    ]
+   ],
+   "menu-music": [
+    [
+     "awesomeness.wav.mp3",
+     764029
+    ],
+    [
+     "awesomeness.wav.ogg",
+     651422
+    ],
+    [
+     "awesomeness.wav",
+     8418176
+    ]
+   ],
+   "cyberpunk-moonlight-sonata": [
+    [
+     "Cyberpunk Moonlight Sonata v2.mp3",
+     2338920
+    ],
+    [
+     "Cyberpunk Moonlight Sonata v2_0.mp3",
+     2338920
+    ],
+    [
+     "Cyberpunk Moonlight Sonata_0.mp3",
+     2338920
+    ],
+    [
+     "Cyberpunk Moonlight Sonata v2_0.mp3.ogg",
+     1781467
+    ]
+   ],
+   "another-space-background-track": [
+    [
+     "ObservingTheStar.ogg",
+     786458
+    ],
+    [
+     "ObservingTheStar.zip",
+     786020
+    ],
+    [
+     "ObservingTheStar.ogg.mp3",
+     2152036
+    ]
+   ],
+   "creepy-forest-f": [
+    [
+     "forest.ogg.mp3",
+     3456522
+    ],
+    [
+     "forest.ogg",
+     10806965
+    ]
+   ],
+   "cave-theme": [
+    [
+     "cave themeb4.ogg.mp3",
+     4480522
+    ],
+    [
+     "cave themeb4.ogg",
+     3203408
+    ]
+   ],
+   "4-chiptunes-adventure": [
+    [
+     "Juhani Junkala [Chiptune Adventures] 1. Stage 1.ogg",
+     1691690
+    ],
+    [
+     "Juhani Junkala [Chiptune Adventures] 2. Stage 2.ogg",
+     2470125
+    ],
+    [
+     "Juhani Junkala [Chiptune Adventures] 3. Boss Fight.ogg",
+     3025318
+    ],
+    [
+     "Juhani Junkala [Chiptune Adventures] 4. Stage Select.ogg",
+     938870
+    ],
+    [
+     "Juhani Junkala [Chiptune Adventures] OGG.zip",
+     8103420
+    ],
+    [
+     "Juhani Junkala [Chiptune Adventures] WAV.zip",
+     32145935
+    ]
+   ]
+  },
+  "files": 79,
+  "sample": [
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] 1. Stage 1.ogg (1652KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] 2. Stage 2.ogg (2412KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.ogg (2954KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] 4. Stage Select.ogg (916KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] OGG/INFO.txt (0KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] OGG/Juhani Junkala [Chiptune Adventures] 1. Stage 1.ogg (1652KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] OGG/Juhani Junkala [Chiptune Adventures] 2. Stage 2.ogg (2412KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] OGG/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.ogg (2954KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] OGG/Juhani Junkala [Chiptune Adventures] 4. Stage Select.ogg (916KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] WAV/INFO.txt (0KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 1. Stage 1.wav (7089KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 2. Stage2.wav (9666KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.wav (12357KB)",
+   "4-chiptunes-adventure/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 4. Stage Select.wav (3676KB)",
+   "5-chiptunes-action/5 Action Chiptunes By Juhani Junkala/INFO.txt (0KB)",
+   "5-chiptunes-action/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Ending.wav (7692KB)",
+   "5-chiptunes-action/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Level 1.wav (12791KB)",
+   "5-chiptunes-action/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Level 2.wav (12540KB)",
+   "5-chiptunes-action/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Level 3.wav (14108KB)",
+   "5-chiptunes-action/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Title Screen.wav (1945KB)",
+   "5-chiptunes-action/ending.mp3.ogg (782KB)",
+   "5-chiptunes-action/level1.mp3.ogg (1308KB)",
+   "5-chiptunes-action/level2.mp3.ogg (1268KB)",
+   "5-chiptunes-action/level3.mp3.ogg (1422KB)",
+   "5-chiptunes-action/title screen.mp3.ogg (236KB)"
+  ]
+ },
+ "cmu_index_text": {
+  "lines": 2555,
+  "head": [
+   "Carnegie-Mellon Graphics Lab Motion Capture Database",
+   "  full file listing with descriptions, word processor format",
+   "  v1.00 last update July 20, 2008",
+   "Compiled from the individual CMU index files by B. Hahne",
+   "CMU's description database doesn't always give a description.  In",
+   "those cases, this file lists the description as \u201cUnknown\u201d.",
+   "CMU free motion capture database on the web: http://mocap.cs.cmu.edu",
+   "BVH conversions of CMU motion capture database and others: see www.cgspeed.com",
+   "CMU says: \u201cWhen browsing for motions, start with the higher numbered",
+   "subjects first. The lower numbers contain some of our earliest motion",
+   "capture sessions, and may not be as high quality.\u201d",
+   "Subject #1 (climb, swing, hang on playground equipment)",
+   "01_01\tplayground - forward jumps, turn around",
+   "01_02\tplayground - climb",
+   "01_03\tplayground - climb, hang, swing",
+   "01_04\tplayground - climb",
+   "01_05\tplayground - climb, go under",
+   "01_06\tplayground - climb, sit, dangle legs, descend",
+   "01_07\tplayground - climb, sit, dangle legs, jump down",
+   "01_08\tplayground - climb, sit, dangle legs, rock back, lower self to ground",
+   "01_09\tplayground - climb, hang, hold self up with arms straight, swing, drop, sit, dangle legs, go under",
+   "01_10\tplayground - climb, swing, lean back, drop",
+   "01_11\tplayground - climb, hang, lean over, jump down",
+   "01_12\tplayground - climb, pull up, dangle, sit, lower self to ground",
+   "01_13\tplayground - climb, go under, jump down",
+   "01_14\tplayground - climb, jump down, dangle, legs push off against",
+   "Subject #2 (various expressions and human behaviors)",
+   "02_01\twalk",
+   "02_02\twalk",
+   "02_03\trun/jog"
+  ]
+ }
+}

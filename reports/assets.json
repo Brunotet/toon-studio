@@ -39,21 +39,93 @@
  },
  "gdrive_men": {
   "run": {
-   "rc": 1,
+   "rc": 0,
    "out": "Processing file 1IpNx3c5d8iDEnFPKAzCplCIc6bF_Leve Smooth_Male_Casual.obj\nProcessing file 1LyGMwY3PPH_FtL7LscODQhrQe3CBf8DJ Smooth_Male_LongSleeve.mtl\nProcessing file 1SgEbHmw9n9sVMKetvG5H6pM32Kl9dlAT Smooth_Male_LongSleeve.obj\nProcessing file 1ZyDWthSN9kDycNWuSUtauSksvmMeeCoW Smooth_Male_Shirt.mtl\nProcessing file 1nMImAHMRHl3XcMHQ26h2CIFPM40DHtJ9 Smooth_Male_Shirt.obj\nProcessing file 1vjnBnyX9p6VWo-MdXO6PCgLG2BLoKfNM Smooth_Male_Suit.mtl\nProcessing file 1jZ23RwCcOX_E6Pl6AdonfdyghD5bi3zC Smooth_Male_Suit.obj\nProcessing file 1xYqAAF2Mo_PvgJsHq-0To8AlZkiq_o7Y License.txt\nProcessing file 1ochqNbQ9uGbczEhTJmkReJa8mlSpZDwe Preview.jpg\nProcessing file 1rFmmJp49sS10dXl9ZdGrVBwVKRSRsV9m Preview2.gif\n",
-   "err": "th_Male_Suit.fbx\n- assets/qmen/OBJ/Male_Casual.mtl\n- assets/qmen/OBJ/Male_Casual.obj\n- assets/qmen/OBJ/Male_LongSleeve.mtl\n- assets/qmen/OBJ/Male_LongSleeve.obj\n- assets/qmen/OBJ/Male_Shirt.mtl\n- assets/qmen/OBJ/Male_Shirt.obj\n- assets/qmen/OBJ/Male_Suit.mtl\n- assets/qmen/OBJ/Male_Suit.obj\n- assets/qmen/OBJ/Smooth_Male_Casual.mtl\n- assets/qmen/OBJ/Smooth_Male_Casual.obj\n- assets/qmen/OBJ/Smooth_Male_LongSleeve.mtl\n- assets/qmen/OBJ/Smooth_Male_LongSleeve.obj\n- assets/qmen/OBJ/Smooth_Male_Shirt.mtl\n- assets/qmen/OBJ/Smooth_Male_Shirt.obj\n- assets/qmen/OBJ/Smooth_Male_Suit.mtl\n- assets/qmen/OBJ/Smooth_Male_Suit.obj\n- assets/qmen/License.txt\n- assets/qmen/Preview.jpg\n- assets/qmen/Preview2.gif\n"
+   "err": "tudio/assets/qmen/License.txt\n\n  0%|          | 0.00/364 [00:00<?, ?B/s]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 364/364 [00:00<00:00, 2.30MB/s]\nDownloading...\nFrom: https://drive.google.com/uc?id=1ochqNbQ9uGbczEhTJmkReJa8mlSpZDwe\nTo: /home/runner/work/toon-studio/toon-studio/assets/qmen/Preview.jpg\n\n  0%|          | 0.00/157k [00:00<?, ?B/s]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 157k/157k [00:00<00:00, 8.00MB/s]\nDownloading...\nFrom: https://drive.google.com/uc?id=1rFmmJp49sS10dXl9ZdGrVBwVKRSRsV9m\nTo: /home/runner/work/toon-studio/toon-studio/assets/qmen/Preview2.gif\n\n  0%|          | 0.00/10.0M [00:00<?, ?B/s]\n 89%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589 | 8.91M/10.0M [00:00<00:00, 37.6MB/s]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 10.0M/10.0M [00:00<00:00, 41.3MB/s]\nDownload completed\n"
   },
-  "files": 0,
-  "sample": []
+  "files": 36,
+  "sample": [
+   "Blends/Male_Casual.blend (1591KB)",
+   "Blends/Male_LongSleeve.blend (1598KB)",
+   "Blends/Male_Shirt.blend (1603KB)",
+   "Blends/Male_Suit.blend (1699KB)",
+   "Blends/Smooth_Male_Casual.blend (2021KB)",
+   "Blends/Smooth_Male_LongSleeve.blend (2057KB)",
+   "Blends/Smooth_Male_Shirt.blend (2035KB)",
+   "Blends/Smooth_Male_Suit.blend (2383KB)",
+   "Blends/Tie.png (18KB)",
+   "FBX/Male_Casual.fbx (1932KB)",
+   "FBX/Male_LongSleeve.fbx (1935KB)",
+   "FBX/Male_Shirt.fbx (1934KB)",
+   "FBX/Male_Suit.fbx (1946KB)",
+   "FBX/Smooth_Male_Casual.fbx (2072KB)",
+   "FBX/Smooth_Male_LongSleeve.fbx (2086KB)",
+   "FBX/Smooth_Male_Shirt.fbx (2075KB)",
+   "FBX/Smooth_Male_Suit.fbx (2107KB)",
+   "License.txt (0KB)",
+   "OBJ/Male_Casual.mtl (1KB)",
+   "OBJ/Male_Casual.obj (88KB)",
+   "OBJ/Male_LongSleeve.mtl (0KB)",
+   "OBJ/Male_LongSleeve.obj (93KB)",
+   "OBJ/Male_Shirt.mtl (1KB)",
+   "OBJ/Male_Shirt.obj (88KB)",
+   "OBJ/Male_Suit.mtl (1KB)",
+   "OBJ/Male_Suit.obj (133KB)",
+   "OBJ/Smooth_Male_Casual.mtl (1KB)",
+   "OBJ/Smooth_Male_Casual.obj (379KB)",
+   "OBJ/Smooth_Male_LongSleeve.mtl (0KB)",
+   "OBJ/Smooth_Male_LongSleeve.obj (403KB)",
+   "OBJ/Smooth_Male_Shirt.mtl (1KB)",
+   "OBJ/Smooth_Male_Shirt.obj (380KB)",
+   "OBJ/Smooth_Male_Suit.mtl (1KB)",
+   "OBJ/Smooth_Male_Suit.obj (578KB)",
+   "Preview.jpg (153KB)",
+   "Preview2.gif (9783KB)"
+  ]
  },
  "gdrive_women": {
   "run": {
-   "rc": 1,
+   "rc": 0,
    "out": "KqlGcfnAFKSUbB9 Smooth_Female_Alternative.mtl\nProcessing file 1BHnKKg1z9dHuhpwkO75tFCwCv6Dxl4ek Smooth_Female_Alternative.obj\nProcessing file 12qkPKPld7vABpAm24smR9LFsm0t3YK6o Smooth_Female_Casual.mtl\nProcessing file 1ZfhS_dCfwrEiq7ORpiIoMxE3_7TLY3pL Smooth_Female_Casual.obj\nProcessing file 15dNmwv1XCwIomrSF4hNgX6N6RPv1Ly7o Smooth_Female_Dress.mtl\nProcessing file 14JkOEtYlRtzf8OqA6mtBFL2aOhrErWFs Smooth_Female_Dress.obj\nProcessing file 1vIwXn6Unz7sKzrJEJ8JG6OLgEu-pP00M Smooth_Female_TankTop.mtl\nProcessing file 1T-kR3NEbIo7LweVpr_Ac9ot6zPBJ2rjc Smooth_Female_TankTop.obj\nProcessing file 1sUdm3LyKF5KL6DtnOsK0q0A9KAfjVG_3 License.txt\nProcessing file 1MhbGBYah0Ax2UGwnQaRxo-j5o-Bo58MI Preview.png\n",
-   "err": "tl\n- assets/qwomen/OBJ/Female_Alternative.obj\n- assets/qwomen/OBJ/Female_Casual.mtl\n- assets/qwomen/OBJ/Female_Casual.obj\n- assets/qwomen/OBJ/Female_Dress.mtl\n- assets/qwomen/OBJ/Female_Dress.obj\n- assets/qwomen/OBJ/Female_TankTop.mtl\n- assets/qwomen/OBJ/Female_TankTop.obj\n- assets/qwomen/OBJ/Smooth_Female_Alternative.mtl\n- assets/qwomen/OBJ/Smooth_Female_Alternative.obj\n- assets/qwomen/OBJ/Smooth_Female_Casual.mtl\n- assets/qwomen/OBJ/Smooth_Female_Casual.obj\n- assets/qwomen/OBJ/Smooth_Female_Dress.mtl\n- assets/qwomen/OBJ/Smooth_Female_Dress.obj\n- assets/qwomen/OBJ/Smooth_Female_TankTop.mtl\n- assets/qwomen/OBJ/Smooth_Female_TankTop.obj\n- assets/qwomen/License.txt\n- assets/qwomen/Preview.png\n"
+   "err": "me/runner/work/toon-studio/toon-studio/assets/qwomen/OBJ/Smooth_Female_TankTop.obj\n\n  0%|          | 0.00/433k [00:00<?, ?B/s]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 433k/433k [00:00<00:00, 13.1MB/s]\nDownloading...\nFrom: https://drive.google.com/uc?id=1sUdm3LyKF5KL6DtnOsK0q0A9KAfjVG_3\nTo: /home/runner/work/toon-studio/toon-studio/assets/qwomen/License.txt\n\n  0%|          | 0.00/364 [00:00<?, ?B/s]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 364/364 [00:00<00:00, 2.48MB/s]\nDownloading...\nFrom: https://drive.google.com/uc?id=1MhbGBYah0Ax2UGwnQaRxo-j5o-Bo58MI\nTo: /home/runner/work/toon-studio/toon-studio/assets/qwomen/Preview.png\n\n  0%|          | 0.00/737k [00:00<?, ?B/s]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 737k/737k [00:00<00:00, 19.3MB/s]\nDownload completed\n"
   },
-  "files": 0,
-  "sample": []
+  "files": 34,
+  "sample": [
+   "Blend/Female_Alternative.blend (1574KB)",
+   "Blend/Female_Casual.blend (1628KB)",
+   "Blend/Female_Dress.blend (1622KB)",
+   "Blend/Female_TankTop.blend (1616KB)",
+   "Blend/Smooth_Female_Alternative.blend (1933KB)",
+   "Blend/Smooth_Female_Casual.blend (1949KB)",
+   "Blend/Smooth_Female_Dress.blend (2036KB)",
+   "Blend/Smooth_Female_TankTop.blend (2072KB)",
+   "FBX/Female_Alternative.fbx (1936KB)",
+   "FBX/Female_Casual.fbx (1946KB)",
+   "FBX/Female_Dress.fbx (1925KB)",
+   "FBX/Female_TankTop.fbx (1934KB)",
+   "FBX/Smooth_Female_Alternative.fbx (2057KB)",
+   "FBX/Smooth_Female_Casual.fbx (2054KB)",
+   "FBX/Smooth_Female_Dress.fbx (2057KB)",
+   "FBX/Smooth_Female_TankTop.fbx (2040KB)",
+   "License.txt (0KB)",
+   "OBJ/Female_Alternative.mtl (1KB)",
+   "OBJ/Female_Alternative.obj (95KB)",
+   "OBJ/Female_Casual.mtl (1KB)",
+   "OBJ/Female_Casual.obj (134KB)",
+   "OBJ/Female_Dress.mtl (0KB)",
+   "OBJ/Female_Dress.obj (85KB)",
+   "OBJ/Female_TankTop.mtl (1KB)",
+   "OBJ/Female_TankTop.obj (127KB)",
+   "OBJ/Smooth_Female_Alternative.mtl (1KB)",
+   "OBJ/Smooth_Female_Alternative.obj (342KB)",
+   "OBJ/Smooth_Female_Casual.mtl (1KB)",
+   "OBJ/Smooth_Female_Casual.obj (353KB)",
+   "OBJ/Smooth_Female_Dress.mtl (0KB)",
+   "OBJ/Smooth_Female_Dress.obj (366KB)",
+   "OBJ/Smooth_Female_TankTop.mtl (1KB)",
+   "OBJ/Smooth_Female_TankTop.obj (423KB)",
+   "Preview.png (719KB)"
+  ]
  },
  "cmu_tree": {
   "branch": "master",
@@ -109,20 +181,7 @@
   "head": "<html>\n\n<head>\n\n<title>Carnegie Mellon University - CMU Graphics Lab - motion capture library</title>\n\n<!-- Last updated by Bonnie Jang - December 2002 -->\n\n<meta name=\"description\" content=\"Search through the CMU Graphics Lab online motion capture database to find free mocap data for your research "
  },
  "sonniss_index": {
-  "entries": 276,
-  "audio": 230,
-  "sample_names": [
-   "Alexander Kopeikin - Moscow Ambience/ambience detail, renewal works in old tenant building, changing floor tiles, ORTF stereo.wav",
-   "__MACOSX/Alexander Kopeikin - Moscow Ambience/._ambience detail, renewal works in old tenant building, changing floor tiles, ORTF stereo.wav",
-   "Alexander Kopeikin - Moscow Ambience/crowd, concert hall lobby, stand-up party, people talking and toasting, XY stereo.wav",
-   "__MACOSX/Alexander Kopeikin - Moscow Ambience/._crowd, concert hall lobby, stand-up party, people talking and toasting, XY stereo.wav",
-   "Alexander Kopeikin - Moscow Ambience/Moscow metro, platform, trains arrive and depart, Rechnoi Vokzal station, ORTF stereo.wav",
-   "__MACOSX/Alexander Kopeikin - Moscow Ambience/._Moscow metro, platform, trains arrive and depart, Rechnoi Vokzal station, ORTF stereo.wav",
-   "Alexander Kopeikin - Moscow Ambience/room tone, large cafe in university, loud conversations, A-B stereo.wav",
-   "__MACOSX/Alexander Kopeikin - Moscow Ambience/._room tone, large cafe in university, loud conversations, A-B stereo.wav"
-  ],
-  "extracted": "Coll Anderson - Traditional Sirens/EFX INT Emergency Radio Broadcast 07.wav",
-  "extracted_kb": 12402
+  "error": "RemoteIOError('403 Client Error: Forbidden for url: https://downloads.sonniss.com/Sonniss.com%20-%20GDC%20-%20Game%20Audio%20Bundle%201of5.zip')"
  },
  "polyhaven": {
   "hdris": {
@@ -160,9 +219,9 @@
   "glb": {
    "count": 3,
    "sample": [
+    "assets/ual1/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb",
     "assets/ual2/Universal Animation Library 2 [Standard]/Unreal-Godot/UAL2_Standard.glb",
-    "assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb",
-    "assets/ual1/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb"
+    "assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb"
    ]
   },
   "gltf": {
@@ -170,35 +229,40 @@
    "sample": []
   },
   "fbx": {
-   "count": 4,
+   "count": 20,
    "sample": [
-    "assets/ual2/Universal Animation Library 2 [Standard]/Unity/UAL2_Standard.fbx",
-    "assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Unity/Mannequin_F.fbx",
     "assets/ual1/Animation Library[Standard]/Unreal Engine/AL_Standard.fbx",
-    "assets/ual1/Animation Library[Standard]/Unity/AnimationLibrary_Unity_Standard.fbx"
+    "assets/ual1/Animation Library[Standard]/Unity/AnimationLibrary_Unity_Standard.fbx",
+    "assets/qmen/FBX/Smooth_Male_Suit.fbx",
+    "assets/qmen/FBX/Male_Casual.fbx",
+    "assets/qmen/FBX/Smooth_Male_LongSleeve.fbx",
+    "assets/qmen/FBX/Male_Suit.fbx"
    ]
   },
   "bvh": {
    "count": 5,
    "sample": [
-    "assets/cmu_samples/83_18.bvh",
-    "assets/cmu_samples/01_02.bvh",
     "assets/cmu_samples/83_17.bvh",
+    "assets/cmu_samples/01_03.bvh",
+    "assets/cmu_samples/01_02.bvh",
     "assets/cmu_samples/01_01.bvh",
-    "assets/cmu_samples/01_03.bvh"
+    "assets/cmu_samples/83_18.bvh"
    ]
   },
   "blend": {
-   "count": 1,
+   "count": 17,
    "sample": [
-    "assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Mannequin_F.blend"
+    "assets/qmen/Blends/Smooth_Male_Suit.blend",
+    "assets/qmen/Blends/Male_Suit.blend",
+    "assets/qmen/Blends/Smooth_Male_LongSleeve.blend",
+    "assets/qmen/Blends/Male_Casual.blend",
+    "assets/qmen/Blends/Male_LongSleeve.blend",
+    "assets/qmen/Blends/Smooth_Male_Casual.blend"
    ]
   },
   "wav": {
-   "count": 1,
-   "sample": [
-    "assets/sonniss_test/Coll Anderson - Traditional Sirens/EFX INT Emergency Radio Broadcast 07.wav"
-   ]
+   "count": 0,
+   "sample": []
   },
   "ogg": {
    "count": 0,

@@ -1,0 +1,342 @@
+{
+ "assets/ual1/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb": {
+  "size_kb": 6515,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/__init__.py\", line 1709, in execute\\n    return self.import_gltf2(context)\\n  ",
+  "trace": "blender_scene import BlenderScene\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_scene.py\", line 7, in <module>\n    from .gltf2_blender_node import BlenderNode\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_node.py\", line 10, in <module>\n    from .gltf2_blender_mesh import BlenderMesh\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_mesh.py\", line 7, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/ual1/Animation Library[Standard]/Unreal Engine/AL_Standard.fbx": {
+  "size_kb": 24274,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/ual1/Animation Library[Standard]/Unity/AnimationLibrary_Unity_Standard.fbx": {
+  "size_kb": 20140,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qmen/FBX/Smooth_Male_Suit.fbx": {
+  "size_kb": 2108,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qmen/FBX/Male_Casual.fbx": {
+  "size_kb": 1932,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qmen/FBX/Smooth_Male_LongSleeve.fbx": {
+  "size_kb": 2086,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qmen/FBX/Male_Suit.fbx": {
+  "size_kb": 1947,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qmen/FBX/Smooth_Male_Shirt.fbx": {
+  "size_kb": 2075,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qmen/FBX/Male_LongSleeve.fbx": {
+  "size_kb": 1935,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qmen/FBX/Male_Shirt.fbx": {
+  "size_kb": 1934,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qmen/FBX/Smooth_Male_Casual.fbx": {
+  "size_kb": 2073,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/cmu_samples/83_17.bvh": {
+  "size_kb": 392,
+  "armatures": 1,
+  "meshes": [],
+  "bones": 31,
+  "bone_names": [
+   "Hips",
+   "LHipJoint",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RHipJoint",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Neck",
+   "Neck1",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftFingerBase",
+   "LeftHandIndex1",
+   "LThumb",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightFingerBase",
+   "RightHandIndex1",
+   "RThumb"
+  ],
+  "rig_height_m": 6.941,
+  "scene_fps": 120.00047922325778,
+  "actions": {
+   "83_17": 4.37
+  },
+  "n_actions": 1
+ },
+ "assets/cmu_samples/01_03.bvh": {
+  "size_kb": 3340,
+  "armatures": 1,
+  "meshes": [],
+  "bones": 31,
+  "bone_names": [
+   "Hips",
+   "LHipJoint",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RHipJoint",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Neck",
+   "Neck1",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftFingerBase",
+   "LeftHandIndex1",
+   "LThumb",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightFingerBase",
+   "RightHandIndex1",
+   "RThumb"
+  ],
+  "rig_height_m": 7.592,
+  "scene_fps": 120.00047922325778,
+  "actions": {
+   "01_03": 37.58
+  },
+  "n_actions": 1
+ },
+ "assets/cmu_samples/01_02.bvh": {
+  "size_kb": 3215,
+  "armatures": 1,
+  "meshes": [],
+  "bones": 31,
+  "bone_names": [
+   "Hips",
+   "LHipJoint",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RHipJoint",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Neck",
+   "Neck1",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftFingerBase",
+   "LeftHandIndex1",
+   "LThumb",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightFingerBase",
+   "RightHandIndex1",
+   "RThumb"
+  ],
+  "rig_height_m": 7.592,
+  "scene_fps": 120.00047922325778,
+  "actions": {
+   "01_02": 36.22
+  },
+  "n_actions": 1
+ },
+ "assets/cmu_samples/01_01.bvh": {
+  "size_kb": 2025,
+  "armatures": 1,
+  "meshes": [],
+  "bones": 31,
+  "bone_names": [
+   "Hips",
+   "LHipJoint",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RHipJoint",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Neck",
+   "Neck1",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftFingerBase",
+   "LeftHandIndex1",
+   "LThumb",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightFingerBase",
+   "RightHandIndex1",
+   "RThumb"
+  ],
+  "rig_height_m": 7.592,
+  "scene_fps": 120.00047922325778,
+  "actions": {
+   "01_01": 22.92
+  },
+  "n_actions": 1
+ },
+ "assets/cmu_samples/83_18.bvh": {
+  "size_kb": 349,
+  "armatures": 1,
+  "meshes": [],
+  "bones": 31,
+  "bone_names": [
+   "Hips",
+   "LHipJoint",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RHipJoint",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Neck",
+   "Neck1",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftFingerBase",
+   "LeftHandIndex1",
+   "LThumb",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightFingerBase",
+   "RightHandIndex1",
+   "RThumb"
+  ],
+  "rig_height_m": 6.941,
+  "scene_fps": 120.00047922325778,
+  "actions": {
+   "83_18": 3.88
+  },
+  "n_actions": 1
+ },
+ "assets/qwomen/FBX/Female_Dress.fbx": {
+  "size_kb": 1925,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qwomen/FBX/Smooth_Female_Casual.fbx": {
+  "size_kb": 2055,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qwomen/FBX/Smooth_Female_Alternative.fbx": {
+  "size_kb": 2058,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qwomen/FBX/Smooth_Female_TankTop.fbx": {
+  "size_kb": 2041,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qwomen/FBX/Smooth_Female_Dress.fbx": {
+  "size_kb": 2058,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qwomen/FBX/Female_Alternative.fbx": {
+  "size_kb": 1937,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qwomen/FBX/Female_TankTop.fbx": {
+  "size_kb": 1935,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/qwomen/FBX/Female_Casual.fbx": {
+  "size_kb": 1946,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Unity/Mannequin_F.fbx": {
+  "size_kb": 562,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/ual2/Universal Animation Library 2 [Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb": {
+  "size_kb": 1409,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/__init__.py\", line 1709, in execute\\n    return self.import_gltf2(context)\\n  ",
+  "trace": "blender_scene import BlenderScene\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_scene.py\", line 7, in <module>\n    from .gltf2_blender_node import BlenderNode\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_node.py\", line 10, in <module>\n    from .gltf2_blender_mesh import BlenderMesh\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_mesh.py\", line 7, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/ual2/Universal Animation Library 2 [Standard]/Unity/UAL2_Standard.fbx": {
+  "size_kb": 23800,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\\n    from . import import_fbx\\n  File \"/usr/s",
+  "trace": "ops.import_scene.fbx(filepath=path)\n  File \"/usr/share/blender/scripts/modules/bpy/ops.py\", line 109, in __call__\n    ret = _op_call(self.idname_py(), kw)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/__init__.py\", line 201, in execute\n    from . import import_fbx\n  File \"/usr/share/blender/scripts/addons/io_scene_fbx/import_fbx.py\", line 22, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ },
+ "assets/ual2/Universal Animation Library 2 [Standard]/Unreal-Godot/UAL2_Standard.glb": {
+  "size_kb": 7873,
+  "error": "RuntimeError('Error: Python: Traceback (most recent call last):\\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/__init__.py\", line 1709, in execute\\n    return self.import_gltf2(context)\\n  ",
+  "trace": "blender_scene import BlenderScene\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_scene.py\", line 7, in <module>\n    from .gltf2_blender_node import BlenderNode\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_node.py\", line 10, in <module>\n    from .gltf2_blender_mesh import BlenderMesh\n  File \"/usr/share/blender/scripts/addons/io_scene_gltf2/blender/imp/gltf2_blender_mesh.py\", line 7, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/share/blender/scripts/modules/bpy/ops.py:109\n\n"
+ }
+}
