@@ -1,6 +1,7 @@
 """Headless Blender: describe rigs/animations in model files so retargeting can be planned.
 
 blender -b --factory-startup --python studio/inspect_glb.py -- <out.json> <file> [<file> ...]
+or  ... -- <out.json> @listfile     (one path per line; paths may contain spaces)
 Handles .glb/.gltf/.fbx (armatures, bones, meshes, actions) and .bvh (skeleton + frames).
 """
 import json
@@ -12,6 +13,8 @@ import bpy
 
 argv = sys.argv[sys.argv.index("--") + 1:]
 out_path, files = argv[0], argv[1:]
+if len(files) == 1 and files[0].startswith("@"):
+    files = [l.rstrip("\n") for l in open(files[0][1:]) if l.strip()]
 report = {}
 
 
