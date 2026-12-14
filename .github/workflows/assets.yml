@@ -5,7 +5,9 @@ on:
   push:
     paths:
       - "studio/assets.py"
+      - "studio/assets2.py"
       - "studio/inspect_glb.py"
+      - "studio/tts_probe.py"
       - ".github/workflows/assets.yml"
 
 permissions:
@@ -24,14 +26,18 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq blender ffmpeg python3-numpy
           pip install itch-dl gdown remotezip
-      - name: Fetch free assets
+      - name: Fetch free assets (pass 1)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python studio/assets.py assets
+      - name: Fetch free assets (pass 2)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python studio/assets2.py assets
       - name: Inspect rigs and animations
         run: |
-          files=$(find assets -type f \( -name "*.glb" -o -name "*.gltf" -o -name "*.fbx" -o -name "*.bvh" \) | head -60)
-          blender -b --factory-startup --python studio/inspect_glb.py -- reports/inspect.json $files > reports/inspect.log 2>&1 || true
+          find assets -type f \( -name "*.glb" -o -name "*.gltf" -o -name "*.fbx" -o -name "*.bvh" -o -name "*.vrm" \) | head -80 > reports/files.txt
+          blender -b --factory-startup --python studio/inspect_glb.py -- reports/inspect.json @reports/files.txt > reports/inspect.log 2>&1 || true
           tail -c 3000 reports/inspect.log > reports/inspect_tail.log; rm -f reports/inspect.log
       - name: Commit reports
         if: always()
@@ -43,4 +49,29 @@ jobs:
             git commit -m "asset reports"
             git pull --rebase -q || true
             git push
+          fi
+
+  tts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Kokoro (CPU)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu torch
+          pip install kokoro soundfile numpy
+      - run: python studio/tts_probe.py
+      - name: Commit TTS samples
+        if: always()
+        run: |
+          git config user.name "studio-bot"
+          git config user.email "studio-bot@users.noreply.github.com"
+          git add -f reports/tts
+          if ! git diff --cached --quiet; then
+            git commit -m "tts samples"
+            for i in 1 2 3; do git pull --rebase -q && git push && break || sleep 5; done
           fi
