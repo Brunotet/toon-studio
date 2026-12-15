@@ -1,0 +1,44 @@
+name: vendor2
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "studio/assets4.py"
+      - ".github/workflows/vendor2.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  vendor2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools (system python so Blender keeps numpy)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq blender ffmpeg python3-numpy python3-pip
+          python3 -m pip install --break-system-packages -q gdown
+      - name: Fetch characters + SFX, vendor them
+        run: python3 studio/assets4.py assets vendor
+      - name: Inspect new rigs
+        run: |
+          find vendor/characters -type f \( -name "*.glb" -o -name "*.fbx" \) | head -60 > reports/files_chars.txt
+          blender -b --factory-startup --python studio/inspect_glb.py -- reports/inspect_chars.json @reports/files_chars.txt > reports/inspect_c.log 2>&1 || true
+          tail -c 2500 reports/inspect_c.log > reports/inspect_c_tail.log; rm -f reports/inspect_c.log
+          du -sh vendor/* > reports/vendor_sizes2.txt || true
+          find vendor/sfx -type f | sed 's#^vendor/##' | head -400 > reports/sfx_list.txt || true
+      - name: Commit vendor + reports
+        if: always()
+        run: |
+          git config user.name "studio-bot"
+          git config user.email "studio-bot@users.noreply.github.com"
+          git add -f vendor reports
+          if ! git diff --cached --quiet; then
+            git commit -q -m "vendor characters + sfx"
+            for i in 1 2 3 4 5; do
+              git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main && break
+              echo "push retry $i"; sleep 6
+            done
+          fi
