@@ -253,5 +253,2225 @@
 "file": "music/Snowfall_0.ogg",
 "kb": 1044,
 "license": "CC0 OpenGameArt"
+},
+{
+"file": "characters/ubc/Superhero_Female_FullBody.fbx",
+"kb": 982,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Superhero_Male_FullBody.fbx",
+"kb": 807,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Eyebrows_Female.fbx",
+"kb": 71,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Eyebrows_Regular.fbx",
+"kb": 46,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Beard.fbx",
+"kb": 47,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Buns.fbx",
+"kb": 132,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Buzzed.fbx",
+"kb": 43,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_BuzzedFemale.fbx",
+"kb": 41,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Long.fbx",
+"kb": 122,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_SimpleParted.fbx",
+"kb": 61,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Eyebrows_Female.fbx",
+"kb": 71,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Eyebrows_Regular.fbx",
+"kb": 46,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Beard.fbx",
+"kb": 47,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Buns.fbx",
+"kb": 131,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Buzzed.fbx",
+"kb": 43,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_BuzzedFemale.fbx",
+"kb": 42,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Long.fbx",
+"kb": 120,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_SimpleParted.fbx",
+"kb": 60,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Eyebrows_Female.fbx",
+"kb": 189,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Eyebrows_Regular.fbx",
+"kb": 164,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Beard.fbx",
+"kb": 165,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Buns.fbx",
+"kb": 253,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Buzzed.fbx",
+"kb": 161,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_BuzzedFemale.fbx",
+"kb": 160,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_Long.fbx",
+"kb": 243,
+"license": "CC0 Quaternius"
+},
+{
+"file": "characters/ubc/Hair_SimpleParted.fbx",
+"kb": 177,
+"license": "CC0 Quaternius"
+},
+{
+"file": "sfx/50-rpg-sound-effects/beltHandle1.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/beltHandle2.ogg",
+"kb": 15,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/bookClose.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/bookFlip1.ogg",
+"kb": 17,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/bookFlip2.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/bookFlip3.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/bookOpen.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/bookPlace1.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/bookPlace2.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/bookPlace3.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/chop.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/cloth1.ogg",
+"kb": 16,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/cloth2.ogg",
+"kb": 11,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/cloth3.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/cloth4.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/clothBelt.ogg",
+"kb": 20,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/clothBelt2.ogg",
+"kb": 19,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/creak1.ogg",
+"kb": 15,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/creak2.ogg",
+"kb": 18,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/creak3.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/doorClose_1.ogg",
+"kb": 18,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/doorClose_2.ogg",
+"kb": 17,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/doorClose_3.ogg",
+"kb": 20,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/doorClose_4.ogg",
+"kb": 16,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/doorOpen_1.ogg",
+"kb": 22,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/doorOpen_2.ogg",
+"kb": 29,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/drawKnife1.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/drawKnife2.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/drawKnife3.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/dropLeather.ogg",
+"kb": 11,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep00.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep01.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep02.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep03.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep04.ogg",
+"kb": 11,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep05.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep06.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep07.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep08.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/footstep09.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/handleCoins.ogg",
+"kb": 24,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/handleCoins2.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/handleSmallLeather.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/handleSmallLeather2.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/knifeSlice.ogg",
+"kb": 15,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/knifeSlice2.ogg",
+"kb": 14,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/metalClick.ogg",
+"kb": 13,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/metalLatch.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/metalPot1.ogg",
+"kb": 30,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/metalPot2.ogg",
+"kb": 21,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/50-rpg-sound-effects/metalPot3.ogg",
+"kb": 22,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-fan-1.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-fan-2.ogg",
+"kb": 17,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-place-1.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-place-2.ogg",
+"kb": 7,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-place-3.ogg",
+"kb": 11,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-place-4.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-shove-1.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-shove-2.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-shove-3.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-shove-4.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-shuffle.ogg",
+"kb": 29,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-slide-1.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-slide-2.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-slide-3.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-slide-4.ogg",
+"kb": 7,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-slide-5.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-slide-6.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-slide-7.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/card-slide-8.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/cards-pack-open-1.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/cards-pack-open-2.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/cards-pack-take-out-1.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/cards-pack-take-out-2.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chip-lay-1.ogg",
+"kb": 5,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chip-lay-2.ogg",
+"kb": 5,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chip-lay-3.ogg",
+"kb": 6,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-collide-1.ogg",
+"kb": 6,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-collide-2.ogg",
+"kb": 5,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-collide-3.ogg",
+"kb": 6,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-collide-4.ogg",
+"kb": 5,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-handle-1.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-handle-2.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-handle-3.ogg",
+"kb": 6,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-handle-4.ogg",
+"kb": 7,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-handle-5.ogg",
+"kb": 11,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-handle-6.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-stack-1.ogg",
+"kb": 6,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-stack-2.ogg",
+"kb": 5,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-stack-3.ogg",
+"kb": 7,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-stack-4.ogg",
+"kb": 5,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-stack-5.ogg",
+"kb": 5,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/chips-stack-6.ogg",
+"kb": 5,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/dice-grab-1.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/dice-grab-2.ogg",
+"kb": 11,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/dice-shake-1.ogg",
+"kb": 18,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/dice-shake-2.ogg",
+"kb": 19,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/dice-shake-3.ogg",
+"kb": 19,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/dice-throw-1.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/dice-throw-2.ogg",
+"kb": 7,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/dice-throw-3.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/die-throw-1.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/die-throw-2.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/die-throw-3.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/54-casino-sound-effects-cards-dice-chips/die-throw-4.ogg",
+"kb": 7,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/blade_01.ogg",
+"kb": 14,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/blade_02.ogg",
+"kb": 17,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/blade_03.ogg",
+"kb": 14,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/book_01.ogg",
+"kb": 33,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/book_02.ogg",
+"kb": 35,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/book_03.ogg",
+"kb": 58,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/book_04.ogg",
+"kb": 43,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/chain_01.ogg",
+"kb": 22,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/chain_02.ogg",
+"kb": 18,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/chain_03.ogg",
+"kb": 35,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_die_01.ogg",
+"kb": 15,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_hurt_01.ogg",
+"kb": 16,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_hurt_02.ogg",
+"kb": 20,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_misc_01.ogg",
+"kb": 16,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_misc_02.ogg",
+"kb": 7,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_misc_03.ogg",
+"kb": 29,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_misc_04.ogg",
+"kb": 23,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_misc_05.ogg",
+"kb": 15,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_misc_06.ogg",
+"kb": 22,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_misc_07.ogg",
+"kb": 15,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_misc_08.ogg",
+"kb": 16,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_monster_01.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_monster_02.ogg",
+"kb": 16,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_monster_03.ogg",
+"kb": 21,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_monster_04.ogg",
+"kb": 18,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_roar_01.ogg",
+"kb": 14,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_roar_02.ogg",
+"kb": 21,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_roar_03.ogg",
+"kb": 22,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_slime_01.ogg",
+"kb": 34,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_slime_02.ogg",
+"kb": 34,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_slime_03.ogg",
+"kb": 26,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/creature_slime_04.ogg",
+"kb": 34,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_coins_01.ogg",
+"kb": 18,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_coins_02.ogg",
+"kb": 31,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_coins_03.ogg",
+"kb": 24,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_coins_04.ogg",
+"kb": 69,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_gem_01.ogg",
+"kb": 14,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_gem_02.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_gem_03.ogg",
+"kb": 11,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_gem_04.ogg",
+"kb": 27,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_misc_01.ogg",
+"kb": 21,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_misc_02.ogg",
+"kb": 21,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_misc_03.ogg",
+"kb": 19,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_misc_04.ogg",
+"kb": 13,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_misc_05.ogg",
+"kb": 15,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_misc_06.ogg",
+"kb": 28,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_stone_01.ogg",
+"kb": 33,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_stone_02.ogg",
+"kb": 14,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_stone_03.ogg",
+"kb": 24,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_stone_04.ogg",
+"kb": 16,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_wood_01.ogg",
+"kb": 22,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_wood_02.ogg",
+"kb": 13,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/item_wood_03.ogg",
+"kb": 17,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/lock_01.ogg",
+"kb": 17,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/lock_02.ogg",
+"kb": 15,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/lock_03.ogg",
+"kb": 17,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/metal_01.ogg",
+"kb": 24,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/metal_02.ogg",
+"kb": 25,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/metal_03.ogg",
+"kb": 18,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/misc_01.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/misc_02.ogg",
+"kb": 19,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/misc_03.ogg",
+"kb": 12,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/spell_01.ogg",
+"kb": 28,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/spell_02.ogg",
+"kb": 24,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/spell_fire_01.ogg",
+"kb": 38,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/spell_fire_02.ogg",
+"kb": 32,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/spell_fire_03.ogg",
+"kb": 70,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/spell_fire_04.ogg",
+"kb": 57,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/spell_fire_05.ogg",
+"kb": 53,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/spell_fire_06.ogg",
+"kb": 51,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/spell_fire_07.ogg",
+"kb": 24,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/stones_01.ogg",
+"kb": 26,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/stones_02.ogg",
+"kb": 35,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/stones_03.ogg",
+"kb": 40,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/stones_04.ogg",
+"kb": 19,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/wood_01.ogg",
+"kb": 13,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/wood_02.ogg",
+"kb": 10,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/wood_03.ogg",
+"kb": 13,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/wood_04.ogg",
+"kb": 20,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/80-cc0-rpg-sfx/wood_05.ogg",
+"kb": 13,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/battle-sound-effects/Bow.wav",
+"kb": 94,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/battle-sound-effects/swish_2.wav",
+"kb": 64,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/battle-sound-effects/swish_3.wav",
+"kb": 99,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/battle-sound-effects/swish_4.wav",
+"kb": 65,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/gravel.ogg",
+"kb": 20,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves01.ogg",
+"kb": 11,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+"kb": 11,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/mud02.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/stone01.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/wood01.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/wood02.ogg",
+"kb": 8,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/wood03.ogg",
+"kb": 9,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/loopable-dungeon-ambience/dungeon_ambient_1.ogg",
+"kb": 1588,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/loopable-dungeon-ambience/dungeon_ambient_1_0.ogg",
+"kb": 1588,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/bite-small.wav",
+"kb": 72,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/bite-small2.wav",
+"kb": 98,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/bite-small3.wav",
+"kb": 145,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/giant1.wav",
+"kb": 182,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/giant2.wav",
+"kb": 261,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/giant3.wav",
+"kb": 176,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/giant4.wav",
+"kb": 153,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/giant5.wav",
+"kb": 200,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr1.wav",
+"kb": 123,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr10.wav",
+"kb": 154,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr11.wav",
+"kb": 211,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr12.wav",
+"kb": 123,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr13.wav",
+"kb": 153,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr14.wav",
+"kb": 297,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr15.wav",
+"kb": 106,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr2.wav",
+"kb": 141,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr3.wav",
+"kb": 153,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr4.wav",
+"kb": 198,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr5.wav",
+"kb": 260,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr6.wav",
+"kb": 200,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr7.wav",
+"kb": 183,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr8.wav",
+"kb": 165,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/mnstr9.wav",
+"kb": 212,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/wolfman.wav",
+"kb": 117,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/ogre1.wav",
+"kb": 114,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/ogre2.wav",
+"kb": 166,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/ogre3.wav",
+"kb": 163,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/ogre4.wav",
+"kb": 163,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/ogre5.wav",
+"kb": 97,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade1.wav",
+"kb": 150,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade10.wav",
+"kb": 285,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade11.wav",
+"kb": 317,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade12.wav",
+"kb": 370,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade13.wav",
+"kb": 323,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade14.wav",
+"kb": 159,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade15.wav",
+"kb": 182,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade2.wav",
+"kb": 155,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade3.wav",
+"kb": 168,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade4.wav",
+"kb": 188,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade5.wav",
+"kb": 188,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade6.wav",
+"kb": 309,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade7.wav",
+"kb": 349,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade8.wav",
+"kb": 461,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/shade9.wav",
+"kb": 440,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime1.wav",
+"kb": 48,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime10.wav",
+"kb": 60,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime2.wav",
+"kb": 54,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime3.wav",
+"kb": 43,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime4.wav",
+"kb": 48,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime5.wav",
+"kb": 48,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime6.wav",
+"kb": 72,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime7.wav",
+"kb": 60,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime8.wav",
+"kb": 96,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/slime9.wav",
+"kb": 84,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/magic1.wav",
+"kb": 227,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/spell.wav",
+"kb": 841,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/swing.wav",
+"kb": 60,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/swing2.wav",
+"kb": 38,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/swing3.wav",
+"kb": 36,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/sword-unsheathe.wav",
+"kb": 153,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/sword-unsheathe2.wav",
+"kb": 104,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/sword-unsheathe3.wav",
+"kb": 145,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/sword-unsheathe4.wav",
+"kb": 135,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/sword-unsheathe5.wav",
+"kb": 120,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/interface1.wav",
+"kb": 48,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/interface2.wav",
+"kb": 116,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/interface3.wav",
+"kb": 116,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/interface4.wav",
+"kb": 70,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/interface5.wav",
+"kb": 70,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/interface6.wav",
+"kb": 86,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/armor-light.wav",
+"kb": 86,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/beads.wav",
+"kb": 86,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/bottle.wav",
+"kb": 124,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/bubble.wav",
+"kb": 118,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/bubble2.wav",
+"kb": 113,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/bubble3.wav",
+"kb": 189,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/chainmail1.wav",
+"kb": 151,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/chainmail2.wav",
+"kb": 194,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/cloth-heavy.wav",
+"kb": 106,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/cloth.wav",
+"kb": 129,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/coin.wav",
+"kb": 170,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/coin2.wav",
+"kb": 282,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/coin3.wav",
+"kb": 87,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/metal-ringing.wav",
+"kb": 146,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/metal-small1.wav",
+"kb": 137,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/metal-small2.wav",
+"kb": 94,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/metal-small3.wav",
+"kb": 129,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/wood-small.wav",
+"kb": 81,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/burp.wav",
+"kb": 341,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/random1.wav",
+"kb": 170,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/random2.wav",
+"kb": 118,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/random3.wav",
+"kb": 112,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/random4.wav",
+"kb": 194,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/random5.wav",
+"kb": 100,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/random6.wav",
+"kb": 130,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/door.wav",
+"kb": 259,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._bite-small.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._bite-small2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._bite-small3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._giant1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._giant2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._giant3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._giant4.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._giant5.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr10.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr11.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr12.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr13.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr14.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr15.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr4.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr5.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr6.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr7.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr8.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._mnstr9.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._wolfman.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._ogre1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._ogre2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._ogre3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._ogre4.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._ogre5.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade10.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade11.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade12.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade13.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade14.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade15.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade4.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade5.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade6.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade7.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade8.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._shade9.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime10.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime4.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime5.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime6.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime7.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime8.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._slime9.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._magic1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._spell.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._swing.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._swing2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._swing3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._sword-unsheathe.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._sword-unsheathe2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._sword-unsheathe3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._sword-unsheathe4.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._sword-unsheathe5.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._interface1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._interface2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._interface3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._interface4.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._interface5.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._interface6.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._armor-light.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._beads.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._bottle.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._bubble.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._bubble2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._bubble3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._chainmail1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._chainmail2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._cloth-heavy.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._cloth.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._coin.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._coin2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._coin3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._metal-ringing.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._metal-small1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._metal-small2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._metal-small3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._wood-small.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._burp.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._random1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._random2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._random3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._random4.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._random5.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._random6.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/rpg-sound-pack/._door.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-1.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-10.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-11.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-12.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-13.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-2.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-3.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-4.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-5.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-6.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-7.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-8.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/._swish-9.wav",
+"kb": 0,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-1.wav",
+"kb": 33,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-10.wav",
+"kb": 33,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-11.wav",
+"kb": 27,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-12.wav",
+"kb": 20,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-13.wav",
+"kb": 19,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-2.wav",
+"kb": 25,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-3.wav",
+"kb": 38,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-4.wav",
+"kb": 38,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-5.wav",
+"kb": 33,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-6.wav",
+"kb": 36,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-7.wav",
+"kb": 49,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-8.wav",
+"kb": 40,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/swishes-sound-pack/swish-9.wav",
+"kb": 51,
+"license": "CC0 OpenGameArt"
+},
+{
+"file": "sfx/wind1/wind1.wav.ogg",
+"kb": 434,
+"license": "CC0 OpenGameArt"
 }
 ]

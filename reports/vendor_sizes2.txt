@@ -1,0 +1,5 @@
+48K	vendor/MANIFEST.json
+16M	vendor/animations
+3.3M	vendor/characters
+114M	vendor/music
+24M	vendor/sfx

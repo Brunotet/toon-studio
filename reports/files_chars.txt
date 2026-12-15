@@ -1,0 +1,10 @@
+vendor/characters/ubc/Hair_SimpleParted.fbx
+vendor/characters/ubc/Superhero_Male_FullBody.fbx
+vendor/characters/ubc/Hair_Buns.fbx
+vendor/characters/ubc/Hair_Buzzed.fbx
+vendor/characters/ubc/Eyebrows_Female.fbx
+vendor/characters/ubc/Hair_BuzzedFemale.fbx
+vendor/characters/ubc/Eyebrows_Regular.fbx
+vendor/characters/ubc/Superhero_Female_FullBody.fbx
+vendor/characters/ubc/Hair_Beard.fbx
+vendor/characters/ubc/Hair_Long.fbx

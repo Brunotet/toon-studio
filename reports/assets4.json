@@ -1,0 +1,115 @@
+{
+ "gdrive_men": {
+  "run": {
+   "rc": 1,
+   "out": "o-MdXO6PCgLG2BLoKfNM Smooth_Male_Suit.mtl\nProcessing file 1jZ23RwCcOX_E6Pl6AdonfdyghD5bi3zC Smooth_Male_Suit.obj\nProcessing file 1xYqAAF2Mo_PvgJsHq-0To8AlZkiq_o7Y License.txt\nProcessing file 1ochqNbQ9uGbczEhTJmkReJa8mlSpZDwe Preview.jpg\nProcessing file 1rFmmJp49sS10dXl9ZdGrVBwVKRSRsV9m Preview2.gif\n",
+   "err": "le_LongSleeve.mtl\n- assets/qmen/OBJ/Smooth_Male_LongSleeve.obj\n- assets/qmen/OBJ/Smooth_Male_Shirt.mtl\n- assets/qmen/OBJ/Smooth_Male_Shirt.obj\n- assets/qmen/OBJ/Smooth_Male_Suit.mtl\n- assets/qmen/OBJ/Smooth_Male_Suit.obj\n- assets/qmen/License.txt\n- assets/qmen/Preview.jpg\n- assets/qmen/Preview2.gif\n"
+  },
+  "fbx": 0
+ },
+ "gdrive_women": {
+  "run": {
+   "rc": 1,
+   "out": "Smooth_Female_Dress.obj\nProcessing file 1vIwXn6Unz7sKzrJEJ8JG6OLgEu-pP00M Smooth_Female_TankTop.mtl\nProcessing file 1T-kR3NEbIo7LweVpr_Ac9ot6zPBJ2rjc Smooth_Female_TankTop.obj\nProcessing file 1sUdm3LyKF5KL6DtnOsK0q0A9KAfjVG_3 License.txt\nProcessing file 1MhbGBYah0Ax2UGwnQaRxo-j5o-Bo58MI Preview.png\n",
+   "err": "_Female_Casual.mtl\n- assets/qwomen/OBJ/Smooth_Female_Casual.obj\n- assets/qwomen/OBJ/Smooth_Female_Dress.mtl\n- assets/qwomen/OBJ/Smooth_Female_Dress.obj\n- assets/qwomen/OBJ/Smooth_Female_TankTop.mtl\n- assets/qwomen/OBJ/Smooth_Female_TankTop.obj\n- assets/qwomen/License.txt\n- assets/qwomen/Preview.png\n"
+  },
+  "fbx": 0
+ },
+ "ubc_itch": {
+  "uploads": [
+   "15861669"
+  ],
+  "names": [
+   "Universal Base Characters[Standard].zip"
+  ],
+  "got": [
+   [
+    "Universal Base Characters[Standard].zip",
+    128968391
+   ]
+  ]
+ },
+ "sfx": {
+  "level-up-power-up-coin-get-13-sounds": [
+   [
+    "SoundPack01.zip",
+    6621
+   ]
+  ],
+  "different-steps-on-wood-stone-leaves-gravel-and-mud": [
+   [
+    "[kdd]DifferentSteps_0.zip",
+    75
+   ]
+  ],
+  "wind1": [
+   [
+    "wind1.wav.ogg",
+    434
+   ],
+   [
+    "wind1.wav",
+    5167
+   ],
+   [
+    "wind2.wav",
+    5167
+   ],
+   [
+    "wind3.wav",
+    5167
+   ]
+  ],
+  "atmospheric-interaction-sound-pack": [],
+  "80-cc0-rpg-sfx": [
+   [
+    "80-CC0-RPG-SFX_0.zip",
+    1801
+   ]
+  ],
+  "rpg-sound-pack": [
+   [
+    "rpg_sound_pack.zip",
+    12173
+   ]
+  ],
+  "54-casino-sound-effects-cards-dice-chips": [
+   [
+    "kenney_casino-audio.zip",
+    856
+   ]
+  ],
+  "swishes-sound-pack": [
+   [
+    "swishes.zip",
+    376
+   ]
+  ],
+  "50-rpg-sound-effects": [
+   [
+    "RPGsounds_Kenney.zip",
+    674
+   ]
+  ],
+  "battle-sound-effects": [
+   [
+    "battle_sound_effects_0.zip",
+    215
+   ]
+  ],
+  "loopable-dungeon-ambience": [
+   [
+    "dungeon_ambient_1.ogg",
+    1588
+   ],
+   [
+    "dungeon_ambient_1_0.ogg",
+    1588
+   ]
+  ]
+ },
+ "vendor_more": {
+  "added": 444,
+  "total_mb": 28
+ }
+}
