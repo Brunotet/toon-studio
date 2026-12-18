@@ -1,0 +1,75 @@
+name: studio
+
+# Script in -> finished video out. Everything free, everything on GitHub: no Modal, no paid API.
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Path of the script text file in this repo"
+        default: "scripts/shepherd.txt"
+      name:
+        description: "Output folder name under out/"
+        default: "shepherd"
+      width:
+        default: "360"
+      height:
+        default: "640"
+      samples:
+        default: "12"
+      voice:
+        description: "Kokoro narrator voice (bm_george, am_michael, af_heart, bf_emma ...)"
+        default: "bm_george"
+      shots:
+        description: "Optional: path of a ready shot list (from the n8n LLM planner) to use instead of the built-in planner"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: System tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq blender ffmpeg espeak-ng python3-numpy python3-venv
+      - name: Voice environment (CPU, isolated so Blender keeps its own numpy)
+        run: |
+          python3 -m venv /opt/tts
+          /opt/tts/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch
+          /opt/tts/bin/pip install -q kokoro soundfile numpy
+      - name: 1. Plan (script -> shot list)
+        run: |
+          mkdir -p work out/${{ inputs.name }}
+          if [ -n "${{ inputs.shots }}" ] && [ -f "${{ inputs.shots }}" ]; then cp "${{ inputs.shots }}" work/shots.json;
+          else python3 studio/plan.py "${{ inputs.script }}" work/shots.json --voice "${{ inputs.voice }}"; fi
+      - name: 2. Voice (free CPU narration)
+        run: /opt/tts/bin/python studio/tts.py work/shots.json work/tts --engine kokoro
+      - name: 3. Render (Blender, cel-shaded 3D that reads as 2D)
+        run: |
+          timeout 300m blender -b --factory-startup --python studio/render.py -- work/shots.json work/tts/timing.json work/frames \
+            --vendor vendor --w ${{ inputs.width }} --h ${{ inputs.height }} --samples ${{ inputs.samples }} > work/render.log 2>&1 || true
+          tail -c 3500 work/render.log > out/${{ inputs.name }}/render_tail.log
+          cp work/frames/render_log.json out/${{ inputs.name }}/ || true
+          ls work/frames | wc -l
+      - name: 4. Sound + finish (real SFX/music from the CC0 library)
+        run: python3 studio/compose.py work/shots.json work/tts/timing.json work/frames out/${{ inputs.name }}/video.mp4 --vendor vendor
+      - name: Save plan + timing next to the video
+        if: always()
+        run: |
+          cp work/shots.json work/tts/timing.json out/${{ inputs.name }}/ || true
+          rm -f out/${{ inputs.name }}/video.wav out/${{ inputs.name }}/video.raw.wav
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name "studio-bot"
+          git config user.email "studio-bot@users.noreply.github.com"
+          git add -f out
+          if ! git diff --cached --quiet; then
+            git commit -q -m "studio: ${{ inputs.name }}"
+            for i in 1 2 3 4 5; do
+              git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main && break
+              echo "push retry $i"; sleep 6
+            done
+          fi
