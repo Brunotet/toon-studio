@@ -1,0 +1,278 @@
+{
+ "title": "A poor shepherd went up the mountain with his fl",
+ "aspect": "9:16",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ "music": {
+  "mood": "pastoral",
+  "gain_db": -22
+ },
+ "beats": [
+  {
+   "id": "b01",
+   "text": "A poor shepherd went up the mountain with his flock.",
+   "emotion": "sorrow",
+   "setting": {
+    "name": "mountain meadow",
+    "hdri_tags": [
+     "meadow",
+     "mountain",
+     "grass"
+    ]
+   },
+   "actions": [
+    "walk"
+   ],
+   "props": [
+    "sheep"
+   ],
+   "sfx": [
+    {
+     "tag": "wind",
+     "at": 0.0,
+     "loop": true,
+     "gain_db": -14
+    },
+    {
+     "tag": "sheep bells",
+     "at": 0.0,
+     "loop": true,
+     "gain_db": -14
+    },
+    {
+     "tag": "footsteps",
+     "at": 0.0,
+     "loop": true,
+     "gain_db": -14
+    }
+   ],
+   "has_dialogue": false,
+   "camera": {
+    "move": "pull_out",
+    "from": "close",
+    "to": "wide"
+   }
+  },
+  {
+   "id": "b02",
+   "text": "There he found a beautiful blue flower and pinned it to his hat.",
+   "emotion": "wonder",
+   "setting": {
+    "name": "mountain meadow",
+    "hdri_tags": [
+     "meadow",
+     "mountain",
+     "grass"
+    ]
+   },
+   "actions": [
+    "discover",
+    "hand_to_head"
+   ],
+   "props": [
+    "flower",
+    "hat"
+   ],
+   "sfx": [
+    {
+     "tag": "magic sparkle",
+     "at": 0.3,
+     "loop": false,
+     "gain_db": -8
+    }
+   ],
+   "has_dialogue": false,
+   "camera": {
+    "move": "orbit",
+    "from": "medium",
+    "to": "close"
+   }
+  },
+  {
+   "id": "b03",
+   "text": "Suddenly a little man appeared before him and waved for him to follow.",
+   "emotion": "tense",
+   "setting": {
+    "name": "mountain meadow",
+    "hdri_tags": [
+     "meadow",
+     "mountain",
+     "grass"
+    ]
+   },
+   "actions": [
+    "surprise",
+    "beckon"
+   ],
+   "props": [],
+   "sfx": [
+    {
+     "tag": "magic whoosh",
+     "at": 0.0,
+     "loop": false,
+     "gain_db": -8
+    }
+   ],
+   "has_dialogue": false,
+   "camera": {
+    "move": "handheld_follow",
+    "from": "medium",
+    "to": "medium"
+   }
+  },
+  {
+   "id": "b04",
+   "text": "He led him into a large hall full of gold and precious stones.",
+   "emotion": "awe",
+   "setting": {
+    "name": "treasure hall",
+    "hdri_tags": [
+     "interior",
+     "hall",
+     "cave"
+    ]
+   },
+   "actions": [
+    "walk"
+   ],
+   "props": [
+    "treasure"
+   ],
+   "sfx": [
+    {
+     "tag": "coins",
+     "at": 0.2,
+     "loop": false,
+     "gain_db": -8
+    },
+    {
+     "tag": "footsteps",
+     "at": 0.0,
+     "loop": true,
+     "gain_db": -14
+    }
+   ],
+   "has_dialogue": false,
+   "camera": {
+    "move": "crane_up",
+    "from": "medium",
+    "to": "wide"
+   }
+  },
+  {
+   "id": "b05",
+   "text": "\"Take as much as you want,\" said the little man, \"but don't forget the best!\" The shepherd filled his pockets and ran out.",
+   "emotion": "tense",
+   "setting": {
+    "name": "treasure hall",
+    "hdri_tags": [
+     "interior",
+     "hall",
+     "cave"
+    ]
+   },
+   "actions": [
+    "collect",
+    "talk",
+    "run"
+   ],
+   "props": [],
+   "sfx": [
+    {
+     "tag": "footsteps run",
+     "at": 0.0,
+     "loop": true,
+     "gain_db": -14
+    }
+   ],
+   "has_dialogue": true,
+   "camera": {
+    "move": "handheld_follow",
+    "from": "medium",
+    "to": "medium"
+   }
+  },
+  {
+   "id": "b06",
+   "text": "Behind him the door slammed shut.",
+   "emotion": "tense",
+   "setting": {
+    "name": "treasure hall",
+    "hdri_tags": [
+     "interior",
+     "hall",
+     "cave"
+    ]
+   },
+   "actions": [
+    "flinch"
+   ],
+   "props": [
+    "door"
+   ],
+   "sfx": [
+    {
+     "tag": "door slam",
+     "at": 0.4,
+     "loop": false,
+     "gain_db": -8
+    },
+    {
+     "tag": "door creak",
+     "at": 0.0,
+     "loop": false,
+     "gain_db": -8
+    }
+   ],
+   "has_dialogue": false,
+   "camera": {
+    "move": "handheld_follow",
+    "from": "medium",
+    "to": "medium"
+   }
+  },
+  {
+   "id": "b07",
+   "text": "Then he realized that the flower had fallen from his hat.",
+   "emotion": "sorrow",
+   "setting": {
+    "name": "treasure hall",
+    "hdri_tags": [
+     "interior",
+     "hall",
+     "cave"
+    ]
+   },
+   "actions": [
+    "realize"
+   ],
+   "props": [
+    "flower",
+    "hat"
+   ],
+   "sfx": [
+    {
+     "tag": "magic sparkle",
+     "at": 0.3,
+     "loop": false,
+     "gain_db": -8
+    },
+    {
+     "tag": "tension sting",
+     "at": 0.0,
+     "loop": false,
+     "gain_db": -8
+    }
+   ],
+   "has_dialogue": false,
+   "camera": {
+    "move": "pull_out",
+    "from": "close",
+    "to": "wide"
+   }
+  }
+ ]
+}
