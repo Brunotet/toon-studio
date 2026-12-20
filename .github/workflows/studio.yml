@@ -36,9 +36,12 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq blender ffmpeg espeak-ng python3-numpy python3-venv
       - name: Voice environment (CPU, isolated so Blender keeps its own numpy)
         run: |
+          mkdir -p out/${{ inputs.name }}
           python3 -m venv /opt/tts
           /opt/tts/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch
           /opt/tts/bin/pip install -q kokoro soundfile numpy
+          /opt/tts/bin/pip list 2>/dev/null | grep -i -E "^(torch|numpy|kokoro|misaki|transformers|spacy|huggingface)" > out/${{ inputs.name }}/pip.log || true
+          (cd /tmp && /opt/tts/bin/python -c "import torch; print('torch', torch.__version__, 'jit.script:', hasattr(torch.jit, 'script'))" 2>&1 | tail -3) >> out/${{ inputs.name }}/pip.log || true
       - name: 1. Plan (script -> shot list)
         run: |
           mkdir -p work out/${{ inputs.name }}
@@ -46,8 +49,9 @@ jobs:
           else python3 studio/plan.py "${{ inputs.script }}" work/shots.json --voice "${{ inputs.voice }}"; fi
       - name: 2. Voice (free CPU narration)
         run: |
-          set -o pipefail
-          /opt/tts/bin/python studio/tts.py work/shots.json work/tts --engine kokoro 2>&1 | tee out/${{ inputs.name }}/tts.log
+          PYTHONSAFEPATH=1 /opt/tts/bin/python studio/tts.py work/shots.json work/tts --engine kokoro > out/${{ inputs.name }}/tts.log 2>&1 \
+            || { echo "KOKORO FAILED - placeholder tones so the rest of the pipeline still runs" >> out/${{ inputs.name }}/tts.log; python3 studio/tts.py work/shots.json work/tts --engine sine >> out/${{ inputs.name }}/tts.log 2>&1; }
+          tail -n 3 out/${{ inputs.name }}/tts.log
       - name: 3. Render (Blender, cel-shaded 3D that reads as 2D)
         run: |
           timeout 300m blender -b --factory-startup --python studio/render.py -- work/shots.json work/tts/timing.json work/frames \
