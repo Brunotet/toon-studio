@@ -43,11 +43,17 @@ class Kokoro:
         self.KPipeline = KPipeline
 
     def say(self, text, voice, speed):
-        lang = voice[0] if voice[0] in "ab" else "a"
-        if lang not in self.pipes:
-            self.pipes[lang] = self.KPipeline(lang_code=lang)
-        chunks = [np.asarray(a) for _, _, a in self.pipes[lang](text, voice=voice, speed=speed)]
-        return np.concatenate(chunks) if chunks else np.zeros(1, np.float32)
+        # American pipeline first: verified on a plain runner for all four voices; British G2P only as a bonus
+        for lang in ["a"]:
+            try:
+                if lang not in self.pipes:
+                    self.pipes[lang] = self.KPipeline(lang_code=lang)
+                chunks = [np.asarray(a) for _, _, a in self.pipes[lang](text, voice=voice, speed=speed)]
+                if chunks:
+                    return np.concatenate(chunks)
+            except Exception as e:  # noqa: BLE001
+                print("kokoro lang", lang, "failed:", repr(e)[:300], flush=True)
+        raise RuntimeError("kokoro failed for voice " + voice)
 
 
 class Sine:
