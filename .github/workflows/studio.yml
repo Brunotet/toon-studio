@@ -45,7 +45,9 @@ jobs:
           if [ -n "${{ inputs.shots }}" ] && [ -f "${{ inputs.shots }}" ]; then cp "${{ inputs.shots }}" work/shots.json;
           else python3 studio/plan.py "${{ inputs.script }}" work/shots.json --voice "${{ inputs.voice }}"; fi
       - name: 2. Voice (free CPU narration)
-        run: /opt/tts/bin/python studio/tts.py work/shots.json work/tts --engine kokoro
+        run: |
+          set -o pipefail
+          /opt/tts/bin/python studio/tts.py work/shots.json work/tts --engine kokoro 2>&1 | tee out/${{ inputs.name }}/tts.log
       - name: 3. Render (Blender, cel-shaded 3D that reads as 2D)
         run: |
           timeout 300m blender -b --factory-startup --python studio/render.py -- work/shots.json work/tts/timing.json work/frames \
@@ -54,7 +56,9 @@ jobs:
           cp work/frames/render_log.json out/${{ inputs.name }}/ || true
           ls work/frames | wc -l
       - name: 4. Sound + finish (real SFX/music from the CC0 library)
-        run: python3 studio/compose.py work/shots.json work/tts/timing.json work/frames out/${{ inputs.name }}/video.mp4 --vendor vendor
+        run: |
+          set -o pipefail
+          python3 studio/compose.py work/shots.json work/tts/timing.json work/frames out/${{ inputs.name }}/video.mp4 --vendor vendor 2>&1 | tee out/${{ inputs.name }}/compose.log
       - name: Save plan + timing next to the video
         if: always()
         run: |
