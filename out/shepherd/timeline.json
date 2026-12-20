@@ -1,0 +1,117 @@
+{
+ "duration": 35.497,
+ "voice": [
+  {
+   "file": "work/tts/b01.wav",
+   "t": 0.0
+  },
+  {
+   "file": "work/tts/b02.wav",
+   "t": 4.239
+  },
+  {
+   "file": "work/tts/b03.wav",
+   "t": 9.159
+  },
+  {
+   "file": "work/tts/b04.wav",
+   "t": 13.698
+  },
+  {
+   "file": "work/tts/b05.wav",
+   "t": 18.965
+  },
+  {
+   "file": "work/tts/b06.wav",
+   "t": 27.191
+  },
+  {
+   "file": "work/tts/b07.wav",
+   "t": 29.529
+  }
+ ],
+ "sfx": [
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/80-cc0-rpg-sfx/item_coins_03.ogg",
+   "t": 6.574,
+   "gain_db": -8,
+   "max_s": 6
+  },
+  {
+   "tag": "magic whoosh",
+   "file": "vendor/sfx/swishes-sound-pack/swish-10.wav",
+   "t": 9.259,
+   "gain_db": -8,
+   "max_s": 6
+  },
+  {
+   "tag": "coins",
+   "file": "vendor/sfx/54-casino-sound-effects-cards-dice-chips/chips-collide-1.ogg",
+   "t": 16.672661290322583,
+   "gain_db": -8,
+   "max_s": 6
+  },
+  {
+   "tag": "footsteps",
+   "file": "vendor/sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+   "t": 0.0,
+   "until": 4.239,
+   "gain_db": -14
+  },
+  {
+   "tag": "door slam",
+   "file": "vendor/sfx/50-rpg-sound-effects/doorClose_4.ogg",
+   "t": 28.434636363636365,
+   "gain_db": -8,
+   "max_s": 6
+  },
+  {
+   "tag": "door creak",
+   "file": "vendor/sfx/50-rpg-sound-effects/doorOpen_1.ogg",
+   "t": 28.148727272727275,
+   "gain_db": -8,
+   "max_s": 6
+  },
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/rpg-sound-pack/coin3.wav",
+   "t": 31.530192982456143,
+   "gain_db": -8,
+   "max_s": 6
+  },
+  {
+   "tag": "wind",
+   "file": "vendor/sfx/loopable-dungeon-ambience/dungeon_ambient_1.ogg",
+   "t": 0.0,
+   "until": 4.239,
+   "gain_db": -14
+  },
+  {
+   "tag": "sheep bells",
+   "file": "vendor/sfx/rpg-sound-pack/metal-ringing.wav",
+   "t": 0.0,
+   "until": 4.239,
+   "gain_db": -14
+  },
+  {
+   "tag": "footsteps",
+   "file": "vendor/sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+   "t": 13.698,
+   "until": 18.965,
+   "gain_db": -14
+  },
+  {
+   "tag": "footsteps run",
+   "file": "vendor/sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+   "t": 18.965,
+   "until": 27.191,
+   "gain_db": -14
+  }
+ ],
+ "music": {
+  "file": "vendor/music/spring_-_pastorale_ii.ogg",
+  "gain_db": -20,
+  "duck_db": -9
+ }
+}

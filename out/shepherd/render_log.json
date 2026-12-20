@@ -1,0 +1,284 @@
+{
+ "beats": {
+  "b01": {
+   "setting": "mountain meadow",
+   "dur": 4.24,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "walk",
+     "clip": "Walk_Loop_Rig",
+     "src_frames": 33,
+     "looping": true
+    }
+   ],
+   "frames": 51,
+   "seconds": 91.6
+  },
+  "b02": {
+   "setting": "mountain meadow",
+   "dur": 4.92,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "discover",
+     "clip": "Interact_Rig",
+     "src_frames": 49,
+     "looping": false
+    }
+   ],
+   "frames": 59,
+   "seconds": 95.2
+  },
+  "b03": {
+   "setting": "mountain meadow",
+   "dur": 4.54,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "surprise",
+     "clip": "Hit_Chest_Rig",
+     "src_frames": 9,
+     "looping": false
+    },
+    {
+     "who": "other",
+     "tag": "idle",
+     "clip": "Crouch_Idle_Loop_Rig",
+     "src_frames": 71,
+     "looping": true
+    }
+   ],
+   "frames": 54,
+   "seconds": 90.0
+  },
+  "b04": {
+   "setting": "treasure hall",
+   "dur": 5.27,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "walk",
+     "clip": "Walk_Loop_Rig",
+     "src_frames": 33,
+     "looping": true
+    },
+    {
+     "who": "other",
+     "tag": "idle",
+     "clip": "Crouch_Idle_Loop_Rig",
+     "src_frames": 71,
+     "looping": true
+    }
+   ],
+   "frames": 63,
+   "seconds": 181.0
+  },
+  "b05": {
+   "setting": "treasure hall",
+   "dur": 8.23,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "collect",
+     "clip": "PickUp_Table_Rig",
+     "src_frames": 21,
+     "looping": false
+    },
+    {
+     "who": "other",
+     "tag": "talk",
+     "clip": "Idle_Talking_Loop_Rig",
+     "src_frames": 71,
+     "looping": true
+    }
+   ],
+   "frames": 99,
+   "seconds": 219.0
+  },
+  "b06": {
+   "setting": "treasure hall",
+   "dur": 2.34,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "flinch",
+     "clip": "Hit_Head_Rig",
+     "src_frames": 11,
+     "looping": false
+    },
+    {
+     "who": "other",
+     "tag": "idle",
+     "clip": "Crouch_Idle_Loop_Rig",
+     "src_frames": 71,
+     "looping": true
+    }
+   ],
+   "frames": 28,
+   "seconds": 61.4
+  },
+  "b07": {
+   "setting": "treasure hall",
+   "dur": 5.77,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "realize",
+     "clip": "Idle_No_Loop_Armature",
+     "src_frames": 61,
+     "looping": true
+    },
+    {
+     "who": "other",
+     "tag": "idle",
+     "clip": "Crouch_Idle_Loop_Rig",
+     "src_frames": 71,
+     "looping": true
+    }
+   ],
+   "frames": 69,
+   "seconds": 176.5
+  }
+ },
+ "cast": {
+  "hero": {
+   "file": "vendor/characters/ubc/Superhero_Male_FullBody.fbx",
+   "roles": 22,
+   "meshes": [
+    "Eyebrows",
+    "Eyes",
+    "SuperHero_Male",
+    "Hair_SimpleParted",
+    "Hair_Beard"
+   ],
+   "materials": [
+    "MI_Eyes",
+    "MI_Hair_1",
+    "MI_Hair_1.001",
+    "MI_Hair_1.002",
+    "MI_Superhero_Male"
+   ]
+  },
+  "other": {
+   "file": "vendor/characters/ubc/Superhero_Male_FullBody.fbx",
+   "roles": 22,
+   "meshes": [
+    "Eyebrows.001",
+    "Eyes.001",
+    "SuperHero_Male.001",
+    "Hair_Buzzed",
+    "Hair_Beard.001"
+   ],
+   "materials": [
+    "MI_Eyes.001",
+    "MI_Hair_1.003",
+    "MI_Hair_1.004",
+    "MI_Hair_1.005",
+    "MI_Superhero_Male.001"
+   ]
+  }
+ },
+ "clips": {
+  "vendor/animations/ual1/AnimationLibrary_Godot_Standard.glb": [
+   "A_TPose_Rig",
+   "Crouch_Fwd_Loop_Rig",
+   "Crouch_Idle_Loop_Rig",
+   "Dance_Loop_Rig",
+   "Death01_Rig",
+   "Driving_Loop_Rig",
+   "Fixing_Kneeling_Rig",
+   "Hit_Chest_Rig",
+   "Hit_Head_Rig",
+   "Idle_Loop_Rig",
+   "Idle_Talking_Loop_Rig",
+   "Idle_Torch_Loop_Rig",
+   "Interact_Rig",
+   "Jog_Fwd_Loop_Rig",
+   "Jump_Land_Rig",
+   "Jump_Loop_Rig",
+   "Jump_Start_Rig",
+   "PickUp_Table_Rig",
+   "Pistol_Aim_Down_Rig",
+   "Pistol_Aim_Neutral_Rig",
+   "Pistol_Aim_Up_Rig",
+   "Pistol_Idle_Loop_Rig",
+   "Pistol_Reload_Rig",
+   "Pistol_Shoot_Rig",
+   "Punch_Cross_Rig",
+   "Punch_Enter_Rig",
+   "Punch_Jab_Rig",
+   "Push_Loop_Rig",
+   "Roll_Rig",
+   "Roll_RM_Rig",
+   "Sitting_Enter_Rig",
+   "Sitting_Exit_Rig",
+   "Sitting_Idle_Loop_Rig",
+   "Sitting_Talking_Loop_Rig",
+   "Spell_Simple_Enter_Rig",
+   "Spell_Simple_Exit_Rig",
+   "Spell_Simple_Idle_Loop_Rig",
+   "Spell_Simple_Shoot_Rig",
+   "Sprint_Loop_Rig",
+   "Swim_Fwd_Loop_Rig",
+   "Swim_Idle_Loop_Rig",
+   "Sword_Attack_Rig",
+   "Sword_Attack_RM_Rig",
+   "Sword_Idle_Rig",
+   "Walk_Formal_Loop_Rig",
+   "Walk_Loop_Rig"
+  ],
+  "vendor/animations/ual2/UAL2_Standard.glb": [
+   "A_TPose_Armature",
+   "Chest_Open_Armature",
+   "ClimbUp_1m_RM_Armature",
+   "Consume_Armature",
+   "Farm_Harvest_Armature",
+   "Farm_PlantSeed_Armature",
+   "Farm_Watering_Armature",
+   "Hit_Knockback_Armature",
+   "Hit_Knockback_RM_Armature",
+   "Idle_FoldArms_Loop_Armature",
+   "Idle_Lantern_Loop_Armature",
+   "Idle_No_Loop_Armature",
+   "Idle_Rail_Call_Armature",
+   "Idle_Rail_Loop_Armature",
+   "Idle_Shield_Break_Armature",
+   "Idle_Shield_Loop_Armature",
+   "Idle_TalkingPhone_Loop_Armature",
+   "LayToIdle_Armature",
+   "Melee_Hook_Armature",
+   "Melee_Hook_Rec_Armature",
+   "NinjaJump_Idle_Loop_Armature",
+   "NinjaJump_Land_Armature",
+   "NinjaJump_Start_Armature",
+   "OverhandThrow_Armature",
+   "Shield_Dash_RM_Armature",
+   "Shield_OneShot_Armature",
+   "Slide_Exit_Armature",
+   "Slide_Loop_Armature",
+   "Slide_Start_Armature",
+   "Sword_Block_Armature",
+   "Sword_Dash_RM_Armature",
+   "Sword_Regular_A_Armature",
+   "Sword_Regular_A_Rec_Armature",
+   "Sword_Regular_B_Armature",
+   "Sword_Regular_B_Rec_Armature",
+   "Sword_Regular_C_Armature",
+   "Sword_Regular_Combo_Armature",
+   "TreeChopping_Loop_Armature",
+   "Walk_Carry_Loop_Armature",
+   "Yes_Armature",
+   "Zombie_Idle_Loop_Armature",
+   "Zombie_Scratch_Armature",
+   "Zombie_Walk_Fwd_Loop_Armature"
+  ]
+ },
+ "warnings": [],
+ "library": {
+  "sources": 2,
+  "actions": 89
+ },
+ "total_frames": 423,
+ "status": "ok"
+}
