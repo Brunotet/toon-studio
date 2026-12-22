@@ -38,8 +38,10 @@ jobs:
         run: |
           mkdir -p out/${{ inputs.name }}
           python3 -m venv /opt/tts
-          /opt/tts/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch
-          /opt/tts/bin/pip install -q kokoro soundfile numpy
+          # torch 2.16 (newest CPU build) has no torch.jit.script, which Kokoro needs: pin one that does
+          /opt/tts/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.8.0"
+          /opt/tts/bin/python -c "import torch,sys; sys.exit(0 if hasattr(torch.jit,'script') else 1)" || /opt/tts/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1"
+          /opt/tts/bin/pip install -q "transformers<5" "huggingface_hub<1.0" kokoro soundfile numpy
           /opt/tts/bin/pip list 2>/dev/null | grep -i -E "^(torch|numpy|kokoro|misaki|transformers|spacy|huggingface)" > out/${{ inputs.name }}/pip.log || true
           (cd /tmp && /opt/tts/bin/python -c "import torch; print('torch', torch.__version__, 'jit.script:', hasattr(torch.jit, 'script'))" 2>&1 | tail -3) >> out/${{ inputs.name }}/pip.log || true
       - name: 1. Plan (script -> shot list)
@@ -49,8 +51,9 @@ jobs:
           else python3 studio/plan.py "${{ inputs.script }}" work/shots.json --voice "${{ inputs.voice }}"; fi
       - name: 2. Voice (free CPU narration)
         run: |
+          rm -f out/${{ inputs.name }}/VOICE_IS_PLACEHOLDER.txt
           PYTHONSAFEPATH=1 /opt/tts/bin/python studio/tts.py work/shots.json work/tts --engine kokoro > out/${{ inputs.name }}/tts.log 2>&1 \
-            || { echo "KOKORO FAILED - placeholder tones so the rest of the pipeline still runs" >> out/${{ inputs.name }}/tts.log; python3 studio/tts.py work/shots.json work/tts --engine sine >> out/${{ inputs.name }}/tts.log 2>&1; }
+            || { echo "KOKORO FAILED - placeholder tones so the rest of the pipeline still runs" >> out/${{ inputs.name }}/tts.log; echo "The voice in this video is PLACEHOLDER TONES, not real narration. See tts.log." > out/${{ inputs.name }}/VOICE_IS_PLACEHOLDER.txt; python3 studio/tts.py work/shots.json work/tts --engine sine >> out/${{ inputs.name }}/tts.log 2>&1; }
           tail -n 3 out/${{ inputs.name }}/tts.log
       - name: 3. Render (Blender, cel-shaded 3D that reads as 2D)
         run: |
@@ -63,6 +66,11 @@ jobs:
         run: |
           set -o pipefail
           python3 studio/compose.py work/shots.json work/tts/timing.json work/frames out/${{ inputs.name }}/video.mp4 --vendor vendor 2>&1 | tee out/${{ inputs.name }}/compose.log
+      - name: Preview strip (4 frames) so the result can be inspected without downloading the video
+        if: always()
+        run: |
+          N=$(ffprobe -v error -select_streams v:0 -count_frames -show_entries stream=nb_read_frames -of csv=p=0 out/${{ inputs.name }}/video.mp4 2>/dev/null || echo 800)
+          ffmpeg -y -v error -i out/${{ inputs.name }}/video.mp4 -vf "select='eq(n,$((N*10/100)))+eq(n,$((N*35/100)))+eq(n,$((N*60/100)))+eq(n,$((N*88/100)))',scale=144:-2,tile=4x1" -frames:v 1 -q:v 9 out/${{ inputs.name }}/preview.jpg || true
       - name: Save plan + timing next to the video
         if: always()
         run: |
