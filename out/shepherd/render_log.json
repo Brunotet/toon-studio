@@ -2,7 +2,7 @@
  "beats": {
   "b01": {
    "setting": "mountain meadow",
-   "dur": 4.24,
+   "dur": 4.38,
    "anim": [
     {
      "who": "hero",
@@ -12,12 +12,12 @@
      "looping": true
     }
    ],
-   "frames": 51,
-   "seconds": 91.6
+   "frames": 52,
+   "seconds": 116.7
   },
   "b02": {
    "setting": "mountain meadow",
-   "dur": 4.92,
+   "dur": 4.97,
    "anim": [
     {
      "who": "hero",
@@ -27,12 +27,12 @@
      "looping": false
     }
    ],
-   "frames": 59,
-   "seconds": 95.2
+   "frames": 60,
+   "seconds": 131.0
   },
   "b03": {
    "setting": "mountain meadow",
-   "dur": 4.54,
+   "dur": 5.4,
    "anim": [
     {
      "who": "hero",
@@ -49,12 +49,12 @@
      "looping": true
     }
    ],
-   "frames": 54,
-   "seconds": 90.0
+   "frames": 65,
+   "seconds": 147.3
   },
   "b04": {
    "setting": "treasure hall",
-   "dur": 5.27,
+   "dur": 5.6,
    "anim": [
     {
      "who": "hero",
@@ -71,12 +71,12 @@
      "looping": true
     }
    ],
-   "frames": 63,
-   "seconds": 181.0
+   "frames": 67,
+   "seconds": 239.2
   },
   "b05": {
    "setting": "treasure hall",
-   "dur": 8.23,
+   "dur": 10.21,
    "anim": [
     {
      "who": "hero",
@@ -93,12 +93,12 @@
      "looping": true
     }
    ],
-   "frames": 99,
-   "seconds": 219.0
+   "frames": 123,
+   "seconds": 363.6
   },
   "b06": {
    "setting": "treasure hall",
-   "dur": 2.34,
+   "dur": 3.47,
    "anim": [
     {
      "who": "hero",
@@ -115,12 +115,12 @@
      "looping": true
     }
    ],
-   "frames": 28,
-   "seconds": 61.4
+   "frames": 42,
+   "seconds": 126.6
   },
   "b07": {
    "setting": "treasure hall",
-   "dur": 5.77,
+   "dur": 6.3,
    "anim": [
     {
      "who": "hero",
@@ -137,8 +137,8 @@
      "looping": true
     }
    ],
-   "frames": 69,
-   "seconds": 176.5
+   "frames": 76,
+   "seconds": 257.8
   }
  },
  "cast": {
@@ -279,6 +279,6 @@
   "sources": 2,
   "actions": 89
  },
- "total_frames": 423,
+ "total_frames": 485,
  "status": "ok"
 }

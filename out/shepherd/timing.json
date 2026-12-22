@@ -3,115 +3,115 @@
   "id": "b01",
   "file": "work/tts/b01.wav",
   "start": 0.0,
-  "end": 3.789,
+  "end": 3.925,
   "segments": [
    {
     "text": "A poor shepherd went up the mountain with his flock.",
     "voice": "bm_george",
     "start": 0.0,
-    "end": 3.789
+    "end": 3.925
    }
   ]
  },
  {
   "id": "b02",
   "file": "work/tts/b02.wav",
-  "start": 4.239,
-  "end": 8.709,
+  "start": 4.375,
+  "end": 8.9,
   "segments": [
    {
     "text": "There he found a beautiful blue flower and pinned it to his hat.",
     "voice": "bm_george",
-    "start": 4.239,
-    "end": 8.709
+    "start": 4.375,
+    "end": 8.9
    }
   ]
  },
  {
   "id": "b03",
   "file": "work/tts/b03.wav",
-  "start": 9.159,
-  "end": 13.248,
+  "start": 9.35,
+  "end": 14.3,
   "segments": [
    {
     "text": "Suddenly a little man appeared before him and waved for him to follow.",
     "voice": "bm_george",
-    "start": 9.159,
-    "end": 13.248
+    "start": 9.35,
+    "end": 14.3
    }
   ]
  },
  {
   "id": "b04",
   "file": "work/tts/b04.wav",
-  "start": 13.698,
-  "end": 18.515,
+  "start": 14.75,
+  "end": 19.9,
   "segments": [
    {
     "text": "He led him into a large hall full of gold and precious stones.",
     "voice": "bm_george",
-    "start": 13.698,
-    "end": 18.515
+    "start": 14.75,
+    "end": 19.9
    }
   ]
  },
  {
   "id": "b05",
   "file": "work/tts/b05.wav",
-  "start": 18.965,
-  "end": 26.741,
+  "start": 20.35,
+  "end": 30.115,
   "segments": [
    {
     "text": "Take as much as you want,",
     "voice": "am_michael",
-    "start": 18.965,
-    "end": 20.853
+    "start": 20.35,
+    "end": 22.55
    },
    {
     "text": "said the little man,",
     "voice": "bm_george",
-    "start": 21.033,
-    "end": 22.291
+    "start": 22.73,
+    "end": 24.48
    },
    {
     "text": "but don't forget the best!",
     "voice": "am_michael",
-    "start": 22.471,
-    "end": 24.044
+    "start": 24.66,
+    "end": 26.71
    },
    {
     "text": "The shepherd filled his pockets and ran out.",
     "voice": "bm_george",
-    "start": 24.224,
-    "end": 26.741
+    "start": 26.89,
+    "end": 30.115
    }
   ]
  },
  {
   "id": "b06",
   "file": "work/tts/b06.wav",
-  "start": 27.191,
-  "end": 29.078,
+  "start": 30.565,
+  "end": 33.59,
   "segments": [
    {
     "text": "Behind him the door slammed shut.",
     "voice": "bm_george",
-    "start": 27.191,
-    "end": 29.078
+    "start": 30.565,
+    "end": 33.59
    }
   ]
  },
  {
   "id": "b07",
   "file": "work/tts/b07.wav",
-  "start": 29.529,
-  "end": 33.697,
+  "start": 34.04,
+  "end": 38.74,
   "segments": [
    {
     "text": "Then he realized that the flower had fallen from his hat.",
     "voice": "bm_george",
-    "start": 29.529,
-    "end": 33.697
+    "start": 34.04,
+    "end": 38.74
    }
   ]
  }
