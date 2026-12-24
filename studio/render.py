@@ -90,17 +90,42 @@ class ClipLib:
         mine = [a for a in bpy.data.actions if a.name not in {x.name for _, _, aa in self.sources for x in aa}]
         for o in new:
             o.hide_render = True
-            o.hide_viewport = True
-        self.sources.append((arm, RT.detect_roles(arm), mine))
+            if o.type == "MESH":
+                o.hide_viewport = True
+        roles = RT.detect_roles(arm)
+        self.sources.append((arm, roles, mine))
         LOG["clips"][str(path)] = [a.name for a in mine][:80]
+        LOG.setdefault("src_roles", {})[str(path)] = {"n": len(roles), "roles": roles, "bones": [b.name for b in arm.data.bones][:70]}
 
     def pick(self, tag):
-        """-> (arm, roles, action) best match for the semantic tag."""
-        for hint in TAG_HINTS.get(tag, TAG_HINTS["idle"]) + TAG_HINTS["idle"]:
+        """-> (arm, roles, action): exact name first, then prefix, then substring (never crouch/sit/swim by accident)."""
+        hints = TAG_HINTS.get(tag, TAG_HINTS["idle"]) + TAG_HINTS["idle"]
+
+        def base(n):
+            return re.sub(r"(_Rig|_Armature)$", "", re.sub(r"\.\d+$", "", n))
+
+        for hint in hints:
+            h = hint.lower()
+            best = None
             for arm, roles, acts in self.sources:
+                if len(roles) < 18:
+                    continue  # cannot map this skeleton reliably
                 for a in acts:
-                    if hint.lower() in a.name.lower() and "_RM" not in a.name and "TPose" not in a.name:
-                        return arm, roles, a
+                    if "_RM" in a.name or "TPose" in a.name:
+                        continue
+                    bn = base(a.name).lower()
+                    if bn == h:
+                        score = 0
+                    elif bn.startswith(h):
+                        score = 1
+                    elif h in bn and not re.match(r"(crouch|sitting|swim|zombie|pistol|sword|shield|death|driving)", bn):
+                        score = 2
+                    else:
+                        continue
+                    if best is None or score < best[0]:
+                        best = (score, arm, roles, a)
+            if best:
+                return best[1], best[2], best[3]
         return None
 
 
@@ -190,16 +215,18 @@ class Character:
         skin = spec.get("skin", rng.choice(PALETTE["skin"]))
         hair = spec.get("hair_color", rng.choice(PALETTE["hair"]))
         cloth = spec.get("cloth", (0.5, 0.35, 0.2))
+        pants = spec.get("pants", tuple(c * 0.62 for c in cloth))
+        zones = {"skin": skin, "shirt": cloth, "pants": pants, "boots": (0.12, 0.09, 0.07)}
         for m in self.meshes:
             nm = m.name.lower()
             if "eyebrow" in nm or "hair" in nm or "beard" in nm:
                 toonify_obj(m, tint=hair)
             elif "eye" in nm:
-                toonify_obj(m)
+                toonify_obj(m, tint=(0.07, 0.05, 0.04))
             else:
-                # body: skin / clothing materials recoloured by name
-                toonify_obj(m, tint=None)
-                self._recolor_body(m, skin, cloth)
+                if not self._zone_paint(m, zones):
+                    toonify_obj(m, tint=None)
+                    self._recolor_body(m, skin, cloth)
             m.hide_render = False
         self.arm.hide_render = True
         self.height = max((self.arm.matrix_world @ b.head_local).z for b in self.arm.data.bones)
@@ -211,6 +238,47 @@ class Character:
         self.accessories = []
         LOG["cast"][cid] = {"file": spec["file"], "roles": len(self.roles), "meshes": [m.name for m in self.meshes],
                             "materials": sorted({s.material.name for m in self.meshes for s in m.material_slots if s.material})}
+
+    def _zone_paint(self, mesh, zones):
+        """Colour the body by dominant bone weight: shirt / trousers / boots / skin. Returns False if it cannot."""
+        try:
+            zone_of = {"hips": "pants", "spine1": "shirt", "spine2": "shirt", "spine3": "shirt", "clav_L": "shirt", "clav_R": "shirt",
+                       "uparm_L": "shirt", "uparm_R": "shirt", "thigh_L": "pants", "thigh_R": "pants", "shin_L": "pants",
+                       "shin_R": "pants", "foot_L": "boots", "foot_R": "boots", "toe_L": "boots", "toe_R": "boots"}
+            bone_zone = {self.roles[r]: z for r, z in zone_of.items() if r in self.roles}
+            me = mesh.data
+            names = {vg.index: vg.name for vg in mesh.vertex_groups}
+            if not names:
+                return False
+            data = []
+            for v in me.vertices:
+                best, bw = None, 0.0
+                for g in v.groups:
+                    if g.weight > bw:
+                        bw, best = g.weight, names.get(g.group)
+                data.extend((*zones[bone_zone.get(best, "skin")], 1.0))
+            for attr in list(me.color_attributes):
+                me.color_attributes.remove(attr)
+            ca = me.color_attributes.new("Zone", "FLOAT_COLOR", "POINT")
+            ca.data.foreach_set("color", data)
+            mat = bpy.data.materials.new(f"{self.id}_zones")
+            mat.use_nodes = True
+            nt = mat.node_tree
+            nt.nodes.clear()
+            out = nt.nodes.new("ShaderNodeOutputMaterial")
+            toon = nt.nodes.new("ShaderNodeBsdfToon")
+            toon.inputs["Size"].default_value = 0.6
+            toon.inputs["Smooth"].default_value = 0.06
+            at = nt.nodes.new("ShaderNodeAttribute")
+            at.attribute_name = "Zone"
+            nt.links.new(at.outputs["Color"], toon.inputs["Color"])
+            nt.links.new(toon.outputs["BSDF"], out.inputs["Surface"])
+            me.materials.clear()
+            me.materials.append(mat)
+            return True
+        except Exception as e:  # noqa: BLE001
+            warn(f"zone paint {mesh.name}: {e!r}")
+            return False
 
     def _recolor_body(self, mesh, skin, cloth):
         for slot in mesh.material_slots:
@@ -229,7 +297,13 @@ class Character:
                     n.inputs["Color"].default_value = (*col, 1.0)
 
     def forward_yaw(self):
-        return facing_yaw(self.arm, self.roles)
+        """Rest facing of the rig, independent of the character's current placement."""
+        rot = tuple(self.root.rotation_euler)
+        self.root.rotation_euler = (0, 0, 0)
+        bpy.context.view_layer.update()
+        y = facing_yaw(self.arm, self.roles)
+        self.root.rotation_euler = rot
+        return y
 
     def place(self, loc, face_yaw):
         """Put the character at `loc` (x, y, z=ground) facing `face_yaw` (world yaw, 0 = +X)."""
@@ -266,7 +340,26 @@ class Character:
         d2 = {r: v[idx] for r, v in dirs.items()}
         hips2 = hips[idx]
         RT.bake(self.arm, d2, hips2, h, f"{self.id}_{tag}", self.roles, frame0=1, root="inplace")
-        return {"tag": tag, "clip": act.name, "src_frames": n_src, "looping": looping}
+        diag = {"src_roles": len(roles_src), "dir_roles": len(dirs),
+                "src_motion": round(float(np.linalg.norm(dirs["uparm_L"][-1] - dirs["uparm_L"][0])), 3) if "uparm_L" in dirs else None}
+        try:
+            sc0 = bpy.context.scene
+            hn = self.roles.get("hand_L", self.roles["head"])
+
+            def hand_at(fr):
+                sc0.frame_set(fr)
+                bpy.context.view_layer.update()
+                ev = self.arm.evaluated_get(bpy.context.evaluated_depsgraph_get())
+                return np.array((ev.matrix_world @ ev.pose.bones[hn].head))
+
+            p0, p1 = hand_at(1), hand_at(max(2, n_frames // 2))
+            diag["pose_delta"] = round(float(np.linalg.norm(p1 - p0)), 4)
+            diag["fcurves"] = len(self.arm.animation_data.action.fcurves)
+            diag["pose_position"] = self.arm.data.pose_position
+            diag["modifiers"] = {m.name: [(md.type, md.object.name if getattr(md, "object", None) else None) for md in m.modifiers] for m in self.meshes[:3]}
+        except Exception as e:  # noqa: BLE001
+            diag["diag_error"] = repr(e)[:120]
+        return {"tag": tag, "clip": act.name, "src_frames": n_src, "looping": looping, **diag}
 
 
 # ===================================================================== sets
@@ -323,8 +416,8 @@ def smooth(t):
     return t * t * (3 - 2 * t)
 
 
-def animate_camera(cam, target, beat, n_frames, subj_pos, subj_h, face_yaw, rng, hall=False):
-    """Keyframe camera + look-at target for the beat. subj_pos is the mid-point of the action."""
+def animate_camera(cam, target, beat, n_frames, subj_fn, subj_h, face_yaw, rng, hall=False):
+    """Keyframe camera + look-at target for the beat; the camera follows the subject."""
     mv = beat["camera"]["move"]
     d0 = SIZE_DIST.get(beat["camera"]["from"], 4.2) * (0.8 if hall else 1.0)
     d1 = SIZE_DIST.get(beat["camera"]["to"], 4.2) * (0.8 if hall else 1.0)
@@ -339,14 +432,14 @@ def animate_camera(cam, target, beat, n_frames, subj_pos, subj_h, face_yaw, rng,
     elif mv == "push_in":
         d0, d1 = max(d0, d1), min(d0, d1)
     shake = 0.035 if mv == "handheld_follow" else 0.0
-    sx, sy, sz = subj_pos
     ph = [rng.uniform(0, 6.28) for _ in range(6)]
     for f in range(n_frames):
+        sx, sy, sz = subj_fn(f)
         t = smooth(f / max(n_frames - 1, 1))
         d = d0 + (d1 - d0) * t
         az = az0 + (az1 - az0) * t
         el = el0 + (el1 - el0) * t
-        yaw = face_yaw + math.pi + az  # camera sits in front of the subject
+        yaw = face_yaw + az  # camera sits in front of the subject
         tgt = Vector((sx, sy, sz + subj_h * (0.55 if d > 3 else 0.72)))
         pos = tgt + Vector((math.cos(yaw) * d * math.cos(el), math.sin(yaw) * d * math.cos(el), d * math.sin(el)))
         if shake:
@@ -495,7 +588,7 @@ def main():
             base = Vector((0.0, 6.0 if hall else 3.0, 0.0))
             face = math.radians(-60) if not hall else math.radians(-80)   # hero looks toward the lens, a little off-axis
             if loco:
-                direction = Vector((math.cos(face), math.sin(face), 0)) * -1  # walks toward the camera side
+                direction = Vector((math.cos(face), math.sin(face), 0))  # walks forward, toward the camera
                 start = base - direction * dist * 0.5
             else:
                 direction, start = Vector((0, 0, 0)), base
@@ -514,9 +607,13 @@ def main():
                     for fc in ch.root.animation_data.action.fcurves:
                         for kp in fc.keyframe_points:
                             kp.interpolation = "LINEAR"
-            mid = start + direction * dist * 0.5
             hh = hero.height * hero.scale
-            animate_camera(cam, tgt, b, n24, (mid.x, mid.y, 0.0), hh, face, random.Random(A.seed + bi), hall)
+
+            def subj_fn(f, start=start, direction=direction, dist=dist, n24=n24):
+                p = start + direction * dist * (f / max(n24 - 1, 1))
+                return (p.x, p.y, 0.0)
+
+            animate_camera(cam, tgt, b, n24, subj_fn, hh, face, random.Random(A.seed + bi), hall)
             SCENE.frame_start, SCENE.frame_end = 1, n24
             for k in range(nvis):
                 f = 1 + int(round(k * FPS_ANIM / A.fps))
