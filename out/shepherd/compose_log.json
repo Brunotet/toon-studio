@@ -62,7 +62,7 @@
  "music": "vendor/music/spring_-_pastorale_ii.ogg",
  "mix": {
   "duration_s": 41.54,
-  "voice_peak": 0.313
+  "voice_peak": 0.32
  },
  "ffmpeg": ""
 }

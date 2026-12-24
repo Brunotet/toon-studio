@@ -1,33 +1,33 @@
-(Peak 356.66M) | Time:00:00.00 | Mem:0.14M, Peak:0.14M | FRS1_Scene, ViewLayer | Updating Scene BVH | Building
-Fra:151 Mem:356.66M (Peak 356.66M) | Time:00:00.00 | Mem:0.14M, Peak:0.14M | FRS1_Scene, ViewLayer | Updating Scene BVH | Building BVH
-Fra:151 Mem:356.66M (Peak 356.66M) | Time:00:00.00 | Mem:0.32M, Peak:0.32M | FRS1_Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
-Fra:151 Mem:356.66M (Peak 356.66M) | Time:00:00.00 | Mem:0.54M, Peak:0.73M | FRS1_Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
-Fra:151 Mem:356.66M (Peak 356.66M) | Time:00:00.00 | Mem:0.54M, Peak:0.73M | FRS1_Scene, ViewLayer | Updating Mesh | Computing normals
-Fra:151 Mem:356.99M (Peak 356.99M) | Time:00:00.00 | Mem:0.54M, Peak:0.73M | FRS1_Scene, ViewLayer | Updating Mesh | Copying Mesh to device
-Fra:151 Mem:356.99M (Peak 356.99M) | Time:00:00.00 | Mem:0.87M, Peak:0.87M | FRS1_Scene, ViewLayer | Updating Objects Flags
-Fra:151 Mem:356.99M (Peak 356.99M) | Time:00:00.00 | Mem:0.87M, Peak:0.87M | FRS1_Scene, ViewLayer | Updating Primitive Offsets
-Fra:151 Mem:356.99M (Peak 356.99M) | Time:00:00.00 | Mem:0.87M, Peak:0.87M | FRS1_Scene, ViewLayer | Updating Images
-Fra:151 Mem:356.99M (Peak 356.99M) | Time:00:00.00 | Mem:0.87M, Peak:0.87M | FRS1_Scene, ViewLayer | Updating Camera Volume
-Fra:151 Mem:356.99M (Peak 356.99M) | Time:00:00.00 | Mem:0.87M, Peak:0.87M | FRS1_Scene, ViewLayer | Updating Lookup Tables
-Fra:151 Mem:356.99M (Peak 356.99M) | Time:00:00.00 | Mem:0.95M, Peak:0.95M | FRS1_Scene, ViewLayer | Updating Lights
-Fra:151 Mem:356.99M (Peak 356.99M) | Time:00:00.00 | Mem:0.95M, Peak:0.95M | FRS1_Scene, ViewLayer | Updating Lights | Computing distribution
-Fra:151 Mem:356.99M (Peak 356.99M) | Time:00:00.00 | Mem:0.95M, Peak:0.95M | FRS1_Scene, ViewLayer | Updating Lights | Computing tree
-Fra:151 Mem:358.11M (Peak 358.85M) | Time:00:00.03 | Mem:2.08M, Peak:2.08M | FRS1_Scene, ViewLayer | Updating Integrator
-Fra:151 Mem:359.11M (Peak 359.11M) | Time:00:00.03 | Mem:3.08M, Peak:3.08M | FRS1_Scene, ViewLayer | Updating Film
-Fra:151 Mem:359.12M (Peak 359.12M) | Time:00:00.03 | Mem:2.99M, Peak:3.08M | FRS1_Scene, ViewLayer | Updating Lookup Tables
-Fra:151 Mem:359.12M (Peak 359.12M) | Time:00:00.03 | Mem:3.08M, Peak:3.08M | FRS1_Scene, ViewLayer | Updating Baking
-Fra:151 Mem:359.12M (Peak 359.12M) | Time:00:00.03 | Mem:3.08M, Peak:3.08M | FRS1_Scene, ViewLayer | Updating Device | Writing constant memory
-Fra:151 Mem:359.12M (Peak 359.12M) | Time:00:00.03 | Mem:3.08M, Peak:3.08M | FRS1_Scene, ViewLayer | Sample 0/12
-Fra:151 Mem:367.04M (Peak 367.04M) | Time:00:00.05 | Remaining:00:00.30 | Mem:10.99M, Peak:10.99M | FRS1_Scene, ViewLayer | Sample 1/12
-Fra:151 Mem:370.56M (Peak 377.59M) | Time:00:00.17 | Mem:10.99M, Peak:10.99M | FRS1_Scene, ViewLayer | Sample 12/12
-Fra:151 Mem:370.56M (Peak 377.59M) | Time:00:00.18 | Mem:10.99M, Peak:10.99M | FRS1_Scene, ViewLayer | Finished
+(Peak 538.13M) | Time:00:00.00 | Mem:0.28M, Peak:0.28M | FRS1_Scene, ViewLayer | Updating Scene BVH | Building
+Fra:151 Mem:538.13M (Peak 538.13M) | Time:00:00.00 | Mem:0.28M, Peak:0.28M | FRS1_Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:151 Mem:538.13M (Peak 538.13M) | Time:00:00.00 | Mem:0.65M, Peak:0.65M | FRS1_Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:151 Mem:538.13M (Peak 538.13M) | Time:00:00.00 | Mem:1.10M, Peak:1.48M | FRS1_Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:151 Mem:538.13M (Peak 538.13M) | Time:00:00.00 | Mem:1.10M, Peak:1.48M | FRS1_Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:151 Mem:538.78M (Peak 538.78M) | Time:00:00.00 | Mem:1.10M, Peak:1.48M | FRS1_Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:151 Mem:538.78M (Peak 538.78M) | Time:00:00.00 | Mem:1.75M, Peak:1.75M | FRS1_Scene, ViewLayer | Updating Objects Flags
+Fra:151 Mem:538.78M (Peak 538.78M) | Time:00:00.00 | Mem:1.75M, Peak:1.75M | FRS1_Scene, ViewLayer | Updating Primitive Offsets
+Fra:151 Mem:538.78M (Peak 538.78M) | Time:00:00.00 | Mem:1.75M, Peak:1.75M | FRS1_Scene, ViewLayer | Updating Images
+Fra:151 Mem:538.78M (Peak 538.78M) | Time:00:00.00 | Mem:1.75M, Peak:1.75M | FRS1_Scene, ViewLayer | Updating Camera Volume
+Fra:151 Mem:538.78M (Peak 538.78M) | Time:00:00.00 | Mem:1.75M, Peak:1.75M | FRS1_Scene, ViewLayer | Updating Lookup Tables
+Fra:151 Mem:538.78M (Peak 538.78M) | Time:00:00.00 | Mem:1.83M, Peak:1.83M | FRS1_Scene, ViewLayer | Updating Lights
+Fra:151 Mem:538.78M (Peak 538.78M) | Time:00:00.00 | Mem:1.83M, Peak:1.83M | FRS1_Scene, ViewLayer | Updating Lights | Computing distribution
+Fra:151 Mem:538.78M (Peak 538.78M) | Time:00:00.00 | Mem:1.83M, Peak:1.83M | FRS1_Scene, ViewLayer | Updating Lights | Computing tree
+Fra:151 Mem:541.07M (Peak 542.56M) | Time:00:00.04 | Mem:4.12M, Peak:4.12M | FRS1_Scene, ViewLayer | Updating Integrator
+Fra:151 Mem:542.07M (Peak 542.56M) | Time:00:00.04 | Mem:5.12M, Peak:5.12M | FRS1_Scene, ViewLayer | Updating Film
+Fra:151 Mem:542.07M (Peak 542.56M) | Time:00:00.04 | Mem:5.04M, Peak:5.12M | FRS1_Scene, ViewLayer | Updating Lookup Tables
+Fra:151 Mem:542.07M (Peak 542.56M) | Time:00:00.04 | Mem:5.12M, Peak:5.12M | FRS1_Scene, ViewLayer | Updating Baking
+Fra:151 Mem:542.07M (Peak 542.56M) | Time:00:00.04 | Mem:5.12M, Peak:5.12M | FRS1_Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:151 Mem:542.07M (Peak 542.56M) | Time:00:00.04 | Mem:5.12M, Peak:5.12M | FRS1_Scene, ViewLayer | Sample 0/12
+Fra:151 Mem:549.99M (Peak 549.99M) | Time:00:00.07 | Remaining:00:00.29 | Mem:13.03M, Peak:13.03M | FRS1_Scene, ViewLayer | Sample 1/12
+Fra:151 Mem:553.51M (Peak 560.54M) | Time:00:00.19 | Mem:13.03M, Peak:13.03M | FRS1_Scene, ViewLayer | Sample 12/12
+Fra:151 Mem:553.51M (Peak 560.54M) | Time:00:00.19 | Mem:13.03M, Peak:13.03M | FRS1_Scene, ViewLayer | Finished
 Saved: 'work/frames/f_00484.png'
-Time: 00:03.76 (Saving: 00:00.02)
+Time: 00:04.80 (Saving: 00:00.02)
 
 Data are loaded, start creating Blender stuff
-glTF import finished in 0.82s
+glTF import finished in 0.84s
 Data are loaded, start creating Blender stuff
-glTF import finished in 1.01s
+glTF import finished in 1.07s
 FBX version: 7400
 warning layer 'normal' mapping type unsupported: b'ByVertice'
 warning layer 'normal' ref type unsupported: b'IndexToDirect'
