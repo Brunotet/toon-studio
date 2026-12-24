@@ -4,11 +4,6 @@ Instead of matching rest poses between two skeletons, each limb bone is simply m
 between two source joints (e.g. upper arm: shoulder -> elbow). Twist stays minimal-arc from the parent chain.
 Works the same for Mixamo, Quaternius/UE-mannequin and MakeHuman-style rigs; the source can be CMU BVH
 (via studio/bvh.py) or any other joint-position data.
-
-Usage inside Blender:
-    import retarget as RT
-    roles = RT.detect_roles(armature)               # canonical role -> bone name
-    RT.bake(armature, P, name_idx, "clip_name", roles, fps=24)
 """
 import re
 
@@ -174,9 +169,14 @@ def bake(arm, dirs, hips_delta, src_height, clip_name, roles, frame0=1, root="in
 
     for b in data.bones:
         visit(b)
-    ztop = heads[roles["head"]][2] if "head" in roles else 1.7
-    zfoot = min(heads[roles[k]][2] for k in ("foot_L", "foot_R") if k in roles) if ("foot_L" in roles or "foot_R" in roles) else 0.0
-    scale = (ztop - zfoot) / src_height if src_height else 1.0
+    # target height in WORLD metres (the rig may be in centimetres under a 0.01-scaled object)
+    foot_names = [roles[k] for k in ("foot_L", "foot_R") if k in roles]
+    if "head" in roles and foot_names:
+        vec = heads[roles["head"]] - min((heads[n] for n in foot_names), key=lambda h: h[2])
+        tgt_h = float(np.linalg.norm(Rw @ vec))
+    else:
+        tgt_h = 1.7
+    scale = tgt_h / src_height if src_height else 1.0
     hips_b = roles.get("hips")
     if arm.animation_data is None:
         arm.animation_data_create()
