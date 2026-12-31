@@ -1,0 +1,99 @@
+{
+ "sfx": [
+  {
+   "tag": "footsteps",
+   "file": "vendor/sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+   "t": 1.2000000000000002
+  },
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/80-cc0-rpg-sfx/item_coins_03.ogg",
+   "t": 6.3875
+  },
+  {
+   "tag": "magic whoosh",
+   "file": "vendor/sfx/swishes-sound-pack/swish-10.wav",
+   "t": 9.1
+  },
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/rpg-sound-pack/coin.wav",
+   "t": 9.1
+  },
+  {
+   "tag": "footsteps",
+   "file": "vendor/sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+   "t": 15.431048387096773
+  },
+  {
+   "tag": "door creak",
+   "file": "vendor/sfx/50-rpg-sound-effects/doorOpen_2.ogg",
+   "t": 15.2
+  },
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/50-rpg-sound-effects/handleCoins2.ogg",
+   "t": 15.2
+  },
+  {
+   "tag": "coins",
+   "file": "vendor/sfx/54-casino-sound-effects-cards-dice-chips/chips-collide-4.ogg",
+   "t": 20.425
+  },
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/80-cc0-rpg-sfx/spell_fire_04.ogg",
+   "t": 20.425
+  },
+  {
+   "tag": "coins",
+   "file": "vendor/sfx/54-casino-sound-effects-cards-dice-chips/chips-handle-3.ogg",
+   "t": 27.810000000000002
+  },
+  {
+   "tag": "footsteps run",
+   "file": "vendor/sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+   "t": 30.448636363636364
+  },
+  {
+   "tag": "door slam",
+   "file": "vendor/sfx/50-rpg-sound-effects/doorClose_4.ogg",
+   "t": 33.318333333333335
+  },
+  {
+   "tag": "sad ambience",
+   "file": "vendor/sfx/loopable-dungeon-ambience/dungeon_ambient_1_0.ogg",
+   "t": 34.96
+  },
+  {
+   "tag": "wind",
+   "file": "vendor/sfx/loopable-dungeon-ambience/dungeon_ambient_1.ogg",
+   "t": 0.0
+  },
+  {
+   "tag": "sheep bells",
+   "file": "vendor/sfx/rpg-sound-pack/metal-ringing.wav",
+   "t": 34.96
+  },
+  {
+   "tag": "wind",
+   "file": "vendor/sfx/loopable-dungeon-ambience/dungeon_ambient_1.ogg",
+   "t": 34.86
+  },
+  {
+   "tag": "sheep bells",
+   "file": "vendor/sfx/rpg-sound-pack/metal-ringing.wav",
+   "t": 0.0
+  }
+ ],
+ "missing": [
+  "tension sting",
+  "tension sting"
+ ],
+ "music": "vendor/music/spring_-_pastorale_ii.ogg",
+ "mix": {
+  "duration_s": 42.36,
+  "voice_peak": 0.365
+ },
+ "ffmpeg": ""
+}

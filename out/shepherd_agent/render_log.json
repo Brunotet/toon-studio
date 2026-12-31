@@ -1,0 +1,848 @@
+{
+ "beats": {
+  "b01": {
+   "setting": "mountain meadow",
+   "dur": 4.03,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "walk",
+     "clip": "Walk_Loop_Rig",
+     "src_frames": 33,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.0,
+     "pose_delta": 0.2917,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "Eyes": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "SuperHero_Male": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ]
+     }
+    }
+   ],
+   "frames": 48,
+   "seconds": 139.5
+  },
+  "b02": {
+   "setting": "mountain meadow",
+   "dur": 4.97,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "discover",
+     "clip": "Interact_Rig",
+     "src_frames": 49,
+     "looping": false,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.0,
+     "pose_delta": 3.0397,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "Eyes": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "SuperHero_Male": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ]
+     }
+    }
+   ],
+   "frames": 60,
+   "seconds": 165.5
+  },
+  "b03": {
+   "setting": "mountain meadow",
+   "dur": 6.1,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "surprise",
+     "clip": "Hit_Chest_Rig",
+     "src_frames": 9,
+     "looping": false,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.129,
+     "pose_delta": 3.6783,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "Eyes": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "SuperHero_Male": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ]
+     }
+    },
+    {
+     "who": "other",
+     "tag": "idle",
+     "clip": "Idle_Loop_Rig",
+     "src_frames": 61,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.001,
+     "pose_delta": 0.0221,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "Eyes.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "SuperHero_Male.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ]
+     }
+    }
+   ],
+   "frames": 73,
+   "seconds": 211.4
+  },
+  "b04": {
+   "setting": "treasure hall",
+   "dur": 5.22,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "walk",
+     "clip": "Walk_Loop_Rig",
+     "src_frames": 33,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.0,
+     "pose_delta": 3.2468,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "Eyes": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "SuperHero_Male": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ]
+     }
+    },
+    {
+     "who": "other",
+     "tag": "idle",
+     "clip": "Idle_Loop_Rig",
+     "src_frames": 61,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.001,
+     "pose_delta": 0.0,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "Eyes.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "SuperHero_Male.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ]
+     }
+    }
+   ],
+   "frames": 63,
+   "seconds": 375.0
+  },
+  "b05": {
+   "setting": "treasure hall",
+   "dur": 7.39,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "idle_talk",
+     "clip": "Idle_Talking_Loop_Rig",
+     "src_frames": 71,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.002,
+     "pose_delta": 4.5787,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "Eyes": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "SuperHero_Male": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ]
+     }
+    },
+    {
+     "who": "other",
+     "tag": "talk",
+     "clip": "Idle_Talking_Loop_Rig",
+     "src_frames": 71,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.002,
+     "pose_delta": 0.0105,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "Eyes.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "SuperHero_Male.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ]
+     }
+    }
+   ],
+   "frames": 89,
+   "seconds": 533.9
+  },
+  "b06": {
+   "setting": "treasure hall",
+   "dur": 3.68,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "collect",
+     "clip": "PickUp_Table_Rig",
+     "src_frames": 21,
+     "looping": false,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.0,
+     "pose_delta": 2.2649,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "Eyes": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "SuperHero_Male": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ]
+     }
+    },
+    {
+     "who": "other",
+     "tag": "idle",
+     "clip": "Idle_Loop_Rig",
+     "src_frames": 61,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.001,
+     "pose_delta": 0.0231,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "Eyes.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "SuperHero_Male.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ]
+     }
+    }
+   ],
+   "frames": 44,
+   "seconds": 259.3
+  },
+  "b07": {
+   "setting": "treasure hall",
+   "dur": 3.47,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "flinch",
+     "clip": "Hit_Head_Rig",
+     "src_frames": 11,
+     "looping": false,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.039,
+     "pose_delta": 5.7013,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "Eyes": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "SuperHero_Male": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ]
+     }
+    },
+    {
+     "who": "other",
+     "tag": "idle",
+     "clip": "Idle_Loop_Rig",
+     "src_frames": 61,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.001,
+     "pose_delta": 0.0194,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "Eyes.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "SuperHero_Male.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ]
+     }
+    }
+   ],
+   "frames": 42,
+   "seconds": 255.9
+  },
+  "b08": {
+   "setting": "mountain meadow",
+   "dur": 6.3,
+   "anim": [
+    {
+     "who": "hero",
+     "tag": "realize",
+     "clip": "Idle_No_Loop_Armature",
+     "src_frames": 61,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.0,
+     "pose_delta": 10.6553,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "Eyes": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ],
+      "SuperHero_Male": [
+       [
+        "ARMATURE",
+        "Armature.001"
+       ]
+      ]
+     }
+    },
+    {
+     "who": "other",
+     "tag": "idle",
+     "clip": "Idle_Loop_Rig",
+     "src_frames": 61,
+     "looping": true,
+     "src_roles": 22,
+     "dir_roles": 21,
+     "src_motion": 0.001,
+     "pose_delta": 0.0242,
+     "fcurves": 263,
+     "pose_position": "POSE",
+     "modifiers": {
+      "Eyebrows.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "Eyes.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ],
+      "SuperHero_Male.001": [
+       [
+        "ARMATURE",
+        "Armature.002"
+       ]
+      ]
+     }
+    }
+   ],
+   "frames": 76,
+   "seconds": 212.6
+  }
+ },
+ "cast": {
+  "hero": {
+   "file": "vendor/characters/ubc/Superhero_Male_FullBody.fbx",
+   "roles": 22,
+   "meshes": [
+    "Eyebrows",
+    "Eyes",
+    "SuperHero_Male",
+    "Hair_SimpleParted",
+    "Hair_Beard"
+   ],
+   "materials": [
+    "MI_Eyes",
+    "MI_Hair_1",
+    "MI_Hair_1.001",
+    "MI_Hair_1.002",
+    "hero_zones"
+   ]
+  },
+  "other": {
+   "file": "vendor/characters/ubc/Superhero_Male_FullBody.fbx",
+   "roles": 22,
+   "meshes": [
+    "Eyebrows.001",
+    "Eyes.001",
+    "SuperHero_Male.001",
+    "Hair_Buzzed",
+    "Hair_Beard.001"
+   ],
+   "materials": [
+    "MI_Eyes.001",
+    "MI_Hair_1.003",
+    "MI_Hair_1.004",
+    "MI_Hair_1.005",
+    "other_zones"
+   ]
+  }
+ },
+ "clips": {
+  "vendor/animations/ual1/AnimationLibrary_Godot_Standard.glb": [
+   "A_TPose_Rig",
+   "Crouch_Fwd_Loop_Rig",
+   "Crouch_Idle_Loop_Rig",
+   "Dance_Loop_Rig",
+   "Death01_Rig",
+   "Driving_Loop_Rig",
+   "Fixing_Kneeling_Rig",
+   "Hit_Chest_Rig",
+   "Hit_Head_Rig",
+   "Idle_Loop_Rig",
+   "Idle_Talking_Loop_Rig",
+   "Idle_Torch_Loop_Rig",
+   "Interact_Rig",
+   "Jog_Fwd_Loop_Rig",
+   "Jump_Land_Rig",
+   "Jump_Loop_Rig",
+   "Jump_Start_Rig",
+   "PickUp_Table_Rig",
+   "Pistol_Aim_Down_Rig",
+   "Pistol_Aim_Neutral_Rig",
+   "Pistol_Aim_Up_Rig",
+   "Pistol_Idle_Loop_Rig",
+   "Pistol_Reload_Rig",
+   "Pistol_Shoot_Rig",
+   "Punch_Cross_Rig",
+   "Punch_Enter_Rig",
+   "Punch_Jab_Rig",
+   "Push_Loop_Rig",
+   "Roll_Rig",
+   "Roll_RM_Rig",
+   "Sitting_Enter_Rig",
+   "Sitting_Exit_Rig",
+   "Sitting_Idle_Loop_Rig",
+   "Sitting_Talking_Loop_Rig",
+   "Spell_Simple_Enter_Rig",
+   "Spell_Simple_Exit_Rig",
+   "Spell_Simple_Idle_Loop_Rig",
+   "Spell_Simple_Shoot_Rig",
+   "Sprint_Loop_Rig",
+   "Swim_Fwd_Loop_Rig",
+   "Swim_Idle_Loop_Rig",
+   "Sword_Attack_Rig",
+   "Sword_Attack_RM_Rig",
+   "Sword_Idle_Rig",
+   "Walk_Formal_Loop_Rig",
+   "Walk_Loop_Rig"
+  ],
+  "vendor/animations/ual2/UAL2_Standard.glb": [
+   "A_TPose_Armature",
+   "Chest_Open_Armature",
+   "ClimbUp_1m_RM_Armature",
+   "Consume_Armature",
+   "Farm_Harvest_Armature",
+   "Farm_PlantSeed_Armature",
+   "Farm_Watering_Armature",
+   "Hit_Knockback_Armature",
+   "Hit_Knockback_RM_Armature",
+   "Idle_FoldArms_Loop_Armature",
+   "Idle_Lantern_Loop_Armature",
+   "Idle_No_Loop_Armature",
+   "Idle_Rail_Call_Armature",
+   "Idle_Rail_Loop_Armature",
+   "Idle_Shield_Break_Armature",
+   "Idle_Shield_Loop_Armature",
+   "Idle_TalkingPhone_Loop_Armature",
+   "LayToIdle_Armature",
+   "Melee_Hook_Armature",
+   "Melee_Hook_Rec_Armature",
+   "NinjaJump_Idle_Loop_Armature",
+   "NinjaJump_Land_Armature",
+   "NinjaJump_Start_Armature",
+   "OverhandThrow_Armature",
+   "Shield_Dash_RM_Armature",
+   "Shield_OneShot_Armature",
+   "Slide_Exit_Armature",
+   "Slide_Loop_Armature",
+   "Slide_Start_Armature",
+   "Sword_Block_Armature",
+   "Sword_Dash_RM_Armature",
+   "Sword_Regular_A_Armature",
+   "Sword_Regular_A_Rec_Armature",
+   "Sword_Regular_B_Armature",
+   "Sword_Regular_B_Rec_Armature",
+   "Sword_Regular_C_Armature",
+   "Sword_Regular_Combo_Armature",
+   "TreeChopping_Loop_Armature",
+   "Walk_Carry_Loop_Armature",
+   "Yes_Armature",
+   "Zombie_Idle_Loop_Armature",
+   "Zombie_Scratch_Armature",
+   "Zombie_Walk_Fwd_Loop_Armature"
+  ]
+ },
+ "warnings": [],
+ "src_roles": {
+  "vendor/animations/ual1/AnimationLibrary_Godot_Standard.glb": {
+   "n": 22,
+   "roles": {
+    "hips": "DEF-hips",
+    "neck": "DEF-neck",
+    "head": "DEF-head",
+    "clav_L": "DEF-shoulder.L",
+    "uparm_L": "DEF-upper_arm.L",
+    "forearm_L": "DEF-forearm.L",
+    "hand_L": "DEF-hand.L",
+    "clav_R": "DEF-shoulder.R",
+    "uparm_R": "DEF-upper_arm.R",
+    "forearm_R": "DEF-forearm.R",
+    "hand_R": "DEF-hand.R",
+    "thigh_L": "DEF-thigh.L",
+    "shin_L": "DEF-shin.L",
+    "foot_L": "DEF-foot.L",
+    "toe_L": "DEF-toe.L",
+    "thigh_R": "DEF-thigh.R",
+    "shin_R": "DEF-shin.R",
+    "foot_R": "DEF-foot.R",
+    "toe_R": "DEF-toe.R",
+    "spine1": "DEF-spine.001",
+    "spine2": "DEF-spine.002",
+    "spine3": "DEF-spine.003"
+   },
+   "bones": [
+    "root",
+    "DEF-hips",
+    "DEF-spine.001",
+    "DEF-spine.002",
+    "DEF-spine.003",
+    "DEF-neck",
+    "DEF-head",
+    "DEF-shoulder.L",
+    "DEF-upper_arm.L",
+    "DEF-forearm.L",
+    "DEF-hand.L",
+    "DEF-f_index.01.L",
+    "DEF-f_index.02.L",
+    "DEF-f_index.03.L",
+    "DEF-f_middle.01.L",
+    "DEF-f_middle.02.L",
+    "DEF-f_middle.03.L",
+    "DEF-f_pinky.01.L",
+    "DEF-f_pinky.02.L",
+    "DEF-f_pinky.03.L",
+    "DEF-f_ring.01.L",
+    "DEF-f_ring.02.L",
+    "DEF-f_ring.03.L",
+    "DEF-thumb.01.L",
+    "DEF-thumb.02.L",
+    "DEF-thumb.03.L",
+    "DEF-shoulder.R",
+    "DEF-upper_arm.R",
+    "DEF-forearm.R",
+    "DEF-hand.R",
+    "DEF-f_index.01.R",
+    "DEF-f_index.02.R",
+    "DEF-f_index.03.R",
+    "DEF-f_middle.01.R",
+    "DEF-f_middle.02.R",
+    "DEF-f_middle.03.R",
+    "DEF-f_pinky.01.R",
+    "DEF-f_pinky.02.R",
+    "DEF-f_pinky.03.R",
+    "DEF-f_ring.01.R",
+    "DEF-f_ring.02.R",
+    "DEF-f_ring.03.R",
+    "DEF-thumb.01.R",
+    "DEF-thumb.02.R",
+    "DEF-thumb.03.R",
+    "DEF-thigh.L",
+    "DEF-shin.L",
+    "DEF-foot.L",
+    "DEF-toe.L",
+    "DEF-thigh.R",
+    "DEF-shin.R",
+    "DEF-foot.R",
+    "DEF-toe.R"
+   ]
+  },
+  "vendor/animations/ual2/UAL2_Standard.glb": {
+   "n": 22,
+   "roles": {
+    "hips": "pelvis",
+    "neck": "neck_01",
+    "head": "Head",
+    "clav_L": "clavicle_l",
+    "uparm_L": "upperarm_l",
+    "forearm_L": "lowerarm_l",
+    "hand_L": "hand_l",
+    "clav_R": "clavicle_r",
+    "uparm_R": "upperarm_r",
+    "forearm_R": "lowerarm_r",
+    "hand_R": "hand_r",
+    "thigh_L": "thigh_l",
+    "shin_L": "calf_l",
+    "foot_L": "foot_l",
+    "toe_L": "ball_l",
+    "thigh_R": "thigh_r",
+    "shin_R": "calf_r",
+    "foot_R": "foot_r",
+    "toe_R": "ball_r",
+    "spine1": "spine_01",
+    "spine2": "spine_02",
+    "spine3": "spine_03"
+   },
+   "bones": [
+    "root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "neck_01",
+    "Head",
+    "clavicle_l",
+    "upperarm_l",
+    "lowerarm_l",
+    "hand_l",
+    "index_01_l",
+    "index_02_l",
+    "index_03_l",
+    "index_04_leaf_l",
+    "middle_01_l",
+    "middle_02_l",
+    "middle_03_l",
+    "middle_04_leaf_l",
+    "pinky_01_l",
+    "pinky_02_l",
+    "pinky_03_l",
+    "pinky_04_leaf_l",
+    "ring_01_l",
+    "ring_02_l",
+    "ring_03_l",
+    "ring_04_leaf_l",
+    "thumb_01_l",
+    "thumb_02_l",
+    "thumb_03_l",
+    "thumb_04_leaf_l",
+    "clavicle_r",
+    "upperarm_r",
+    "lowerarm_r",
+    "hand_r",
+    "index_01_r",
+    "index_02_r",
+    "index_03_r",
+    "index_04_leaf_r",
+    "middle_01_r",
+    "middle_02_r",
+    "middle_03_r",
+    "middle_04_leaf_r",
+    "pinky_01_r",
+    "pinky_02_r",
+    "pinky_03_r",
+    "pinky_04_leaf_r",
+    "ring_01_r",
+    "ring_02_r",
+    "ring_03_r",
+    "ring_04_leaf_r",
+    "thumb_01_r",
+    "thumb_02_r",
+    "thumb_03_r",
+    "thumb_04_leaf_r",
+    "thigh_l",
+    "calf_l",
+    "foot_l",
+    "ball_l",
+    "ball_leaf_l",
+    "thigh_r",
+    "calf_r",
+    "foot_r",
+    "ball_r",
+    "ball_leaf_r"
+   ]
+  }
+ },
+ "library": {
+  "sources": 2,
+  "actions": 89
+ },
+ "total_frames": 495,
+ "status": "ok"
+}

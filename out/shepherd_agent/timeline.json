@@ -1,0 +1,163 @@
+{
+ "duration": 41.36,
+ "voice": [
+  {
+   "file": "work/tts/b01.wav",
+   "t": 0.0
+  },
+  {
+   "file": "work/tts/b02.wav",
+   "t": 4.025
+  },
+  {
+   "file": "work/tts/b03.wav",
+   "t": 9.0
+  },
+  {
+   "file": "work/tts/b04.wav",
+   "t": 15.1
+  },
+  {
+   "file": "work/tts/b05.wav",
+   "t": 20.325
+  },
+  {
+   "file": "work/tts/b06.wav",
+   "t": 27.71
+  },
+  {
+   "file": "work/tts/b07.wav",
+   "t": 31.385
+  },
+  {
+   "file": "work/tts/b08.wav",
+   "t": 34.86
+  }
+ ],
+ "sfx": [
+  {
+   "tag": "footsteps",
+   "file": "vendor/sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+   "t": 1.2000000000000002,
+   "gain_db": -16,
+   "max_s": 6
+  },
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/80-cc0-rpg-sfx/item_coins_03.ogg",
+   "t": 6.3875,
+   "gain_db": -14,
+   "max_s": 6
+  },
+  {
+   "tag": "magic whoosh",
+   "file": "vendor/sfx/swishes-sound-pack/swish-10.wav",
+   "t": 9.1,
+   "gain_db": -12,
+   "max_s": 6
+  },
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/rpg-sound-pack/coin.wav",
+   "t": 9.1,
+   "gain_db": -14,
+   "max_s": 6
+  },
+  {
+   "tag": "footsteps",
+   "file": "vendor/sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+   "t": 15.431048387096773,
+   "gain_db": -14,
+   "max_s": 6
+  },
+  {
+   "tag": "door creak",
+   "file": "vendor/sfx/50-rpg-sound-effects/doorOpen_2.ogg",
+   "t": 15.2,
+   "gain_db": -12,
+   "max_s": 6
+  },
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/50-rpg-sound-effects/handleCoins2.ogg",
+   "t": 15.2,
+   "gain_db": -16,
+   "max_s": 6
+  },
+  {
+   "tag": "coins",
+   "file": "vendor/sfx/54-casino-sound-effects-cards-dice-chips/chips-collide-4.ogg",
+   "t": 20.425,
+   "gain_db": -14,
+   "max_s": 6
+  },
+  {
+   "tag": "magic sparkle",
+   "file": "vendor/sfx/80-cc0-rpg-sfx/spell_fire_04.ogg",
+   "t": 20.425,
+   "gain_db": -16,
+   "max_s": 6
+  },
+  {
+   "tag": "coins",
+   "file": "vendor/sfx/54-casino-sound-effects-cards-dice-chips/chips-handle-3.ogg",
+   "t": 27.810000000000002,
+   "gain_db": -14,
+   "max_s": 6
+  },
+  {
+   "tag": "footsteps run",
+   "file": "vendor/sfx/different-steps-on-wood-stone-leaves-gravel-and-mud/leaves02.ogg",
+   "t": 30.448636363636364,
+   "gain_db": -12,
+   "max_s": 6
+  },
+  {
+   "tag": "door slam",
+   "file": "vendor/sfx/50-rpg-sound-effects/doorClose_4.ogg",
+   "t": 33.318333333333335,
+   "gain_db": -8,
+   "max_s": 6
+  },
+  {
+   "tag": "sad ambience",
+   "file": "vendor/sfx/loopable-dungeon-ambience/dungeon_ambient_1_0.ogg",
+   "t": 34.96,
+   "gain_db": -14,
+   "max_s": 6
+  },
+  {
+   "tag": "wind",
+   "file": "vendor/sfx/loopable-dungeon-ambience/dungeon_ambient_1.ogg",
+   "t": 0.0,
+   "until": 9.0,
+   "gain_db": -18
+  },
+  {
+   "tag": "sheep bells",
+   "file": "vendor/sfx/rpg-sound-pack/metal-ringing.wav",
+   "t": 34.96,
+   "gain_db": -22,
+   "max_s": 6
+  },
+  {
+   "tag": "wind",
+   "file": "vendor/sfx/loopable-dungeon-ambience/dungeon_ambient_1.ogg",
+   "t": 34.86,
+   "until": 41.36,
+   "gain_db": -20
+  },
+  {
+   "tag": "sheep bells",
+   "file": "vendor/sfx/rpg-sound-pack/metal-ringing.wav",
+   "t": 0.0,
+   "until": 9.0,
+   "gain_db": -20
+  }
+ ],
+ "music": {
+  "file": "vendor/music/spring_-_pastorale_ii.ogg",
+  "gain_db": -20,
+  "duck_db": -9
+ }
+}
