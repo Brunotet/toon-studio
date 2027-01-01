@@ -1,0 +1,33 @@
+name: probe-rig
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Issue number to post the probe output to
+        required: true
+        type: string
+permissions:
+  contents: read
+  issues: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq blender
+          blender --version | head -1
+      - name: Run probe
+        run: |
+          blender -b --factory-startup --python studio/probe_rig.py > probe_raw.txt 2>&1 || true
+          grep '^PROBE ' probe_raw.txt > probe.txt || echo 'PROBE no output' > probe.txt
+          wc -l probe.txt
+      - name: Post to issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          head -c 60000 probe.txt > probe_out.txt
+          gh issue comment "${{ github.event.inputs.issue }}" --repo "${{ github.repository }}" --body-file probe_out.txt
