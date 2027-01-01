@@ -1,0 +1,24 @@
+ERR Traceback (most recent call last):
+ERR   File "/home/runner/work/toon-studio/toon-studio/studio/smoke_v1.py", line 370, in <module>
+ERR     main()
+ERR     ~~~~^^
+ERR   File "/home/runner/work/toon-studio/toon-studio/studio/smoke_v1.py", line 118, in main
+ERR     tobjs = imported(lambda: bpy.ops.import_scene.fbx(filepath=os.path.join(BASE, 'vendor/characters/ubc/Superhero_Male_FullBody.fbx')))
+ERR   File "/home/runner/work/toon-studio/toon-studio/studio/smoke_v1.py", line 36, in imported
+ERR     fn()
+ERR     ~~^^
+ERR   File "/home/runner/work/toon-studio/toon-studio/studio/smoke_v1.py", line 118, in <lambda>
+ERR     tobjs = imported(lambda: bpy.ops.import_scene.fbx(filepath=os.path.join(BASE, 'vendor/characters/ubc/Superhero_Male_FullBody.fbx')))
+ERR                              ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ERR   File "/usr/lib/blender/scripts/modules/bpy/ops.py", line 109, in __call__
+ERR     ret = _op_call(self.idname_py(), kw)
+ERR RuntimeError: Error: Python: Traceback (most recent call last):
+ERR   File "/usr/lib/blender/scripts/addons_core/io_scene_fbx/__init__.py", line 228, in execute
+ERR     if self.files:
+ERR        ^^^^^^^^^^
+ERR   File "/usr/lib/blender/scripts/modules/_bpy_types.py", line 1024, in __getattribute__
+ERR     return super().__getattribute__(attr)
+ERR            ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+ERR AttributeError: 'ImportFBX' object has no attribute 'files'
+ERR Location: /usr/lib/blender/scripts/modules/bpy/ops.py:109
+ERR 
