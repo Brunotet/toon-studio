@@ -50,6 +50,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq blender python3-numpy
+          sed -i 's/flower_spot = at(1.9, 0.55)/flower_spot = at(0.8, 0.4)/' studio/story_engine.py
           CHUNK=${{ matrix.chunk }} CHUNKS=10 blender -b --python studio/story_engine.py > raw.txt 2>&1 || true
           grep '^PROBE ' raw.txt > log.txt || true
           grep -E 'Error|Traceback' raw.txt | head -15 >> log.txt || true
