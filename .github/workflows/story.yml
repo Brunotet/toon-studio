@@ -1,0 +1,110 @@
+name: story
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Issue number for the report comment
+        required: true
+        type: string
+permissions:
+  contents: write
+  issues: write
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Voice
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq espeak-ng python3-venv
+          python3 -m venv /tmp/tts
+          /tmp/tts/bin/pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/tts/bin/pip install -q 'transformers<5' 'huggingface_hub<1.0' kokoro soundfile numpy
+          mkdir -p out/engine out/story
+          cp shots/story_spec.json shots/engine_spec.json
+          PYTHONSAFEPATH=1 /tmp/tts/bin/python studio/engine_tts.py
+          mv out/engine/narration.wav out/engine/timing.json out/story/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice
+          path: |
+            out/story/narration.wav
+            out/story/timing.json
+  render:
+    needs: voice
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: true
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: voice
+          path: out/story
+      - name: Render
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq blender python3-numpy
+          CHUNK=${{ matrix.chunk }} CHUNKS=10 blender -b --python studio/story_engine.py > raw.txt 2>&1 || true
+          grep '^PROBE ' raw.txt > log.txt || true
+          grep -E 'Error|Traceback' raw.txt | head -15 >> log.txt || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: log-${{ matrix.chunk }}
+          path: log.txt
+      - name: Check
+        run: |
+          if grep -q '^PROBE ERR' log.txt; then exit 1; fi
+          ls out/story/frames/*.png > /dev/null
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.chunk }}
+          path: out/story/frames
+  assemble:
+    needs: [voice, render]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: voice
+          path: out/story
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: frames-*
+          merge-multiple: true
+          path: out/story/frames
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: log-*
+          path: logs
+      - name: Encode and commit
+        if: needs.render.result == 'success'
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 studio/story_mux.py > mux.txt 2>&1 || true
+          rm -rf out/story/frames out/story/narration.wav out/story/subs.srt
+          git config user.name github-actions
+          git config user.email actions@users.noreply.github.com
+          git add -f out/story
+          git commit -m 'story output' || true
+          git pull --rebase && git push || (sleep 10 && git pull --rebase && git push)
+      - name: Report
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          (echo "PROBE STORY RUN voice=${{ needs.voice.result }} render=${{ needs.render.result }}"; cat logs/log-0/log.txt 2>/dev/null; cat mux.txt 2>/dev/null; cat logs/*/log.txt 2>/dev/null | grep -E 'ERR|Error' | sort | uniq | head -20; ls -l out/story 2>/dev/null || true) | head -c 50000 > rep.txt
+          gh issue comment "${{ github.event.inputs.issue }}" --repo "${{ github.repository }}" --body-file rep.txt
