@@ -1,0 +1,11 @@
+FACE eye separation cm 6.8 mouth below eyes cm 8.1
+FACE eye separation cm 6.8 mouth below eyes cm 8.1
+CHARACTERS shepherd littleman total frames 548
+BAKED shepherd
+BAKED littleman
+RENDERED 1 seconds 3.8
+RENDERED 61 seconds 270.6
+RENDERED 121 seconds 625.5
+RENDERED 181 seconds 951.5
+RENDERED 241 seconds 1352.5
+RENDER DONE seconds 1575.4
