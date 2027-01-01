@@ -11,7 +11,7 @@ permissions:
   issues: write
 jobs:
   smoke:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -19,6 +19,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq blender python3-numpy ffmpeg
+          blender --version | head -1
       - name: Render
         run: |
           rm -rf out/smoke
@@ -42,5 +43,5 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          (grep '^PROBE ' raw.txt || echo 'PROBE no output'; grep -E 'Error|Traceback' raw.txt | head -20; ls -l out/smoke || true) | head -c 60000 > rep.txt
+          (echo "PROBE $(blender --version | head -1)"; grep '^PROBE ' raw.txt || echo 'PROBE no output'; grep -E 'Error|Traceback' raw.txt | head -20; ls -l out/smoke || true) | head -c 60000 > rep.txt
           gh issue comment "${{ github.event.inputs.issue }}" --repo "${{ github.repository }}" --body-file rep.txt
