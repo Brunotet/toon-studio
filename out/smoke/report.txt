@@ -1,24 +1,13 @@
-ERR Traceback (most recent call last):
-ERR   File "/home/runner/work/toon-studio/toon-studio/studio/smoke_v1.py", line 370, in <module>
-ERR     main()
-ERR     ~~~~^^
-ERR   File "/home/runner/work/toon-studio/toon-studio/studio/smoke_v1.py", line 118, in main
-ERR     tobjs = imported(lambda: bpy.ops.import_scene.fbx(filepath=os.path.join(BASE, 'vendor/characters/ubc/Superhero_Male_FullBody.fbx')))
-ERR   File "/home/runner/work/toon-studio/toon-studio/studio/smoke_v1.py", line 36, in imported
-ERR     fn()
-ERR     ~~^^
-ERR   File "/home/runner/work/toon-studio/toon-studio/studio/smoke_v1.py", line 118, in <lambda>
-ERR     tobjs = imported(lambda: bpy.ops.import_scene.fbx(filepath=os.path.join(BASE, 'vendor/characters/ubc/Superhero_Male_FullBody.fbx')))
-ERR                              ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ERR   File "/usr/lib/blender/scripts/modules/bpy/ops.py", line 109, in __call__
-ERR     ret = _op_call(self.idname_py(), kw)
-ERR RuntimeError: Error: Python: Traceback (most recent call last):
-ERR   File "/usr/lib/blender/scripts/addons_core/io_scene_fbx/__init__.py", line 228, in execute
-ERR     if self.files:
-ERR        ^^^^^^^^^^
-ERR   File "/usr/lib/blender/scripts/modules/_bpy_types.py", line 1024, in __getattribute__
-ERR     return super().__getattribute__(attr)
-ERR            ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
-ERR AttributeError: 'ImportFBX' object has no attribute 'files'
-ERR Location: /usr/lib/blender/scripts/modules/bpy/ops.py:109
-ERR 
+TGT BONES root pelvis spine_01 spine_02 spine_03 neck_01 Head clavicle_l upperarm_l lowerarm_l hand_l index_01_l index_02_l index_03_l index_04_leaf_l middle_01_l middle_02_l middle_03_l middle_04_leaf_l pinky_01_l pinky_02_l pinky_03_l pinky_04_leaf_l ring_01_l ring_02_l ring_03_l ring_04_leaf_l thumb_01_l thumb_02_l thumb_03_l thumb_04_leaf_l clavicle_r upperarm_r lowerarm_r hand_r index_01_r index_02_r index_03_r index_04_leaf_r middle_01_r middle_02_r middle_03_r middle_04_leaf_r pinky_01_r pinky_02_r pinky_03_r pinky_04_leaf_r ring_01_r ring_02_r ring_03_r ring_04_leaf_r thumb_01_r thumb_02_r thumb_03_r thumb_04_leaf_r thigh_l calf_l foot_l ball_l ball_leaf_l thigh_r calf_r foot_r ball_r ball_leaf_r
+SRC BONES root DEF-hips DEF-spine.001 DEF-spine.002 DEF-spine.003 DEF-neck DEF-head DEF-shoulder.L DEF-upper_arm.L DEF-forearm.L DEF-hand.L DEF-f_index.01.L DEF-f_index.02.L DEF-f_index.03.L DEF-f_middle.01.L DEF-f_middle.02.L DEF-f_middle.03.L DEF-f_pinky.01.L DEF-f_pinky.02.L DEF-f_pinky.03.L DEF-f_ring.01.L DEF-f_ring.02.L DEF-f_ring.03.L DEF-thumb.01.L DEF-thumb.02.L DEF-thumb.03.L DEF-shoulder.R DEF-upper_arm.R DEF-forearm.R DEF-hand.R DEF-f_index.01.R DEF-f_index.02.R DEF-f_index.03.R DEF-f_middle.01.R DEF-f_middle.02.R DEF-f_middle.03.R DEF-f_pinky.01.R DEF-f_pinky.02.R DEF-f_pinky.03.R DEF-f_ring.01.R DEF-f_ring.02.R DEF-f_ring.03.R DEF-thumb.01.R DEF-thumb.02.R DEF-thumb.03.R DEF-thigh.L DEF-shin.L DEF-foot.L DEF-toe.L DEF-thigh.R DEF-shin.R DEF-foot.R DEF-toe.R
+ACTIONS A_TPose_Rig Crouch_Fwd_Loop_Rig Crouch_Idle_Loop_Rig Dance_Loop_Rig Death01_Rig Driving_Loop_Rig Fixing_Kneeling_Rig Hit_Chest_Rig Hit_Head_Rig Idle_Loop_Rig Idle_Talking_Loop_Rig Idle_Torch_Loop_Rig Interact_Rig Jog_Fwd_Loop_Rig Jump_Land_Rig Jump_Loop_Rig Jump_Start_Rig PickUp_Table_Rig Pistol_Aim_Down_Rig Pistol_Aim_Neutral_Rig Pistol_Aim_Up_Rig Pistol_Idle_Loop_Rig Pistol_Reload_Rig Pistol_Shoot_Rig Punch_Cross_Rig Punch_Enter_Rig Punch_Jab_Rig Push_Loop_Rig Roll_Rig Roll_RM_Rig Sitting_Enter_Rig Sitting_Exit_Rig Sitting_Idle_Loop_Rig Sitting_Talking_Loop_Rig Spell_Simple_Enter_Rig Spell_Simple_Exit_Rig Spell_Simple_Idle_Loop_Rig Spell_Simple_Shoot_Rig Sprint_Loop_Rig Swim_Fwd_Loop_Rig Swim_Idle_Loop_Rig Sword_Attack_Rig Sword_Attack_RM_Rig Sword_Idle_Rig Walk_Formal_Loop_Rig Walk_Loop_Rig
+MESH Eyebrows shape_keys 0 
+MESH Eyes shape_keys 0 
+MESH SuperHero_Male shape_keys 0 
+ROLES 22 clavl clavr farml farmr footl footr handl handr head neck pelvis shinl shinr spine1 spine2 spine3 thighl thighr toel toer uarml uarmr
+FORWARD align deg 180.0
+CLIPS Walk_Loop_Rig Idle_Loop_Rig
+BAKED 192 frames
+WALKED metres 6.19 planted ankle drift cm per frame 0.81
+FIRST FRAME seconds 1.2
+RENDER DONE seconds 112.4
