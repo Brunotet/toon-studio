@@ -1,0 +1,29 @@
+name: face
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Issue number for the report comment
+        required: true
+        type: string
+permissions:
+  contents: read
+  issues: write
+jobs:
+  face:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check face
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq blender python3-numpy
+          mkdir -p out/engine
+          blender -b --python studio/face_probe.py > raw.txt 2>&1 || true
+          (echo 'PROBE FACE CHECK'; grep '^PROBE ' raw.txt || echo 'PROBE no output'; grep -E 'Error|Traceback' raw.txt | head -10) | head -c 30000 > rep.txt
+      - name: Report
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue comment "${{ github.event.inputs.issue }}" --repo "${{ github.repository }}" --body-file rep.txt
