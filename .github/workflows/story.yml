@@ -50,7 +50,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq blender python3-numpy
-          CHUNK=${{ matrix.chunk }} CHUNKS=10 blender -b --python studio/story_v2.py > raw.txt 2>&1 || true
+          CHUNK=${{ matrix.chunk }} CHUNKS=10 blender -b --python studio/story_v3.py > raw.txt 2>&1 || true
           grep '^PROBE ' raw.txt > log.txt || true
           grep -E 'Error|Traceback' raw.txt | head -15 >> log.txt || true
       - uses: actions/upload-artifact@v4
@@ -106,5 +106,5 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          (echo "PROBE STORY RUN voice=${{ needs.voice.result }} render=${{ needs.render.result }}"; cat logs/log-0/log.txt 2>/dev/null; cat mux.txt 2>/dev/null; cat logs/*/log.txt 2>/dev/null | grep -E 'ERR|Error' | sort | uniq | head -20; ls -l out/story 2>/dev/null || true) | head -c 50000 > rep.txt
+          (echo "PROBE STORY RUN voice=${{ needs.voice.result }} render=${{ needs.render.result }}"; grep -E 'GRAB|FEET|COINS|CAMERA|CLEARANCE|ERR|Error|RENDER' logs/log-0/log.txt 2>/dev/null; cat mux.txt 2>/dev/null; cat logs/*/log.txt 2>/dev/null | grep -E 'ERR|Error' | sort | uniq | head -20; ls -l out/story 2>/dev/null || true) | head -c 50000 > rep.txt
           gh issue comment "${{ github.event.inputs.issue }}" --repo "${{ github.repository }}" --body-file rep.txt
